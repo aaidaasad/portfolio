@@ -1,42 +1,36 @@
-import './App.css';
-import 'bootstrap/dist/css/bootstrap.min.css';
-import { NavBar } from "./components/NavBar";
-import { Banner } from "./components/Banner";
-import { Skills } from "./components/Skills";
-import { Projects } from "./components/Projects";
-import { Footer } from "./components/Footer";
-import { Route, Routes } from "react-router-dom";
+import { Outlet, Route, Routes } from 'react-router-dom';
+import { NavBar } from './components/NavBar';
+import { Footer } from './components/Footer';
+import { Home } from './components/Home';
+import { ProjectPage } from './components/ProjectPage';
 
-// Import project pages
-import ShadowsOfJusticeProject from './components/projects/shadowsofjustice';
-import EchoesOfTheForest from './components/projects/echoesoftheforest';
-import TheLionWithin from './components/projects/thelionwithin';
-import EternalRose from './components/projects/eternalroses'; 
-import Sultanique from './components/projects/sultanique'; 
-
-function Home() {
-    return (
-        <>
-            <NavBar />
-            <Banner />
-            <Skills />
-            <Projects />
-            <Footer />
-        </>
-    );
+function Layout() {
+  return (
+    <>
+      <NavBar />
+      <main>
+        <Outlet />
+      </main>
+      <Footer />
+    </>
+  );
 }
 
-function App() {
-    return (
-        <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/projects/shadowsofjustice" element={<ShadowsOfJusticeProject />} />
-            <Route path="/projects/echoesoftheforest" element={<EchoesOfTheForest />} />
-            <Route path="/projects/thelionwithin" element={<TheLionWithin />} />
-            <Route path="/projects/eternalroses" element={<EternalRose />} />
-            <Route path="/projects/sultanique" element={<Sultanique />} /> 
-        </Routes>
-    );
+export default function App() {
+  return (
+    <Routes>
+      <Route element={<Layout />}>
+        {/* One Home element for all of these, so changing section never reloads the page */}
+        <Route element={<Home />}>
+          <Route path="/" element={null} />
+          <Route path="/about" element={null} />
+          <Route path="/work" element={null} />
+          <Route path="/work/:category" element={null} />
+          <Route path="/contact" element={null} />
+          <Route path="*" element={null} />
+        </Route>
+        <Route path="/projects/:slug" element={<ProjectPage />} />
+      </Route>
+    </Routes>
+  );
 }
-
-export default App;
