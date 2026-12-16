@@ -1,0 +1,596 @@
+{
+  "telephone": {
+    "title": "Rotary Telephone",
+    "glb": "telephone.glb",
+    "materials": {
+      "lambert6": {
+        "color": [
+          0.34511963,
+          0.28512025,
+          0.27614042
+        ]
+      },
+      "lambert4": {
+        "color": [
+          0.34511963,
+          0.28512025,
+          0.27614042
+        ]
+      },
+      "lambert3": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Telephone_Materials_Metal054B_4K-PNG_Color.jpg",
+        "normalMap": "Telephone_Materials_Metal054B_4K-PNG_NormalGL.jpg",
+        "metalnessMap": "Telephone_Materials_Metal054B_4K-PNG_Metalness.jpg"
+      },
+      "lambert5": {
+        "color": [
+          0.55902714,
+          0.55902714,
+          0.55902714
+        ]
+      }
+    }
+  },
+  "file-cabinet": {
+    "title": "File Cabinet (Cupboard)",
+    "glb": "file-cabinet.glb",
+    "materials": {
+      "Handle1": {
+        "color": [
+          0.54678,
+          0.50096655,
+          0.47880173
+        ]
+      },
+      "Cabinet1": {
+        "color": [
+          0.41666666,
+          0.41666666,
+          0.41666666
+        ],
+        "map": "File_Cabinet_Materials_Planks039_4K-PNG_Color.jpg",
+        "normalMap": "File_Cabinet_Materials_Planks039_4K-PNG_NormalDX.jpg",
+        "aoMap": "File_Cabinet_Materials_Planks039_4K-PNG_AmbientOcclusion.jpg"
+      }
+    }
+  },
+  "opened-file-cabinet": {
+    "title": "Opened File Cabinet",
+    "glb": "opened-file-cabinet.glb",
+    "materials": {
+      "Handle1": {
+        "color": [
+          0.54678,
+          0.50096655,
+          0.47880173
+        ]
+      },
+      "Cabinet1": {
+        "color": [
+          0.41666666,
+          0.41666666,
+          0.41666666
+        ],
+        "map": "File_Cabinet_Materials_Planks039_4K-PNG_Color.jpg",
+        "normalMap": "File_Cabinet_Materials_Planks039_4K-PNG_NormalDX.jpg",
+        "aoMap": "File_Cabinet_Materials_Planks039_4K-PNG_AmbientOcclusion.jpg"
+      }
+    }
+  },
+  "wooden-chair": {
+    "title": "Wooden Chair",
+    "glb": "wooden-chair.glb",
+    "materials": {
+      "chair": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Chair_Materials_WoodFloor041_4K-PNG_Color_1.jpg",
+        "normalMap": "Chair_Materials_WoodFloor041_4K-PNG_NormalGL.jpg",
+        "aoMap": "Chair_Materials_WoodFloor041_4K-PNG_AmbientOcclusion.jpg"
+      }
+    }
+  },
+  "office-chair": {
+    "title": "Office Chair",
+    "glb": "office-chair.glb",
+    "materials": {
+      "standardSurface1": {
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      "Cushion": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Office_Chair_Materials_Fabric026_2K-PNG_Color.jpg",
+        "normalMap": "Office_Chair_Materials_Fabric026_2K-PNG_NormalDX.jpg"
+      },
+      "Body": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Office_Chair_Materials_Plastic002_2K-PNG_Color.jpg",
+        "normalMap": "Office_Chair_Materials_Plastic002_2K-PNG_NormalDX.jpg"
+      },
+      "Wheels": {
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lambert5": {
+        "color": [
+          0.3086594,
+          0.2617719,
+          0.2617719
+        ]
+      }
+    }
+  },
+  "desk": {
+    "title": "Wooden Desk",
+    "glb": "desk.glb",
+    "materials": {
+      "desk": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Desk_Materials_WoodFloor041_4K-PNG_Color.jpg",
+        "normalMap": "Desk_Materials_WoodFloor041_4K-PNG_NormalGL.jpg",
+        "aoMap": "Desk_Materials_WoodFloor041_4K-PNG_AmbientOcclusion.jpg"
+      }
+    }
+  },
+  "office-table": {
+    "title": "Office Desk & Drawers",
+    "glb": "office-table.glb",
+    "materials": {
+      "Handles": {
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "Body": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Office_Desk_Materials_Office_table_texture.jpg",
+        "normalMap": "Office_Desk_Materials_Planks037A_2K-PNG_NormalGL.jpg",
+        "metalnessMap": "Office_Desk_Materials_Planks037A_2K-PNG_Metalness.jpg",
+        "aoMap": "Office_Desk_Materials_Planks037A_2K-PNG_AmbientOcclusion.jpg"
+      }
+    }
+  },
+  "prison-bed": {
+    "title": "Prison Bed",
+    "glb": "prison-bed.glb",
+    "materials": {
+      "Bed_Frame": {
+        "color": [
+          0.59615386,
+          0.59615386,
+          0.59615386
+        ],
+        "map": "Bed_Materials_Metal053B_4K-PNG_Color.jpg",
+        "normalMap": "Bed_Materials_Metal053B_4K-PNG_NormalGL.jpg",
+        "metalnessMap": "Bed_Materials_Metal053B_4K-PNG_Metalness.jpg"
+      },
+      "Planks": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Bed_Materials_Bed_Planks.jpg",
+        "normalMap": "Bed_Materials_Planks039_4K-PNG_NormalGL.jpg",
+        "aoMap": "Bed_Materials_Planks039_4K-PNG_AmbientOcclusion.jpg"
+      }
+    }
+  },
+  "sink": {
+    "title": "Porcelain Sink",
+    "glb": "sink.glb",
+    "materials": {
+      "tap": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Sink_Materials_Metal055A_4K-PNG_Color.jpg",
+        "normalMap": "Sink_Materials_Metal055A_4K-PNG_NormalDX.jpg",
+        "metalnessMap": "Sink_Materials_Metal055A_4K-PNG_Metalness.jpg"
+      },
+      "body": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Sink_Materials_Body.jpg",
+        "normalMap": "Sink_Materials_Porcelain002_4K-PNG_NormalGL.jpg"
+      }
+    }
+  },
+  "key": {
+    "title": "Cell Key",
+    "glb": "key.glb",
+    "materials": {
+      "key": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Key_Materials_Metal053C_2K-PNG_Color.jpg"
+      }
+    }
+  },
+  "case-papers": {
+    "title": "Case Papers",
+    "glb": "case-papers.glb",
+    "materials": {
+      "Paper": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Paper_Materials_paper.jpg",
+        "normalMap": "Paper_Materials_Paper003_2K-PNG_NormalGL.jpg"
+      }
+    }
+  },
+  "ceiling-light": {
+    "title": "Ceiling Light",
+    "glb": "ceiling-light.glb",
+    "materials": {
+      "light": {
+        "color": [
+          0.5905048,
+          0.6100471,
+          0.46379876
+        ]
+      },
+      "body": {
+        "color": [
+          0.16801828,
+          0.10084201,
+          0
+        ]
+      }
+    }
+  },
+  "lightbulb": {
+    "title": "Hanging Lightbulb",
+    "glb": "lightbulb.glb",
+    "materials": {
+      "lambert2": {
+        "color": [
+          0.66518503,
+          0.6507893,
+          0.42885962
+        ]
+      },
+      "body": {
+        "color": [
+          0.5406365,
+          0.5406365,
+          0.5406365
+        ]
+      }
+    }
+  },
+  "interrogation-room": {
+    "title": "Interrogation Room",
+    "glb": "interrogation-room.glb",
+    "materials": {
+      "inner_walls_1_": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Interrogation_Room_Materials_inner_walls.jpg",
+        "normalMap": "Interrogation_Room_Materials_Plaster005_4K-PNG_NormalDX.jpg"
+      },
+      "walls": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Interrogation_Room_Materials_inner_walls.jpg"
+      },
+      "Hallway_walls": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Interrogation_Room_Materials_hallway_walls.jpg",
+        "normalMap": "Interrogation_Room_Materials_Bricks038_4K-PNG_NormalGL.jpg",
+        "aoMap": "Interrogation_Room_Materials_Bricks038_4K-PNG_AmbientOcclusion.jpg"
+      },
+      "stairs": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Interrogation_Room_Materials_stairs.jpg",
+        "normalMap": "Interrogation_Room_Materials_Marble012_4K-PNG_NormalGL.jpg"
+      },
+      "Door_Knob": {
+        "color": [
+          0.2874966,
+          0.22054267,
+          0.17335537
+        ]
+      },
+      "lambert2": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Interrogation_Room_Materials_Metal049A_4K-PNG_Color.jpg",
+        "normalMap": "Interrogation_Room_Materials_Metal049A_4K-PNG_NormalDX.jpg",
+        "metalnessMap": "Interrogation_Room_Materials_Metal049A_4K-PNG_Metalness.jpg"
+      },
+      "Hallway": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Interrogation_Room_Materials_Tiles133D_4K-PNG_Color.jpg",
+        "normalMap": "Interrogation_Room_Materials_Tiles133D_4K-PNG_NormalDX.jpg",
+        "aoMap": "Interrogation_Room_Materials_Tiles133D_4K-PNG_AmbientOcclusion.jpg"
+      },
+      "stair_walls": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Interrogation_Room_Materials_stair_walls.jpg",
+        "normalMap": "Interrogation_Room_Materials_Bricks038_4K-PNG_NormalDX.jpg",
+        "aoMap": "Interrogation_Room_Materials_Bricks038_4K-PNG_AmbientOcclusion.jpg"
+      },
+      "Glass_frame": {
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "standardSurface1": {
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      "room_floor": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Interrogation_Room_Materials_Tiles108_4K-PNG_Color.jpg",
+        "normalMap": "Interrogation_Room_Materials_Tiles108_4K-PNG_NormalDX.jpg",
+        "aoMap": "Interrogation_Room_Materials_Tiles108_4K-PNG_AmbientOcclusion.jpg"
+      },
+      "Door": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Interrogation_Room_Materials_Wood048_4K-PNG_Color.jpg",
+        "normalMap": "Interrogation_Room_Materials_Wood048_4K-PNG_NormalDX.jpg"
+      }
+    }
+  },
+  "jail-cells": {
+    "title": "Jail Cells Block",
+    "glb": "jail-cells.glb",
+    "materials": {
+      "Hallway": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Jail_Cells_Materials_hallway.jpg",
+        "normalMap": "Jail_Cells_Materials_Bricks038_4K-PNG_NormalGL.jpg",
+        "aoMap": "Jail_Cells_Materials_Bricks038_4K-PNG_AmbientOcclusion.jpg"
+      },
+      "Middle_floor": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Jail_Cells_Materials_Tiles133D_4K-PNG_Color.jpg",
+        "normalMap": "Jail_Cells_Materials_Tiles133D_4K-PNG_NormalDX.jpg",
+        "aoMap": "Jail_Cells_Materials_Tiles133D_4K-PNG_AmbientOcclusion.jpg"
+      },
+      "standardSurface1": {
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pasted__Jail_bars": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Jail_Cells_Materials_Metal053C_2K-PNG_Color.jpg"
+      },
+      "Jail_bars": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Jail_Cells_Materials_Metal053C_2K-PNG_Color.jpg",
+        "normalMap": "Jail_Cells_Materials_Metal053C_2K-PNG_NormalGL.jpg",
+        "metalnessMap": "Jail_Cells_Materials_Metal053C_2K-PNG_Metalness.jpg"
+      },
+      "walls": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Jail_Cells_Materials_walls.jpg",
+        "normalMap": "Jail_Cells_Materials_Rock023_4K-PNG_NormalGL.jpg",
+        "aoMap": "Jail_Cells_Materials_Rock023_4K-PNG_AmbientOcclusion.jpg"
+      },
+      "Door": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Jail_Cells_Materials_MetalPlates006_4K-PNG_Color.jpg",
+        "normalMap": "Jail_Cells_Materials_MetalPlates006_4K-PNG_NormalGL.jpg",
+        "metalnessMap": "Jail_Cells_Materials_MetalPlates006_4K-PNG_Metalness.jpg"
+      }
+    }
+  },
+  "main-lobby": {
+    "title": "Police Station Main Lobby",
+    "glb": "main-lobby.glb",
+    "materials": {
+      "standardSurface1": {
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      "middle_hall": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Main_Lobby_Materials_WoodFloor022_4K-PNG_Color.jpg",
+        "normalMap": "Main_Lobby_Materials_WoodFloor022_4K-PNG_NormalDX.jpg"
+      },
+      "Main_Door": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Main_Lobby_Materials_Wood009_4K-PNG_Color.jpg",
+        "normalMap": "Main_Lobby_Materials_Wood009_4K-PNG_NormalGL.jpg"
+      },
+      "Main_walls": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Main_Lobby_Materials_walls.jpg",
+        "normalMap": "Main_Lobby_Materials_Plaster005_4K-PNG_NormalGL.jpg"
+      },
+      "Clock": {
+        "color": [
+          0.30393007,
+          0.24850625,
+          0.15681025
+        ]
+      },
+      "front1": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Main_Lobby_Materials_front_wall.jpg",
+        "normalMap": "Main_Lobby_Materials_Plaster005_4K-PNG_NormalGL.jpg"
+      },
+      "main_floor": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Main_Lobby_Materials_WoodFloor025_4K-PNG_Color.jpg",
+        "normalMap": "Main_Lobby_Materials_WoodFloor025_4K-PNG_NormalGL.jpg",
+        "aoMap": "Main_Lobby_Materials_WoodFloor025_4K-PNG_AmbientOcclusion.jpg"
+      },
+      "door_handle": {
+        "color": [
+          0.26244178,
+          0.19848704,
+          0.06456676
+        ]
+      },
+      "main_door_handle": {
+        "color": [
+          0,
+          0,
+          0
+        ]
+      },
+      "Romm_walls": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Main_Lobby_Materials_walls.jpg",
+        "normalMap": "Main_Lobby_Materials_Plaster006_4K-PNG_NormalGL.jpg"
+      },
+      "Room_floor": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Main_Lobby_Materials_Tiles075_4K-PNG_Color.jpg",
+        "normalMap": "Main_Lobby_Materials_Tiles075_4K-PNG_NormalGL.jpg"
+      },
+      "Door": {
+        "color": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "map": "Main_Lobby_Materials_Wood048_4K-PNG_Color_1.jpg",
+        "normalMap": "Main_Lobby_Materials_Wood048_4K-PNG_NormalGL.jpg"
+      }
+    }
+  }
+}
