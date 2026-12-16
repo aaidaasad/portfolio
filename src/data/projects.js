@@ -1,22 +1,54 @@
-/*
-  HOW TO ADD A PROJECT
-  1. Put its images in src/assets/work/
-  2. Copy one of the blocks below, change the text, and point `cover` and
-     `gallery` at your files with img('file-name.webp').
-  3. List every section it belongs to in `categories`, using the ids below.
-  It then appears under All, in each of those sections, and gets its own page.
-*/
 export const img = (name) => require(`../assets/work/${name}`);
 
 export const categories = [
-  { id: 'all', label: 'All' },
-  { id: 'game-design', label: 'Game design' },
-  { id: '3d-modelling', label: '3D modelling' },
-  { id: 'website-design', label: 'Website design' },
-  { id: 'marketing-campaigns', label: 'Marketing campaigns' },
-  { id: 'illustrator-designs', label: 'Illustrator designs' },
-  { id: 'graphic-design', label: 'Graphic design' },
-  { id: 'photography', label: 'Photography' },
+  {
+    id: 'all',
+    label: 'All',
+    blurb: 'Complete archive across games, 3D prints, branding, campaigns, and photography.',
+    thumb: img('roses.webp'),
+  },
+  {
+    id: 'game-design',
+    label: 'Game design',
+    blurb: 'Unity C# & TyranoBuilder worlds spanning horror, tower defense, and narrative choice.',
+    thumb: img('scales-4.webp'),
+  },
+  {
+    id: '3d-modelling',
+    label: '3D modelling',
+    blurb: 'Autodesk Maya environments and Bambu-printed Fusion 360 functional product designs.',
+    thumb: img('dune-lit-1.webp'),
+  },
+  {
+    id: 'website-design',
+    label: 'Website design',
+    blurb: 'Editorial React interfaces, responsive layouts, and custom WebGL showcase tools.',
+    thumb: img('sultanique-guide-07.webp'),
+  },
+  {
+    id: 'marketing-campaigns',
+    label: 'Marketing campaigns',
+    blurb: 'Multi-platform social campaigns, visual rollouts, sponsorships, and event recaps.',
+    thumb: null,
+  },
+  {
+    id: 'illustrator-designs',
+    label: 'Illustrator designs',
+    blurb: 'Expressive vector self-portraits, floral motifs, and bespoke brand marks.',
+    thumb: img('lion.webp'),
+  },
+  {
+    id: 'graphic-design',
+    label: 'Graphic design',
+    blurb: 'Brand guidelines, print zines, packaging mockups, and visual identity systems.',
+    thumb: img('aizine.webp'),
+  },
+  {
+    id: 'photography',
+    label: 'Photography',
+    blurb: 'Color-graded event coverage from UTM campus showcases and community celebrations.',
+    thumb: null,
+  },
 ];
 
 export const projects = [
@@ -150,6 +182,88 @@ export const projects = [
     link: { label: 'Download the game', href: 'https://aaidaasad.itch.io/echoes-of-the-forest' },
   },
   {
+    slug: 'sanddunelampshade',
+    title: 'Sand-Dune Lampshade',
+    categories: ['3d-modelling'],
+    summary: 'Organic rippled lampshade modelled in Fusion 360 and 3D printed on Bambu with translucent white filament.',
+    cover: img('dune-lit-1.webp'),
+    gallery: [
+      { src: img('dune-lit-1.webp'), alt: 'Sand-Dune Lampshade glowing warm amber on a clean cream studio backdrop' },
+      { src: img('dune-lit-2.webp'), alt: 'Side angle of the illuminated Sand-Dune Lampshade showing diagonal ripples' },
+      { src: img('dune-off.webp'), alt: 'Unlit white 3D-printed Sand-Dune Lampshade showing crisp sculptural ridges' },
+    ],
+    stl: {
+      lampMode: true,
+      parts: [
+        {
+          name: 'Sand-Dune Shade',
+          url: `${process.env.PUBLIC_URL}/models/dune-shade.stl`,
+          color: '#f2ece2',
+          litColor: '#f3c663',
+          emissive: '#4b2f06',
+        },
+        {
+          name: 'Circular Stand',
+          url: `${process.env.PUBLIC_URL}/models/dune-stand.stl`,
+          color: '#252224',
+        },
+      ],
+    },
+    description: [
+      'Inspired by wind-carved desert sand dunes, this sculptural table lamp pairs an asymmetric, twisting organic silhouette with diagonal surface ripples designed to catch light and shadow across every curve.',
+      'Modelled in Autodesk Fusion 360 as a two-part assembly—a translucent shade seated cleanly on a dedicated circular base—the piece was 3D printed using Bambu printers in white filament so a warm bulb inside casts a soft, diffused golden glow.',
+    ],
+    facts: [
+      ['Type', '3D-printed product design'],
+      ['CAD software', 'Autodesk Fusion 360'],
+      ['Fabrication', '3D printed using Bambu (white translucent filament + black stand)'],
+      ['Interactive asset', 'Embedded dual-mesh STL viewer'],
+    ],
+    points: [
+      ['Organic ripple geometry', 'Swept lofted dune profile with sculpted wave ridges that modulate light transmission.'],
+      ['Two-part modular assembly', 'Separate interlocking shade and circular bulb stand for clean printability and heat clearance.'],
+      ['Light diffusion study', 'Thin-wall white filament tuned to soften LED hotspots into a uniform warm glow.'],
+    ],
+    link: { label: 'Open in Fusion 360', href: 'https://a360.co/4CVBRkK' },
+  },
+  {
+    slug: 'lilacbowtray',
+    title: 'Lilac Bow & Cloud Tray',
+    categories: ['3d-modelling'],
+    summary: 'Scalloped cloud jewelry tray with twisted ribbon handles and oversized bow, 3D printed on Bambu.',
+    cover: img('tray-1.webp'),
+    gallery: [
+      { src: img('tray-1.webp'), alt: 'Lilac Bow and Cloud Tray front studio view on clean cream backdrop' },
+      { src: img('tray-2.webp'), alt: 'Lilac Bow and Cloud Tray styled with a silver bracelet' },
+    ],
+    stl: {
+      lampMode: false,
+      parts: [
+        {
+          name: 'Lilac Bow & Cloud Tray',
+          url: `${process.env.PUBLIC_URL}/models/lilac-bow-tray.stl`,
+          color: '#9b7bc4',
+        },
+      ],
+    },
+    description: [
+      'A decorative vanity and jewelry organizer combining a scalloped cloud-shaped catchall dish with sweeping, ribbon-like vertical arches crowned by an oversized sculptural bow.',
+      'Designed in Autodesk Fusion 360 and 3D printed using Bambu printers in matte lilac purple filament, the tray frames bracelets, rings, and everyday keepsakes like a miniature display piece.',
+    ],
+    facts: [
+      ['Type', '3D-printed functional sculpture'],
+      ['CAD software', 'Autodesk Fusion 360'],
+      ['Fabrication', '3D printed using Bambu (matte lilac purple filament)'],
+      ['Interactive asset', 'Embedded 3D STL viewer'],
+    ],
+    points: [
+      ['Scalloped catchall base', 'Raised cloud-perimeter rim keeps rings and bracelets securely nested inside the tray.'],
+      ['Ribbon arch & bow', 'Twisted vertical ribbon struts smoothly join the tray rim to a crisp centered bow silhouette.'],
+      ['Studio finishing', 'Post-processed and photographed to showcase clean matte lilac surface geometry.'],
+    ],
+    link: { label: 'Open in Fusion 360', href: 'https://a360.co/4iCsezD' },
+  },
+  {
     slug: 'sultanique',
     title: 'Sultanique',
     categories: ['graphic-design', 'illustrator-designs'],
@@ -213,27 +327,50 @@ export const projects = [
     facts: [['Created', 'April 3, 2025'], ['Medium', 'Print zine, digital and physical'], ['Software', 'Canva'], ['Collaborators', 'Talia Tomas, Nafisa Oichi'], ['Audience', 'Teenagers, high school students']],
     link: { label: 'View the zine', href: 'https://drive.google.com/file/d/1-0CqZysIcX5-z5tLSyFxf12yWY3P43pP/view?usp=sharing' },
   },
+  {
+    slug: 'portfolioredesign',
+    title: 'Editorial Portfolio System',
+    categories: ['website-design'],
+    summary: 'Cream, maroon, and Oranienbaum serif portfolio engineered in React with a custom WebGL STL viewer.',
+    cover: img('sultanique-guide-07.webp'),
+    gallery: [
+      { src: img('sultanique-guide-07.webp'), alt: 'Editorial typography and brand layout system', fit: 'contain' },
+      { src: img('dune-lit-1.webp'), alt: 'Studio-lit 3D print product presentation on cream backdrop' },
+      { src: img('scales-1.webp'), alt: 'Multi-discipline project showcase card' },
+    ],
+    description: [
+      'A ground-up editorial redesign of Aaida Asad’s personal portfolio, shifting from a template layout to a bespoke cream, maroon, and oxblood visual system pairing Oranienbaum display typography with Hanken Grotesk body text.',
+      'Built in React with React Router hash routing for GitHub Pages deployment, the site introduces a clickable "What I do" discipline matrix, a custom smooth 3D showcase ring, campaign metric grids, and a zero-dependency WebGL STL viewer for 3D-printed models.',
+    ],
+    facts: [
+      ['Type', 'Portfolio web application'],
+      ['Built with', 'React 19, WebGL, CSS Grid'],
+      ['Typography', 'Oranienbaum, Hanken Grotesk'],
+      ['Deployment', 'GitHub Pages'],
+    ],
+    points: [
+      ['Editorial visual system', 'Warm cream canvas anchored by deep maroon bands, hairline borders, and 4-point star accents.'],
+      ['Interactive 3D pipeline', 'Custom WebGL STL loader with smoothed vertex normals, orbit drag, zoom, and lit/unlit shading toggle.'],
+      ['Zero external UI bloat', 'Responsive layout and accessible keyboard-navigable carousels built directly with modern CSS and React.'],
+    ],
+  },
 ];
 
 export const bySlug = (slug) => projects.find((p) => p.slug === slug);
 export const inCategory = (id) => (id === 'all' ? projects : projects.filter((p) => p.categories.includes(id)));
 export const labelsFor = (p) => p.categories.map((id) => categories.find((c) => c.id === id).label).join(', ');
 
-// Slides in the opening carousel. `art` slides sit on their own background color.
-export const heroSlides = [
-  { slug: 'eternalroses', src: img('roses.webp'), art: '#231f20' },
-  { slug: 'thelastelevator', src: img('elevator-4.webp') },
-  { slug: 'sultanique', src: img('sultanique-4.webp') },
-  { slug: 'shadowsofjustice', src: img('shadows-4.webp') },
-  { slug: 'thelionwithin', src: img('lion.webp'), art: '#353535' },
-  { slug: 'echoesoftheforest', src: img('echoes-3.webp') },
-  { slug: 'scalesofgreed', src: img('scales-4.webp') },
-];
-
-// Panels in the curved carousel, in order.
 export const ringPanels = [
-  ['scalesofgreed', 'scales-1.webp'], ['sultanique', 'sultanique-2.webp'], ['shadowsofjustice', 'shadows-5.webp'],
-  ['behindthescreen', 'behind-3.webp'], ['echoesoftheforest', 'echoes-2.webp'], ['sultanique', 'sultanique-guide-07.webp'],
-  ['thelastelevator', 'elevator-1.webp'], ['scalesofgreed', 'scales-3.webp'], ['sultanique', 'sultanique-1.webp'],
-  ['behindthescreen', 'behind-1.webp'], ['shadowsofjustice', 'shadows-4.webp'], ['echoesoftheforest', 'echoes-3.webp'],
+  ['scalesofgreed', 'scales-1.webp'],
+  ['sanddunelampshade', 'dune-lit-1.webp'],
+  ['sultanique', 'sultanique-2.webp'],
+  ['shadowsofjustice', 'shadows-5.webp'],
+  ['lilacbowtray', 'tray-1.webp'],
+  ['behindthescreen', 'behind-3.webp'],
+  ['echoesoftheforest', 'echoes-2.webp'],
+  ['sultanique', 'sultanique-guide-07.webp'],
+  ['thelastelevator', 'elevator-1.webp'],
+  ['scalesofgreed', 'scales-3.webp'],
+  ['sultanique', 'sultanique-1.webp'],
+  ['shadowsofjustice', 'shadows-4.webp'],
 ].map(([slug, file]) => ({ slug, src: img(file) }));

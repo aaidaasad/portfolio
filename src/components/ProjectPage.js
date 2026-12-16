@@ -3,6 +3,7 @@ import { Link, Navigate, useParams } from 'react-router-dom';
 import { ChevronLeft } from 'react-bootstrap-icons';
 import { bySlug, projects } from '../data/projects';
 import { Gallery } from './Gallery';
+import { StlViewer } from './StlViewer';
 
 export function ProjectPage() {
   const { slug } = useParams();
@@ -10,11 +11,12 @@ export function ProjectPage() {
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
-    if (p) document.title = `${p.title}, Aaida Asad`;
+    if (p) document.title = `${p.title} — Aaida Asad`;
   }, [p]);
 
   if (!p) return <Navigate to="/work" replace />;
   const next = projects[(projects.indexOf(p) + 1) % projects.length];
+  const actionLinks = p.links ?? (p.link ? [p.link] : []);
 
   return (
     <article className="project" key={slug}>
@@ -27,6 +29,17 @@ export function ProjectPage() {
       </header>
 
       <div className="project__media"><Gallery images={p.gallery} title={p.title} /></div>
+
+      {p.metrics && p.metrics.length > 0 && (
+        <div className="wrap project__metrics" aria-label="Campaign highlights">
+          {p.metrics.map(([val, label]) => (
+            <div className="metric" key={label}>
+              <strong>{val}</strong>
+              <span>{label}</span>
+            </div>
+          ))}
+        </div>
+      )}
 
       <div className="wrap project__grid">
         <div className="project__text">
@@ -41,9 +54,29 @@ export function ProjectPage() {
           <dl className="facts">
             {p.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
           </dl>
-          {p.link && <a className="btn" href={p.link.href} target="_blank" rel="noreferrer">{p.link.label}</a>}
+          {actionLinks.length > 0 && (
+            <div className="project__btns">
+              {actionLinks.map((lnk, idx) => (
+                <a
+                  key={lnk.href}
+                  className={`btn ${idx > 0 ? 'btn--outline' : ''}`}
+                  href={lnk.href}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {lnk.label}
+                </a>
+              ))}
+            </div>
+          )}
         </aside>
       </div>
+
+      {p.stl && (
+        <div className="wrap project__stl">
+          <StlViewer parts={p.stl.parts} lampMode={p.stl.lampMode} title={p.title} />
+        </div>
+      )}
 
       {p.video && (
         <div className="wrap project__video">

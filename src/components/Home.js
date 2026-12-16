@@ -1,10 +1,10 @@
 import { useEffect, useRef } from 'react';
 import { useLocation } from 'react-router-dom';
 import { Hero } from './Hero';
-import { About } from './About';
-import { Ring } from './Ring';
-import { Work } from './Work';
 import { Tools } from './Tools';
+import { About } from './About';
+import { Work } from './Work';
+import { Ring } from './Ring';
 import { Contact } from './Contact';
 
 export function Home() {
@@ -12,11 +12,10 @@ export function Home() {
   const arrived = useRef(false);
 
   useEffect(() => {
-    document.title = 'Aaida Asad, game, 3D and graphic designer';
+    document.title = 'Aaida Asad — Game, 3D, Graphic & Campaign Designer';
     if (state?.keepScroll) return;
     const section = pathname.split('/')[1];
     const el = section && document.getElementById(section);
-    // Glide between sections, but jump straight there when arriving from another page.
     const behavior = arrived.current ? 'auto' : 'instant';
     arrived.current = true;
     if (el) el.scrollIntoView({ behavior });
@@ -26,10 +25,10 @@ export function Home() {
   return (
     <>
       <Hero />
-      <About />
-      <Ring />
-      <Work />
       <Tools />
+      <About />
+      <Work />
+      <Ring />
       <Contact />
     </>
   );

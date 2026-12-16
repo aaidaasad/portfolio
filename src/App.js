@@ -20,7 +20,6 @@ export default function App() {
   return (
     <Routes>
       <Route element={<Layout />}>
-        {/* One Home element for all of these, so changing section never reloads the page */}
         <Route element={<Home />}>
           <Route path="/" element={null} />
           <Route path="/about" element={null} />

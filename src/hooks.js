@@ -14,7 +14,6 @@ export function useReducedMotion() {
   return reduced;
 }
 
-// True while the element is on screen, so carousels rest when nobody is looking.
 export function useOnScreen() {
   const ref = useRef(null);
   const [visible, setVisible] = useState(false);
