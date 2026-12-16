@@ -12,6 +12,9 @@ export const skills = [
     items: [
       'Unity (2D and 3D)',
       'C# scripting',
+      'HTML & CSS',
+      'JavaScript',
+      'Python',
       'Game UI/UX design',
       'Asset integration',
       'Level design',
@@ -63,7 +66,7 @@ export const tools = [
   'B2B Outreach',
   'Content Creation',
   'Meta Business Suite',
-  'LinkedIn Campaigns',
+  'Social Media Campaigns',
   'C#',
   'TyranoBuilder',
   'Git',
