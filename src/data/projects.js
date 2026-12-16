@@ -16,7 +16,7 @@ export const categories = [
   {
     id: 'game-design',
     label: 'Game design',
-    blurb: '2D and 3D games built in Unity with C# and TyranoBuilder.',
+    blurb: 'Interactive 2D, 3D, and web games built with Unity, C#, TyranoBuilder, and more.',
     thumb: img('scales-4.webp'),
   },
   {
