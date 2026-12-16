@@ -8,6 +8,7 @@ export function CampaignMockups({ mockups }) {
     phonePosts = [],
     shortsPosts = [],
     shortsHandle,
+    shortsMeta,
     laptopUrl,
     laptopScreenshot,
     laptopAlt,
@@ -73,6 +74,11 @@ export function CampaignMockups({ mockups }) {
                 <strong>{shortsHandle}</strong>
                 <span>Shorts</span>
               </div>
+              {shortsMeta && (
+                <div className="phone-frame__profile phone-frame__profile--dark">
+                  <span>{shortsMeta}</span>
+                </div>
+              )}
               <div className="phone-frame__grid">
                 {shortsPosts.map((p, idx) => (
                   <div className="phone-frame__cell" key={idx}>
