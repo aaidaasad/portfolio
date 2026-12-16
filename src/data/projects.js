@@ -1100,7 +1100,7 @@ export const projects = [
     summary: 'Halloween residence party photography at UTM Principal Alexandra Gillespie’s house at Lislehurst.',
     cover: img('photo/spooktacular/spooktacular-01.webp'),
     gallery: photoSet('spooktacular', 60, 'Spooktacular Halloween residence party at Lislehurst').map((item, idx) =>
-      idx >= 48
+      idx >= 48 || [39, 40, 41, 42].includes(idx)
         ? { ...item, src: img(`photo/spooktacular/spooktacular-${String(idx + 1).padStart(2, '0')}.jpg`) }
         : item
     ),
