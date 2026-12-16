@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom';
 import { Hero } from './Hero';
 import { Tools } from './Tools';
 import { About } from './About';
+import { Platforms } from './Platforms';
 import { Ring } from './Ring';
 import { Work } from './Work';
 import { Contact } from './Contact';
@@ -27,6 +28,7 @@ export function Home() {
       <Hero />
       <Tools />
       <About />
+      <Platforms />
       <Work />
       <Ring />
       <Contact />
