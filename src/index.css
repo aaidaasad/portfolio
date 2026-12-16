@@ -627,7 +627,7 @@ h2 { font-size: clamp(2.3rem, 4.2vw, 3.8rem); }
 .phone-frame__profile { padding: 5px 8px 7px; font-size: 0.66rem; color: #555; text-align: center; }
 .phone-frame__profile--dark { color: #aaa; }
 .phone-frame__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 2px; flex: 1; overflow: hidden; border-radius: 0 0 20px 20px; }
-.phone-frame__cell { overflow: hidden; background: #141213; min-height: 0; }
+.phone-frame__cell { overflow: hidden; background: #141213; height: 100%; width: 100%; }
 .phone-frame__cell img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .phone-frame__home { width: 84px; height: 4px; border-radius: 999px; background: rgba(28, 25, 26, 0.28); margin: 8px auto 0; flex-shrink: 0; }
 .phone-frame--dark .phone-frame__home { background: rgba(255, 255, 255, 0.3); }
@@ -635,11 +635,7 @@ h2 { font-size: clamp(2.3rem, 4.2vw, 3.8rem); }
 @media (max-width: 960px) {
   .mockups-grid { flex-wrap: wrap; }
 }
-.phone-frame__notch { width: 72px; height: 14px; background: #1c191a; border-radius: 999px; margin: 0 auto 10px; }
-.phone-frame__bar { display: flex; align-items: center; justify-content: space-between; padding: 0 6px 10px; font-size: 0.78rem; color: #1c191a; border-bottom: 1px solid #eee; margin-bottom: 8px; }
-.phone-frame__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3px; }
-.phone-frame__cell { aspect-ratio: 4 / 5; overflow: hidden; background: #f2ece4; }
-.phone-frame__cell img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.phone-frame__notch { width: 72px; height: 14px; background: #1c191a; border-radius: 999px; margin: 0 auto 6px; }
 
 .laptop-frame { width: 100%; }
 .laptop-frame__screen { background: #1c191a; border-radius: 16px 16px 6px 6px; padding: 10px 10px 12px; box-shadow: 0 24px 48px rgba(42, 10, 18, 0.16); }
