@@ -163,6 +163,92 @@ export const projects = [
     ],
   },
   {
+    slug: 'shaamesuroor',
+    title: 'TCF UTM · Shaam e Suroor',
+    categories: ['marketing-campaigns'],
+    summary: 'Cross university Qawwali charity campaign for The Citizens Foundation UTM, scaling to 1,400+ tickets sold out and 35.8K top Reel views.',
+    cover: img('shaam-1.png'),
+    gallery: [
+      { src: img('shaam-1.png'), alt: 'Shaam e Suroor Qawwali Night campaign overview graphic' },
+      { src: img('shaam-2.png'), alt: 'Four ticket tiers and 11+ university chapter collaborations' },
+      { src: img('shaam-3.png'), alt: 'Sponsors, vendors, and event service partners spotlight' },
+      { src: img('shaam-4.png'), alt: 'Posting cadence and post event recap Reel performance' },
+    ],
+    metrics: [
+      ['1,744', '@tcfutm followers (220 posts)'],
+      ['35.8K', 'Top teaser Reel views (1,938 likes)'],
+      ['1,400+', 'Tickets sold out (1,500 attendees)'],
+      ['66', 'Total posts & Reels (Sep 21 to Nov 8)'],
+    ],
+    description: [
+      'Shaam e Suroor was a large scale charity Qawwali Night featuring Ustad Fareed Ayaz and Abu Muhammad on October 28, 2026 at NUVO Event Space in Brampton, presented by K&K Entertainments with TCF UofT and TCF UTM (50% of proceeds donated to The Citizens Foundation Canada to build schools in Pakistan).',
+      'Across a 7 week campaign from September 21 to November 8, 66 coordinated posts and Reels ran across @tcfutm, @tcfuoft, @k.k.entertainments, and 11+ collaborating university chapters—ramping from 1 teaser every 2 days up to 3 to 5 posts per day during sponsor week (Oct 20 to 27) and 4 simultaneous campus Reels on Oct 21, followed by 7 post event recap Reels.',
+    ],
+    facts: [
+      ['Organization', 'The Citizens Foundation UTM (@tcfutm)'],
+      ['Event Date', 'October 28, 2026 · NUVO Event Space'],
+      ['Collaborators', '11+ TCF & PSA university chapters'],
+      ['Outcome', '1,400+ tickets sold out (1,500 guests)'],
+    ],
+    points: [
+      ['Tiered ticket urgency', 'Moved buyers through 4 clear price tiers ($48 Early Bird, $54 Tier 1, $59 Tier 2, $62 Final Tier) with milestone updates at 600+ tickets and Tier 1 sellout.'],
+      ['Campus collab Reels', 'Partnered with 11+ university chapters (@tcfutsc, @tcflaurier, @tcf.guelph, @psa.otu, @psa.utsc, @psayorku, and more) pushing 10K to 21.5K views per Reel.'],
+      ['Sponsor & vendor rollout', 'Designed dedicated midnight navy and gold spotlight cards for 12 sponsors, 9 cultural vendors, and 6 event partners, plus 7 post event recap Reels.'],
+    ],
+    sections: [
+      {
+        eyebrow: 'Campaign Phases',
+        heading: 'Posting Cadence & Content Mix',
+        intro: '66 total posts and Reels structured across four phases with a unified midnight navy and gold visual theme.',
+        cards: [
+          {
+            meta: 'Phase 1 · Sep 21 to Oct 4 (3 to 4 posts/wk)',
+            title: 'Teasers & Performer Reveal',
+            copy: 'Campus teaser Reels (35.8K and 11.4K views), official announcement (386 likes, 14 reposts), Early Bird ($48), Tier 1 ($54), and Guess the Performer giveaway (64 comments).',
+            cta: 'Built early waitlists & artist hype',
+          },
+          {
+            meta: 'Phase 2 · Oct 5 to Oct 19 (1 to 2 posts/day)',
+            title: 'Cross Campus Reels & Ticket Milestones',
+            copy: 'University collab Reels from @tcfutsc (21.5K), @psa.otu (20.2K), @tcflaurier (14.3K), and @psayorku (13.2K), alongside 600+ sold, Tier 1 Sold Out, and outfit inspo.',
+            cta: 'Drove multi campus ticket sales',
+          },
+          {
+            meta: 'Phase 3 · Oct 20 to Oct 28 (3 to 5 posts/day)',
+            title: 'Sponsor, Vendor & Final Countdown',
+            copy: 'Dedicated spotlights for Title (@almustafacanada, @pizzakarachi), Platinum, Gold, and Silver sponsors, 9 vendors, @namkeen.canada dinner menu, itinerary, and parking Reel.',
+            cta: '75 Final Tier tickets sold out Oct 28',
+          },
+          {
+            meta: 'Phase 4 · Nov 1 to Nov 8 (1 post/day)',
+            title: 'Event Recaps & Thank You Reels',
+            copy: '7 recap Reels including K&K Recap (704 likes, 47 comments), Official Aftermovie (12.1K views), TCF UTM Thank You (6.6K views), Fits of the Night (3K), and Digi Cam Dump.',
+            cta: 'Closed the loop for 1,500 attendees',
+          },
+        ],
+      },
+      {
+        eyebrow: 'Verified Performance',
+        heading: 'Top Performing Posts & Reels',
+        intro: 'Observed engagement across @tcfutm, @tcfuoft, @k.k.entertainments, and collaborating campus accounts.',
+        columns: ['Post / Reel', 'Account & Date', 'Observed Stats'],
+        rows: [
+          ['Campus Teaser Reel (DdknOilxZPg)', '@tcfutm · Sep 21', '35.8K views · 1,938 likes · 20 comments'],
+          ['UTSC Promo Reel (Dd-CF6VKjuc)', '@tcfutsc · Oct 1', '21.5K views · 8 comments'],
+          ['Ontario Tech Promo Reel (DeaWxlXTdQ9)', '@psa.otu · Oct 12', '20.2K views · 236 likes · 19 comments'],
+          ['Tomorrow Countdown Reel (DfBT1fST_px)', '@psa.otu & @tcfutm · Oct 27', '18.8K views · 158 likes · 39 comments'],
+          ['Official Aftermovie (DfWBHcsPePS)', '@k.k.entertainments · Nov 5', '12.1K views · 10 chapters tagged'],
+          ['K&K Recap Reel (DfN-H1OPx05)', '@k.k.entertainments · Nov 1', '704 likes · 47 comments'],
+          ['Official Announcement & Artist Reveal', '@tcfuoft & @k.k.entertainments', '386 likes (14 reposts) & 371 likes (40 comments)'],
+        ],
+      },
+    ],
+    links: [
+      { label: 'TCF UTM Instagram', href: 'https://www.instagram.com/tcfutm/' },
+      { label: 'TCF UTM Linktree', href: 'https://linktr.ee/tcf.utm' },
+    ],
+  },
+  {
     slug: 'utmjeopardy',
     title: 'UTM Staff Holiday Party Jeopardy',
     categories: ['website-design', 'game-design'],
@@ -569,6 +655,7 @@ export const projects = [
 
 const mixedOrder = [
   'gatemaster',
+  'shaamesuroor',
   'utmjeopardy',
   'sanddunelampshade',
   'spooktacular',
