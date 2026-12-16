@@ -11,7 +11,7 @@ export function Hero() {
         <h1 className="hero__display">PORTFOLIO</h1>
 
         <div className="hero__center">
-          <span className="eyebrow eyebrow--light">Designer · 3D Artist · Marketing</span>
+          <span className="eyebrow eyebrow--light">Designer · 3D Artist · Digital Marketing</span>
           <p className="hero__sig">Aaida Asad</p>
         </div>
       </div>
