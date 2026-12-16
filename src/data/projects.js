@@ -208,6 +208,7 @@ export const projects = [
         { src: img('gm-art-1.png'), alt: 'Gatemaster BUILD post' },
       ],
       shortsHandle: '@GatemasterTech',
+      shortsMeta: '101 subscribers · YouTube Shorts',
       shortsPosts: [
         { src: img('gm-short-1.png'), alt: 'The 5 Words That Signal You Lost the Deal' },
         { src: img('gm-short-2.png'), alt: 'How to Engage Employees With Better Questions' },
@@ -215,6 +216,9 @@ export const projects = [
         { src: img('gm-short-4.png'), alt: 'The Day You Find Your WHY Changes Everything' },
         { src: img('gm-short-1.png'), alt: 'The 5 Words That Signal You Lost the Deal' },
         { src: img('gm-short-2.png'), alt: 'How to Engage Employees With Better Questions' },
+        { src: img('gm-short-3.png'), alt: 'He Was Found in a Box on a Battlefield' },
+        { src: img('gm-short-4.png'), alt: 'The Day You Find Your WHY Changes Everything' },
+        { src: img('gm-short-1.png'), alt: 'The 5 Words That Signal You Lost the Deal' },
       ],
     },
   },
