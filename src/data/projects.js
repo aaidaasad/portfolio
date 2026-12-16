@@ -61,60 +61,6 @@ export const categories = [
     blurb: 'Edited event photography capturing candid moments and celebrations.',
     thumb: img('photo/spooktacular/spooktacular-01.webp'),
   },
-  {
-    slug: 'spooktacular',
-    title: 'Spooktacular',
-    categories: ['photography'],
-    summary: 'Halloween residence party photography at UTM Principal Alexandra Gillespie’s house at Lislehurst.',
-    cover: img('photo/spooktacular/spooktacular-01.webp'),
-    gallery: photoSet('spooktacular', 60, 'Spooktacular Halloween residence party at Lislehurst'),
-    description: [
-      'Event photography from Spooktacular, a Halloween residence party hosted at UTM Principal Alexandra Gillespie’s house at Lislehurst.',
-      'Each photo was selected for sharp focus and framing, then color graded to balance daytime lawn setups with warm evening lighting.',
-    ],
-    facts: [
-      ['Event', 'Spooktacular Halloween Party'],
-      ['Location', 'Lislehurst, UTM'],
-      ['Type', 'Event photography'],
-      ['Gallery', '60 selected photos'],
-    ],
-  },
-  {
-    slug: 'staffholidayparty',
-    title: 'Annual Staff Holiday Party 2026',
-    categories: ['photography'],
-    summary: 'Event photography covering the 2026 UTM Annual Staff Holiday Party.',
-    cover: img('photo/holiday_party/holiday_party-01.webp'),
-    gallery: photoSet('holiday_party', 60, 'UTM Annual Staff Holiday Party 2026'),
-    description: [
-      'Full event coverage from the 2026 Annual Staff Holiday Party at the University of Toronto Mississauga, capturing candid group moments, food tables, games, and activities.',
-      'Photos were filtered for crisp angles and edited for natural warmth and balanced indoor lighting.',
-    ],
-    facts: [
-      ['Event', 'Annual Staff Holiday Party 2026'],
-      ['Location', 'University of Toronto Mississauga'],
-      ['Type', 'Event photography'],
-      ['Gallery', '60 selected photos'],
-    ],
-  },
-  {
-    slug: 'examjam',
-    title: 'Exam Jam',
-    categories: ['photography'],
-    summary: 'Candid event photography from UTM’s Exam Jam study and wellness showcase.',
-    cover: img('photo/exam_jam/exam_jam-01.webp'),
-    gallery: photoSet('exam_jam', 60, 'UTM Exam Jam campus event'),
-    description: [
-      'Event coverage from UTM’s Exam Jam, highlighting board game tables, interactive booths, student activities, and candid moments around campus.',
-      'Each selected shot was color corrected and sharpened for clean, natural presentation.',
-    ],
-    facts: [
-      ['Event', 'Exam Jam'],
-      ['Location', 'University of Toronto Mississauga'],
-      ['Type', 'Event photography'],
-      ['Gallery', '60 selected photos'],
-    ],
-  },
 ];
 
 export const projects = [
