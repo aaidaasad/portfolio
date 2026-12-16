@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight } from 'react-bootstrap-icons';
 import { bySlug, categories, labelsFor, projects } from '../data/projects';
 import { Gallery } from './Gallery';
 import { StlViewer } from './StlViewer';
+import { EmbedViewer } from './EmbedViewer';
 
 export function ProjectPage() {
   const { slug } = useParams();
@@ -93,6 +94,12 @@ export function ProjectPage() {
           </div>
         </aside>
       </div>
+
+      {p.embed && (
+        <div className="wrap project__stl">
+          <EmbedViewer items={p.embed} title={p.title} />
+        </div>
+      )}
 
       {p.stl && (
         <div className="wrap project__stl">

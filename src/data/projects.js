@@ -23,7 +23,7 @@ export const categories = [
     id: 'website-design',
     label: 'Website design',
     blurb: 'Responsive websites, layouts, and interactive web experiences.',
-    thumb: null,
+    thumb: img('jeopardy-board.png'),
   },
   {
     id: 'marketing-campaigns',
@@ -58,6 +58,46 @@ export const categories = [
 ];
 
 export const projects = [
+  {
+    slug: 'utmjeopardy',
+    title: 'UTM Staff Holiday Party Jeopardy',
+    categories: ['website-design', 'game-design'],
+    summary: 'Custom web Jeopardy game, live phone buzzer system, and event posters built for the Annual UTM Staff Holiday Party 2026.',
+    cover: img('jeopardy-board.png'),
+    gallery: [
+      { src: img('jeopardy-board.png'), alt: 'UTM Through Time Jeopardy game board' },
+      { src: img('jeopardy-buzzer.png'), alt: 'UTM Jeopardy live phone buzzer screen' },
+    ],
+    embed: [
+      { label: 'First Jeopardy', url: 'https://utmjeopardy26.netlify.app/' },
+      { label: 'Second Jeopardy', url: 'https://jeopardyutmold.netlify.app/' },
+      { label: 'Player Buzzer', url: 'https://jeopardybuzzer.netlify.app/play.html', mobile: true },
+      { label: 'Host Buzzer', url: 'https://jeopardybuzzer.netlify.app/', mobile: true },
+    ],
+    description: [
+      'Built for the Annual UTM Staff Holiday Party 2026, this project pairs two custom UTM themed Jeopardy web boards with a real time phone buzzer system and matching event signage.',
+      'Staff scan the QR code poster to join from their phones as a team, while the host controls buzzers, tracks scores, and runs both rounds from a dedicated host screen.',
+    ],
+    facts: [
+      ['Event', 'Annual UTM Staff Holiday Party 2026'],
+      ['Built with', 'HTML, CSS, JavaScript'],
+      ['Hosting', 'Netlify'],
+      ['Posters', 'Canva (QR Code & Rules Sheet)'],
+    ],
+    points: [
+      ['Two Jeopardy boards', 'Custom UTM trivia boards featuring Name That Building, UTM History, and Then and Now.'],
+      ['Live buzzer system', 'Players join by team name on their phones while the host unlocks buzzers from a separate control screen.'],
+      ['Event posters', 'Designed a matching Buzzer QR Code poster and Rules Sheet poster for guests at the tables.'],
+    ],
+    links: [
+      { label: 'Open First Jeopardy', href: 'https://utmjeopardy26.netlify.app/' },
+      { label: 'Open Second Jeopardy', href: 'https://jeopardyutmold.netlify.app/' },
+      { label: 'Open Player Buzzer', href: 'https://jeopardybuzzer.netlify.app/play.html' },
+      { label: 'Open Host Buzzer', href: 'https://jeopardybuzzer.netlify.app/' },
+      { label: 'Buzzer QR Code Poster', href: 'https://canva.link/51yj3ve70qpetxe' },
+      { label: 'Rules Sheet Poster', href: 'https://canva.link/l0s99y5mjgeg1pu' },
+    ],
+  },
   {
     slug: 'behindthescreen',
     title: 'Behind the Screen',
@@ -343,6 +383,7 @@ export const labelsFor = (p) => p.categories.map((id) => categories.find((c) => 
 
 export const ringPanels = [
   ['scalesofgreed', 'scales-1.webp'],
+  ['utmjeopardy', 'jeopardy-board.png'],
   ['sanddunelampshade', 'dune-off-1.jpg', true],
   ['sultanique', 'sultanique-2.webp'],
   ['shadowsofjustice', 'shadows-5.webp'],
