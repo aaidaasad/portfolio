@@ -121,16 +121,16 @@ export function ProjectPage() {
         </div>
       )}
 
-      <Link to={`/projects/${next.slug}`} className="next">
-        <img src={next.cover} alt="" loading="lazy" />
-        <span className="wrap next__inner">
-          <span>
+      <div className="wrap next-wrap">
+        <Link to={`/projects/${next.slug}`} className="next">
+          <img src={next.cover} alt="" loading="lazy" />
+          <span className="next__meta">
             <small>Next project</small>
             <strong>{next.title}</strong>
           </span>
           <span className="round" aria-hidden="true"><ArrowRight /></span>
-        </span>
-      </Link>
+        </Link>
+      </div>
     </article>
   );
 }

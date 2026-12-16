@@ -1,9 +1,21 @@
-import { useRef, useState } from 'react';
-import { ChevronLeft, ChevronRight } from 'react-bootstrap-icons';
+import { useEffect, useRef, useState } from 'react';
+import { ChevronLeft, ChevronRight, XLg } from 'react-bootstrap-icons';
 
 export function Gallery({ images, title }) {
   const track = useRef(null);
   const [index, setIndex] = useState(0);
+  const [lightbox, setLightbox] = useState(null);
+
+  useEffect(() => {
+    if (lightbox === null) return undefined;
+    const onKey = (e) => {
+      if (e.key === 'Escape') setLightbox(null);
+      if (e.key === 'ArrowLeft') setLightbox((v) => (v > 0 ? v - 1 : v));
+      if (e.key === 'ArrowRight') setLightbox((v) => (v < images.length - 1 ? v + 1 : v));
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [lightbox, images.length]);
 
   const go = (i) => {
     const n = Math.max(0, Math.min(images.length - 1, i));
@@ -26,6 +38,52 @@ export function Gallery({ images, title }) {
       </div>
     );
   }
+
+  if (images.length > 10) {
+    return (
+      <>
+        <div className="photo-grid" role="group" aria-label={`${title} photo gallery`}>
+          {images.map((g, idx) => (
+            <button
+              type="button"
+              key={`${g.src}-${idx}`}
+              className="photo-grid__item"
+              onClick={() => setLightbox(idx)}
+              aria-label={`View photo ${idx + 1} of ${images.length}`}
+            >
+              <img src={g.src} alt={g.alt} loading="lazy" />
+            </button>
+          ))}
+        </div>
+        {lightbox !== null && (
+          <div className="lightbox" role="dialog" aria-modal="true" onClick={() => setLightbox(null)}>
+            <button type="button" className="round lightbox__close" aria-label="Close" onClick={() => setLightbox(null)}><XLg /></button>
+            <button
+              type="button"
+              className="round lightbox__nav"
+              aria-label="Previous photo"
+              disabled={lightbox === 0}
+              onClick={(e) => { e.stopPropagation(); setLightbox(lightbox - 1); }}
+            >
+              <ChevronLeft />
+            </button>
+            <img src={images[lightbox].src} alt={images[lightbox].alt} onClick={(e) => e.stopPropagation()} />
+            <button
+              type="button"
+              className="round lightbox__nav"
+              aria-label="Next photo"
+              disabled={lightbox === images.length - 1}
+              onClick={(e) => { e.stopPropagation(); setLightbox(lightbox + 1); }}
+            >
+              <ChevronRight />
+            </button>
+            <span className="lightbox__count">{lightbox + 1} of {images.length}</span>
+          </div>
+        )}
+      </>
+    );
+  }
+
   return (
     <div className="gallery" role="group" aria-label={`${title} images`}>
       <div className="gallery__track" ref={track} onScroll={onScroll} tabIndex="0">

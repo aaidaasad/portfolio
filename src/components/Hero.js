@@ -13,7 +13,7 @@ export function Hero() {
         <h1 className="hero__display">PORTFOLIO</h1>
 
         <div className="hero__center">
-          <span className="eyebrow eyebrow--light">Designer · 3D Artist · Marketing Campaigns</span>
+          <span className="eyebrow eyebrow--light">Designer · 3D Artist · Marketing</span>
           <p className="hero__sig">Aaida Asad</p>
           <div className="hero__actions">
             <Link to="/work" className="btn btn--light">View work</Link>
