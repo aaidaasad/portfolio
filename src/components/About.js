@@ -10,7 +10,7 @@ export function About() {
           <span className="eyebrow">About me</span>
           <h2>Hi, I’m Aaida.</h2>
           <p className="lead">
-            I’m a CCIT and TCS double major at the University of Toronto Mississauga. I build games in Unity, design and 3D print products in Maya and Fusion 360, illustrate in Adobe Illustrator, and run marketing campaigns for campus clubs and tech teams.
+            I’m a CCIT and TCS double major at the University of Toronto Mississauga. I build games in Unity, design and 3D print products in Maya and Fusion 360, illustrate in Adobe Illustrator, and create marketing campaigns and visual identities for student organizations and tech companies.
           </p>
           <div className="skills">
             {skills.map((s, idx) => (
