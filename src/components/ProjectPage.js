@@ -5,6 +5,7 @@ import { bySlug, categories, labelsFor, projects } from '../data/projects';
 import { Gallery } from './Gallery';
 import { StlViewer } from './StlViewer';
 import { EmbedViewer } from './EmbedViewer';
+import { ReelHighlights } from './ReelHighlights';
 
 export function ProjectPage() {
   const { slug } = useParams();
@@ -117,6 +118,16 @@ export function ProjectPage() {
             loading="lazy"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen
+          />
+        </div>
+      )}
+
+      {p.reels && p.reels.length > 0 && (
+        <div className="wrap case-sections">
+          <ReelHighlights
+            reels={p.reels}
+            eyebrow={p.reelsEyebrow}
+            heading={p.reelsHeading}
           />
         </div>
       )}
