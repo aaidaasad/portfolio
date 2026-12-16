@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight } from 'react-bootstrap-icons';
 import { bySlug, categories, labelsFor, projects } from '../data/projects';
 import { Gallery } from './Gallery';
 import { StlViewer } from './StlViewer';
+import { GlbViewer } from './GlbViewer';
 import { EmbedViewer } from './EmbedViewer';
 import { ReelHighlights } from './ReelHighlights';
 import { CampaignMockups } from './CampaignMockups';
@@ -40,11 +41,25 @@ export function ProjectPage() {
         </div>
       </header>
 
-      <div className="project__media">
-        <div className="wrap">
-          <Gallery images={p.gallery} title={p.title} />
+      {(p.stl || p.glb?.top) && (
+        <div className="project__media">
+          <div className="wrap">
+            {p.stl ? (
+              <StlViewer parts={p.stl.parts} lampMode={p.stl.lampMode} title={p.title} />
+            ) : (
+              <GlbViewer modelId={p.glb.id} models={p.glb.models} title={p.title} />
+            )}
+          </div>
         </div>
-      </div>
+      )}
+
+      {p.gallery && p.gallery.length > 0 && !(p.glb && p.glb.hideGallery) && (
+        <div className={p.stl ? 'wrap project__stl' : 'project__media'}>
+          <div className={p.stl ? '' : 'wrap'}>
+            <Gallery images={p.gallery} title={p.title} />
+          </div>
+        </div>
+      )}
 
       {p.metrics && p.metrics.length > 0 && (
         <div className="wrap project__metrics" aria-label="Campaign highlights">
@@ -103,9 +118,9 @@ export function ProjectPage() {
         </div>
       )}
 
-      {p.stl && (
+      {p.glb && !p.glb.top && (
         <div className="wrap project__stl">
-          <StlViewer parts={p.stl.parts} lampMode={p.stl.lampMode} title={p.title} />
+          <GlbViewer modelId={p.glb.id} models={p.glb.models} title={p.title} />
         </div>
       )}
 

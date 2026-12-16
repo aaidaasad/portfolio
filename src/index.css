@@ -592,6 +592,10 @@ h2 { font-size: clamp(2.3rem, 4.2vw, 3.8rem); }
   .platforms__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 14px; }
 }
 
+.glb-canvas { width: 100%; height: 100%; display: block; }
+.glb-switcher { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.glb-switcher .pill { font-size: 0.78rem; padding: 6px 12px; }
+
 .reels-section .case-section__head { margin-bottom: 28px; }
 .reels-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
 .reel-card { appearance: none; border: 0; background: none; padding: 0; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 10px; color: var(--ink); }
