@@ -1412,14 +1412,14 @@ export const inCategory = (id) =>
 export const labelsFor = (p) => p.categories.map((id) => categories.find((c) => c.id === id).label).join(', ');
 
 export const ringPanels = [
-  ['gatemaster', 'gm-art-1.png'],
-  ['soj-telephone', 'soj-telephone.png'],
-  ['scalesofgreed', 'scales-1.webp'],
-  ['utmjeopardy', 'jeopardy-board.png'],
-  ['soj-office-table', 'soj-office-table.png'],
+  ['glowarchives', 'glow-art-1.png'],
   ['sanddunelampshade', 'dune-off-1.jpg', true],
-  ['shaamesuroor', 'shaam-art-1.png'],
-  ['soj-file-cabinet', 'soj-file-cabinet.png'],
+  ['gatemaster', 'gm-art-1.png'],
+  ['shadowsofjustice', 'shadows-4.webp'],
+  ['utmjeopardy', 'jeopardy-board.png'],
+  ['soj-telephone', 'soj-telephone.png'],
+  ['secondlookutm', 'secondlook.png'],
+  ['mehfilesamaa', 'mehfil-art-1.png'],
+  ['scalesofgreed', 'scales-1.webp'],
   ['sultanique', 'sultanique-2.webp'],
-  ['spooktacular', 'photo/spooktacular/spooktacular-01.webp'],
 ].map(([slug, file, contain]) => ({ slug, src: img(file), contain: Boolean(contain) }));

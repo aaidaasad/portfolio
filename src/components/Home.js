@@ -12,7 +12,7 @@ export function Home() {
   const arrived = useRef(false);
 
   useEffect(() => {
-    document.title = 'Aaida Asad · Game, 3D, Graphic & Campaign Designer';
+    document.title = 'Aaida Asad';
     if (state?.keepScroll) return;
     const section = pathname.split('/')[1];
     const el = section && document.getElementById(section);
