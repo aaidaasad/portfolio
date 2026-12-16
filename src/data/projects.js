@@ -35,7 +35,7 @@ export const categories = [
     id: 'marketing-campaigns',
     label: 'Marketing campaigns',
     blurb: 'Social media campaigns, content strategy, and promotional visuals.',
-    thumb: null,
+    thumb: img('gatemaster-1.png'),
   },
   {
     id: 'logo-design',
@@ -64,6 +64,45 @@ export const categories = [
 ];
 
 export const projects = [
+  {
+    slug: 'gatemaster',
+    title: 'Gatemaster Technology & Live with Sondra',
+    categories: ['marketing-campaigns'],
+    summary: 'Summer marketing internship campaign for Gatemaster Tech, spotlighting the Gatemaster BUILD launch, LinkedIn B2B content, and Live with Sondra YouTube Shorts.',
+    cover: img('gatemaster-1.png'),
+    gallery: [
+      { src: img('gatemaster-1.png'), alt: 'Gatemaster BUILD product launch campaign graphic' },
+      { src: img('gatemaster-2.png'), alt: 'Live with Sondra YouTube and LinkedIn series promo graphic' },
+      { src: img('gatemaster-3.png'), alt: 'YouTube Shorts over Instagram Reels performance breakdown' },
+    ],
+    metrics: [
+      ['59,436', 'YouTube views (@LivewithSondra)'],
+      ['193', 'Videos & Shorts published'],
+      ['215', 'Instagram followers (@gatemastertech)'],
+      ['99', 'YouTube subscribers'],
+    ],
+    description: [
+      'During my summer internship at Gatemaster Technology, a ticketing, POS, and access control provider for theme parks, waterparks, and attractions, I built campaign assets across LinkedIn, Instagram, and YouTube—centering on the rollout of Gatemaster BUILD, their custom AI and engineering integration service for venue operators.',
+      'While LinkedIn anchored B2B decision maker outreach alongside @gatemastertech on Instagram (215 followers, 2,876 posts), we intentionally prioritized YouTube Shorts over Instagram Reels for Live with Sondra clips because Shorts consistently pulled far higher views and reach, helping drive @LivewithSondra to 59,436 total views across 193 videos.',
+    ],
+    facts: [
+      ['Role', 'Summer Marketing Intern'],
+      ['Product Launch', 'Gatemaster BUILD'],
+      ['Channels', 'LinkedIn, YouTube, Instagram'],
+      ['Accounts', '@gatemastertech · @LivewithSondra'],
+    ],
+    points: [
+      ['Gatemaster BUILD launch', 'Positioned Gatemaster BUILD for attraction operators looking to connect custom workflows to ticketing, POS, and access control.'],
+      ['Shorts over Reels', 'Focused on vertical YouTube Shorts from Live with Sondra episodes instead of Reels because Shorts generated much stronger view counts.'],
+      ['LinkedIn B2B & IAAPA', 'Paired LinkedIn executive posts and Live with Sondra episodes (Chris Voss, Water Wizz, Venue AI) with Gatemaster’s IAAPA Expo 2026 presence.'],
+    ],
+    links: [
+      { label: 'Gatemaster Website', href: 'https://gatemaster.com/' },
+      { label: 'Live with Sondra YouTube', href: 'https://www.youtube.com/@LivewithSondra' },
+      { label: 'Gatemaster Instagram', href: 'https://www.instagram.com/gatemastertech/' },
+      { label: 'Gatemaster LinkedIn', href: 'https://www.linkedin.com/company/gatemastertech/' },
+    ],
+  },
   {
     slug: 'utmjeopardy',
     title: 'UTM Staff Holiday Party Jeopardy',
@@ -470,6 +509,7 @@ export const projects = [
 ];
 
 const mixedOrder = [
+  'gatemaster',
   'utmjeopardy',
   'sanddunelampshade',
   'spooktacular',
