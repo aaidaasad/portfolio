@@ -1,7 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { useLocation } from 'react-router-dom';
 import { Hero } from './Hero';
-import { Tools } from './Tools';
 import { About } from './About';
 import { Platforms } from './Platforms';
 import { Ring } from './Ring';
@@ -26,7 +25,6 @@ export function Home() {
   return (
     <>
       <Hero />
-      <Tools />
       <About />
       <Platforms />
       <Work />

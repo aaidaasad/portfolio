@@ -9,6 +9,8 @@ export function CampaignMockups({ mockups }) {
     shortsPosts = [],
     shortsHandle,
     shortsMeta,
+    shortsBadge = 'Shorts',
+    shortsLabel = 'YouTube Shorts',
     laptopUrl,
     laptopScreenshot,
     laptopAlt,
@@ -67,12 +69,12 @@ export function CampaignMockups({ mockups }) {
 
         {shortsPosts.length > 0 && (
           <div className="mockup-card mockup-card--phone">
-            <div className="phone-frame phone-frame--dark" aria-label={`YouTube Shorts for ${shortsHandle}`}>
+            <div className="phone-frame phone-frame--dark" aria-label={`${shortsLabel} for ${shortsHandle}`}>
               <div className="phone-frame__notch" aria-hidden="true" />
               <div className="phone-frame__bar">
                 <span>&lsaquo;</span>
                 <strong>{shortsHandle}</strong>
-                <span>Shorts</span>
+                <span>{shortsBadge}</span>
               </div>
               {shortsMeta && (
                 <div className="phone-frame__profile phone-frame__profile--dark">
@@ -88,7 +90,7 @@ export function CampaignMockups({ mockups }) {
               </div>
               <div className="phone-frame__home" aria-hidden="true" />
             </div>
-            <span className="mockup-card__label">YouTube Shorts</span>
+            <span className="mockup-card__label">{shortsLabel}</span>
           </div>
         )}
 
