@@ -529,6 +529,30 @@ h2 { font-size: clamp(2.3rem, 4.2vw, 3.8rem); }
 .project__video h2 { color: var(--maroon); margin-bottom: 20px; }
 .project__video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; background: var(--oxblood); }
 
+.case-sections { display: flex; flex-direction: column; gap: clamp(44px, 6vw, 72px); padding-bottom: clamp(56px, 7vw, 96px); }
+.case-section { padding-top: clamp(32px, 4vw, 48px); border-top: 1px solid var(--line); }
+.case-section__head h2 { color: var(--maroon); font-size: clamp(1.9rem, 3.2vw, 2.8rem); }
+.case-section__head .lead { margin-top: 12px; color: var(--ink-soft); }
+.case-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 26px; }
+.case-card {
+  display: flex; flex-direction: column; gap: 8px; padding: 20px;
+  background: var(--cream-soft); border: 1px solid var(--line); border-radius: 8px;
+}
+.case-card small { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--maroon); }
+.case-card h3 { font-family: var(--serif); font-weight: 400; font-size: 1.35rem; color: var(--ink); line-height: 1.15; }
+.case-card p { font-size: 0.92rem; line-height: 1.5; color: var(--ink-soft); flex: 1; }
+.case-card__cta { font-size: 0.82rem; font-weight: 600; color: var(--maroon); padding-top: 8px; border-top: 1px solid var(--line); }
+.case-table-wrap { margin-top: 24px; overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--cream-soft); }
+.case-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.92rem; }
+.case-table th {
+  padding: 13px 16px; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--maroon); border-bottom: 1px solid var(--line); background: var(--cream);
+}
+.case-table td { padding: 12px 16px; border-bottom: 1px solid var(--line); color: var(--ink); vertical-align: top; }
+.case-table tr:last-child td { border-bottom: 0; }
+@media (max-width: 960px) { .case-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 580px) { .case-cards { grid-template-columns: minmax(0, 1fr); } }
+
 .next-wrap { padding-bottom: clamp(44px, 6vw, 72px); }
 .next {
   display: grid; grid-template-columns: 92px 1fr auto; align-items: center; gap: 20px;

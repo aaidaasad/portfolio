@@ -121,6 +121,50 @@ export function ProjectPage() {
         </div>
       )}
 
+      {p.sections && p.sections.length > 0 && (
+        <div className="wrap case-sections">
+          {p.sections.map((sec) => (
+            <section className="case-section" key={sec.heading}>
+              <div className="case-section__head">
+                <span className="eyebrow">{sec.eyebrow}</span>
+                <h2>{sec.heading}</h2>
+                {sec.intro && <p className="lead">{sec.intro}</p>}
+              </div>
+              {sec.cards && (
+                <div className="case-cards">
+                  {sec.cards.map((c) => (
+                    <div className="case-card" key={c.title}>
+                      <small>{c.meta}</small>
+                      <h3>{c.title}</h3>
+                      <p>{c.copy}</p>
+                      {c.cta && <span className="case-card__cta">{c.cta}</span>}
+                    </div>
+                  ))}
+                </div>
+              )}
+              {sec.rows && (
+                <div className="case-table-wrap">
+                  <table className="case-table">
+                    <thead>
+                      <tr>
+                        {sec.columns.map((col) => <th key={col}>{col}</th>)}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {sec.rows.map((r, ri) => (
+                        <tr key={ri}>
+                          {r.map((cell, ci) => <td key={ci}>{cell}</td>)}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+            </section>
+          ))}
+        </div>
+      )}
+
       <div className="wrap next-wrap">
         <Link to={`/projects/${next.slug}`} className="next">
           <img src={next.cover} alt="" loading="lazy" />
