@@ -156,11 +156,11 @@ export function StlViewer({ parts, title, lampMode = false }) {
     dist: 2.6,
     drag: null,
     auto: true,
-    lit: true,
+    lit: false,
   });
   const [status, setStatus] = useState('loading');
   const [autoRotate, setAutoRotate] = useState(true);
-  const [lit, setLit] = useState(true);
+  const [lit, setLit] = useState(false);
 
   useEffect(() => {
     stateRef.current.auto = autoRotate;

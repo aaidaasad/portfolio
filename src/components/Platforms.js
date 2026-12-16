@@ -1,9 +1,7 @@
 const platforms = [
   {
     name: 'Canva',
-    render: (
-      <span className="plat-word plat-word--script">Canva</span>
-    ),
+    render: <span className="plat-word plat-word--script">Canva</span>,
   },
   {
     name: 'Meta',
@@ -17,43 +15,26 @@ const platforms = [
     ),
   },
   {
-    name: 'Google Analytics',
+    name: 'LinkedIn',
     render: (
       <span className="plat-lockup">
-        <svg viewBox="0 0 24 24" className="plat-icon" aria-hidden="true">
-          <rect x="3" y="14" width="4" height="7" rx="2" fill="currentColor" opacity="0.55" />
-          <rect x="10" y="9" width="4" height="12" rx="2" fill="currentColor" opacity="0.8" />
-          <rect x="17" y="3" width="4" height="18" rx="2" fill="currentColor" />
-        </svg>
-        <span className="plat-stack">
-          <small>Google</small>
-          <span>Analytics</span>
-        </span>
+        <span className="plat-badge">in</span>
+        <span className="plat-word">LinkedIn</span>
       </span>
     ),
   },
   {
-    name: 'HubSpot',
+    name: 'Figma',
     render: (
       <span className="plat-lockup">
         <svg viewBox="0 0 24 24" className="plat-icon" aria-hidden="true">
-          <circle cx="15" cy="9" r="3" fill="none" stroke="currentColor" strokeWidth="2" />
-          <circle cx="7" cy="17" r="2.2" fill="currentColor" />
-          <circle cx="19" cy="17" r="2" fill="currentColor" />
-          <path d="M15 3v3M12.6 10.8l-4 4.5M17.2 11l1.4 4" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" />
+          <rect x="6" y="2.5" width="6" height="6.3" rx="3" fill="none" stroke="currentColor" strokeWidth="1.8" />
+          <rect x="12" y="2.5" width="6" height="6.3" rx="3" fill="none" stroke="currentColor" strokeWidth="1.8" />
+          <rect x="6" y="8.8" width="6" height="6.3" rx="3" fill="none" stroke="currentColor" strokeWidth="1.8" />
+          <circle cx="15" cy="12" r="3.1" fill="none" stroke="currentColor" strokeWidth="1.8" />
+          <path d="M9 15.1h3v3.2a3 3 0 1 1-3-3.2Z" fill="none" stroke="currentColor" strokeWidth="1.8" />
         </svg>
-        <span className="plat-word">HubSpot</span>
-      </span>
-    ),
-  },
-  {
-    name: 'CapCut',
-    render: (
-      <span className="plat-lockup">
-        <svg viewBox="0 0 24 24" className="plat-icon" aria-hidden="true">
-          <path d="M4 7l16 10M20 7L4 17M4 7h12M4 17h12" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-        </svg>
-        <span className="plat-word">CapCut</span>
+        <span className="plat-word">Figma</span>
       </span>
     ),
   },
@@ -90,21 +71,6 @@ const platforms = [
       <span className="plat-lockup">
         <span className="plat-badge">Pr</span>
         <span className="plat-word">Premiere Pro</span>
-      </span>
-    ),
-  },
-  {
-    name: 'Figma',
-    render: (
-      <span className="plat-lockup">
-        <svg viewBox="0 0 24 24" className="plat-icon" aria-hidden="true">
-          <rect x="6" y="2.5" width="6" height="6.3" rx="3" fill="none" stroke="currentColor" strokeWidth="1.8" />
-          <rect x="12" y="2.5" width="6" height="6.3" rx="3" fill="none" stroke="currentColor" strokeWidth="1.8" />
-          <rect x="6" y="8.8" width="6" height="6.3" rx="3" fill="none" stroke="currentColor" strokeWidth="1.8" />
-          <circle cx="15" cy="12" r="3.1" fill="none" stroke="currentColor" strokeWidth="1.8" />
-          <path d="M9 15.1h3v3.2a3 3 0 1 1-3-3.2Z" fill="none" stroke="currentColor" strokeWidth="1.8" />
-        </svg>
-        <span className="plat-word">Figma</span>
       </span>
     ),
   },
@@ -185,24 +151,6 @@ const platforms = [
           <path d="M7 8.2v7.6M9 7l6 3.8" stroke="currentColor" strokeWidth="1.8" />
         </svg>
         <span className="plat-word">Git</span>
-      </span>
-    ),
-  },
-  {
-    name: 'LinkedIn',
-    render: (
-      <span className="plat-lockup">
-        <span className="plat-badge">in</span>
-        <span className="plat-word">LinkedIn</span>
-      </span>
-    ),
-  },
-  {
-    name: 'Notion',
-    render: (
-      <span className="plat-lockup">
-        <span className="plat-badge">N</span>
-        <span className="plat-word">Notion</span>
       </span>
     ),
   },

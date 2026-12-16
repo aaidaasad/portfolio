@@ -1099,7 +1099,11 @@ export const projects = [
     categories: ['photography'],
     summary: 'Halloween residence party photography at UTM Principal Alexandra Gillespie’s house at Lislehurst.',
     cover: img('photo/spooktacular/spooktacular-01.webp'),
-    gallery: photoSet('spooktacular', 60, 'Spooktacular Halloween residence party at Lislehurst'),
+    gallery: photoSet('spooktacular', 60, 'Spooktacular Halloween residence party at Lislehurst').map((item, idx) =>
+      idx >= 48
+        ? { ...item, src: img(`photo/spooktacular/spooktacular-${String(idx + 1).padStart(2, '0')}.jpg`) }
+        : item
+    ),
     description: [
       'Event photography from Spooktacular, a Halloween residence party hosted at UTM Principal Alexandra Gillespie’s house at Lislehurst.',
       'Each photo was selected for sharp focus and framing, then color graded to balance daytime lawn setups with warm evening lighting.',
@@ -1138,8 +1142,12 @@ export const projects = [
     title: 'Exam Jam',
     categories: ['photography'],
     summary: 'Candid event photography from UTM’s Exam Jam study and wellness showcase.',
-    cover: img('photo/exam_jam/exam_jam-01.webp'),
-    gallery: photoSet('exam_jam', 60, 'UTM Exam Jam campus event'),
+    cover: img('photo/exam_jam/exam_jam-01.jpg'),
+    gallery: photoSet('exam_jam', 60, 'UTM Exam Jam campus event').map((item, idx) =>
+      [0, 7, 8].includes(idx)
+        ? { ...item, src: img(`photo/exam_jam/exam_jam-${String(idx + 1).padStart(2, '0')}.jpg`) }
+        : item
+    ),
     description: [
       'Event coverage from UTM’s Exam Jam, highlighting board game tables, interactive booths, student activities, and candid moments around campus.',
       'Each selected shot was color corrected and sharpened for clean, natural presentation.',
@@ -1187,17 +1195,12 @@ export const labelsFor = (p) => p.categories.map((id) => categories.find((c) => 
 export const ringPanels = [
   ['gatemaster', 'gm-art-1.png'],
   ['scalesofgreed', 'scales-1.webp'],
-  ['shaamesuroor', 'shaam-art-1.png'],
   ['utmjeopardy', 'jeopardy-board.png'],
-  ['discodeewanay', 'disco-art-1.png'],
-  ['secondlookutm', 'secondlook.png'],
-  ['mehfilesamaa', 'mehfil-art-1.png'],
   ['sanddunelampshade', 'dune-off-1.jpg', true],
-  ['royalmasquerade', 'royal-art-1.png'],
+  ['shaamesuroor', 'shaam-art-1.png'],
   ['sultanique', 'sultanique-2.webp'],
-  ['shadowsofjustice', 'shadows-5.webp'],
+  ['spooktacular', 'photo/spooktacular/spooktacular-01.webp'],
+  ['secondlookutm', 'secondlook.png'],
   ['lilacbowtray', 'tray-bracelet-1.jpg', true],
   ['behindthescreen', 'behind-3.webp'],
-  ['echoesoftheforest', 'echoes-2.webp'],
-  ['thelastelevator', 'elevator-1.webp'],
 ].map(([slug, file, contain]) => ({ slug, src: img(file), contain: Boolean(contain) }));
