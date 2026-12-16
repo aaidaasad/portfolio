@@ -4,7 +4,6 @@ import { Link, useLocation } from 'react-router-dom';
 export function NavBar() {
   const [solid, setSolid] = useState(false);
   const { pathname } = useLocation();
-  const isProject = pathname.startsWith('/projects/');
 
   useEffect(() => {
     const on = () => setSolid(window.scrollY > 28);
@@ -14,7 +13,7 @@ export function NavBar() {
   }, [pathname]);
 
   return (
-    <header className={`nav ${solid ? 'nav--solid' : ''} ${isProject ? 'nav--dark' : ''}`}>
+    <header className={`nav nav--dark ${solid ? 'nav--solid' : ''}`}>
       <Link to="/" className="wordmark nav__mark" aria-label="Aaida Asad, home" />
       <nav aria-label="Main">
         <Link to="/about">About</Link>

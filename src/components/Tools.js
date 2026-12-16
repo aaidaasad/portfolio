@@ -9,7 +9,7 @@ export function Tools() {
             {tools.map((t) => (
               <li key={t}>
                 <span>{t}</span>
-                <i className="star star--sm" aria-hidden="true" />
+                <span aria-hidden="true">·</span>
               </li>
             ))}
           </ul>

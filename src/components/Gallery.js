@@ -33,10 +33,12 @@ export function Gallery({ images, title }) {
           <img key={`${g.src}-${idx}`} src={g.src} alt={g.alt} className={g.fit === 'contain' ? 'is-contain' : ''} />
         ))}
       </div>
-      <div className="gallery__bar wrap">
+      <div className="gallery__bar">
         <span>{index + 1} of {images.length}</span>
-        <button type="button" className="round" aria-label="Previous image" disabled={index === 0} onClick={() => go(index - 1)}><ChevronLeft /></button>
-        <button type="button" className="round" aria-label="Next image" disabled={index === images.length - 1} onClick={() => go(index + 1)}><ChevronRight /></button>
+        <div className="gallery__btns">
+          <button type="button" className="round" aria-label="Previous image" disabled={index === 0} onClick={() => go(index - 1)}><ChevronLeft /></button>
+          <button type="button" className="round" aria-label="Next image" disabled={index === images.length - 1} onClick={() => go(index + 1)}><ChevronRight /></button>
+        </div>
       </div>
     </div>
   );

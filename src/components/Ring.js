@@ -100,9 +100,10 @@ export function Ring() {
       }}
     >
       <div className="wrap ring__head">
-        <div>
-          <span className="eyebrow eyebrow--light">Featured Showcase</span>
-          <h2>A look around</h2>
+        <div className="ring__title">
+          <span className="ring__rule" aria-hidden="true" />
+          <h2>Featured Work</h2>
+          <span className="ring__rule" aria-hidden="true" />
         </div>
         <div className="ring__controls">
           <button type="button" className="round" aria-label="Turn left" onClick={() => turn(-1)}><ChevronLeft /></button>
@@ -140,7 +141,9 @@ export function Ring() {
                   if (m.current.moved <= 6 || e.detail === 0) navigate(`/projects/${p.slug}`);
                 }}
               >
-                <img src={p.src} alt="" draggable="false" />
+                <span className={`ring__media ${p.contain ? 'is-contain' : ''}`}>
+                  <img src={p.src} alt="" draggable="false" />
+                </span>
                 <span className="ring__cap">
                   <small>{labelsFor(proj)}</small>
                   <strong>{proj.title}</strong>

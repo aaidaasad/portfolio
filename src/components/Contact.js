@@ -28,7 +28,7 @@ export function Contact() {
       <div className="wrap contact__grid">
         <div>
           <h2>Get in touch</h2>
-          <p className="lead">Contact me for further information, commissions, collaborations, or simply to say hello.</p>
+          <p className="lead">Reach out for collaborations, commissions, or just to say hello.</p>
           <ul className="contact__links">
             <li><a href={`mailto:${site.email}`}><EnvelopeFill /><span>Email</span><b>{site.email}</b></a></li>
             <li><a href={site.linkedin} target="_blank" rel="noreferrer"><Linkedin /><span>LinkedIn</span><b>in/aaidaasad</b></a></li>

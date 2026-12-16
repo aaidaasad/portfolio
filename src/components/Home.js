@@ -3,8 +3,8 @@ import { useLocation } from 'react-router-dom';
 import { Hero } from './Hero';
 import { Tools } from './Tools';
 import { About } from './About';
-import { Work } from './Work';
 import { Ring } from './Ring';
+import { Work } from './Work';
 import { Contact } from './Contact';
 
 export function Home() {
@@ -12,7 +12,7 @@ export function Home() {
   const arrived = useRef(false);
 
   useEffect(() => {
-    document.title = 'Aaida Asad — Game, 3D, Graphic & Campaign Designer';
+    document.title = 'Aaida Asad · Game, 3D, Graphic & Campaign Designer';
     if (state?.keepScroll) return;
     const section = pathname.split('/')[1];
     const el = section && document.getElementById(section);

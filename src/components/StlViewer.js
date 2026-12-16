@@ -142,7 +142,8 @@ const FS = `
     float spec = pow(max(dot(n, h1), 0.0), 34.0) * 0.22;
     float fresnel = pow(1.0 - max(dot(n, v), 0.0), 2.4) * uRim;
 
-    vec3 lit = uColor * (0.34 + 0.62 * d1 + 0.22 * d2 + 0.14 * d3) + vec3(spec) + uEmissive + uColor * fresnel;
+    float rimGlow = 0.65 + 0.35 * (1.0 - max(dot(n, v), 0.0));
+    vec3 lit = uColor * (0.34 + 0.62 * d1 + 0.22 * d2 + 0.14 * d3) + vec3(spec) + uEmissive * rimGlow + uColor * fresnel;
     gl_FragColor = vec4(lit, 1.0);
   }
 `;
@@ -378,7 +379,7 @@ export function StlViewer({ parts, title, lampMode = false }) {
             className={`pill ${autoRotate ? 'is-on' : ''}`}
             onClick={() => setAutoRotate(!autoRotate)}
           >
-            {autoRotate ? 'Auto-rotate' : 'Paused'}
+            {autoRotate ? 'Auto rotate' : 'Paused'}
           </button>
           <button type="button" className="pill" onClick={resetView}>
             Reset view
