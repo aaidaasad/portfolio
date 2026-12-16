@@ -244,7 +244,7 @@ h2 { font-size: clamp(2.3rem, 4.2vw, 3.8rem); }
 .ring__title h2 { font-size: clamp(1.3rem, 2.1vw, 1.8rem); letter-spacing: 0.18em; text-transform: uppercase; white-space: nowrap; }
 .ring__controls { display: flex; gap: 10px; }
 .ring__stage {
-  --w: clamp(260px, 32vw, 520px); --r: calc(var(--w) * 2.38);
+  --w: clamp(260px, 32vw, 520px); --r: calc(var(--w) * 1.72);
   height: calc(var(--w) * 0.78); margin-top: clamp(20px, 2.6vw, 34px);
   perspective: calc(var(--w) * 1.9); touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none;
   animation: fadeUp 0.9s var(--ease) both;
