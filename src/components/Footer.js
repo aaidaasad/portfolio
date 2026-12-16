@@ -1,11 +1,14 @@
 import { Link } from 'react-router-dom';
 import { site } from '../data/site';
+import { Wordmark } from './Wordmark';
 
 export function Footer() {
   return (
     <footer className="footer">
       <div className="wrap footer__inner">
-        <Link to="/" className="wordmark footer__mark" aria-label="Aaida Asad, back to the top" />
+        <Link to="/" className="footer__brand" aria-label="Aaida Asad, back to the top">
+          <Wordmark className="footer__mark" />
+        </Link>
         <span className="footer__copy">© {new Date().getFullYear()} {site.name}</span>
         <nav aria-label="Footer">
           <a href={`mailto:${site.email}`}>Email</a>

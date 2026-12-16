@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { Wordmark } from './Wordmark';
 
 export function NavBar() {
   const [solid, setSolid] = useState(false);
@@ -14,7 +15,9 @@ export function NavBar() {
 
   return (
     <header className={`nav nav--dark ${solid ? 'nav--solid' : ''}`}>
-      <Link to="/" className="wordmark nav__mark" aria-label="Aaida Asad, home" />
+      <Link to="/" className="nav__brand" aria-label="Aaida Asad, home">
+        <Wordmark className="nav__mark" />
+      </Link>
       <nav aria-label="Main">
         <Link to="/about">About</Link>
         <Link to="/work">Work</Link>

@@ -53,10 +53,9 @@ h2 { font-size: clamp(2.3rem, 4.2vw, 3.8rem); }
 }
 
 .wordmark {
-  display: block; aspect-ratio: 468 / 196; background: currentColor;
-  -webkit-mask: url('./assets/img/logo.png') center / contain no-repeat;
-  mask: url('./assets/img/logo.png') center / contain no-repeat;
+  display: block; width: auto; color: currentColor;
 }
+.nav__brand, .footer__brand { display: inline-flex; align-items: center; }
 
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
