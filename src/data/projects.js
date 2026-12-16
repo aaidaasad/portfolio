@@ -683,7 +683,11 @@ export const projects = [
     categories: ['photography'],
     summary: 'Event photography covering the 2026 UTM Annual Staff Holiday Party.',
     cover: img('photo/holiday_party/holiday_party-cover.webp'),
-    gallery: photoSet('holiday_party', 60, 'UTM Annual Staff Holiday Party 2026'),
+    gallery: photoSet('holiday_party', 60, 'UTM Annual Staff Holiday Party 2026').map((item, idx) =>
+      [0, 2, 3, 13].includes(idx)
+        ? { ...item, src: img(`photo/holiday_party/holiday_party-${String(idx + 1).padStart(2, '0')}.jpg`) }
+        : item
+    ),
     description: [
       'Full event coverage from the 2026 Annual Staff Holiday Party at the University of Toronto Mississauga, capturing candid group moments, food tables, games, and activities.',
       'Photos were filtered for crisp angles and edited for natural warmth and balanced indoor lighting.',
