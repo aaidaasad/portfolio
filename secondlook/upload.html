@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Report Found Item — Second Look UTM</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="wrap utility-bar__inner">
+      <span class="utility-bar__campus">
+        <span class="utility-bar__dot" aria-hidden="true"></span>
+        University of Toronto Mississauga · Campus Lost &amp; Found
+      </span>
+      <div class="utility-bar__auth">
+        <span id="userStatus" class="auth-pill">Guest View</span>
+        <button id="authToggleBtn" type="button" class="utility-btn" onclick="toggleAuthDrawer()">UTM Student Sign In</button>
+        <button id="logoutBtn" type="button" class="utility-btn" style="display:none;" onclick="logout()">Log Out</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="authDrawer" class="auth-drawer hidden">
+    <div class="wrap auth-drawer__form">
+      <span class="auth-drawer__note">Sign in with your <strong>@mail.utoronto.ca</strong> address to auto-fill pickup requests.</span>
+      <input type="email" id="email" placeholder="utorid@mail.utoronto.ca" autocomplete="email" />
+      <input type="password" id="password" placeholder="Password" autocomplete="current-password" />
+      <button type="button" class="btn btn--outline" onclick="signUp()">Sign Up</button>
+      <button type="button" class="btn btn--navy" onclick="logIn()">Log In</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="wrap navbar" aria-label="Main navigation">
+      <a class="brand" href="index.html">
+        <span class="brand__crest" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 4h14v7c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V4Z" stroke="currentColor" stroke-width="1.8" />
+            <circle cx="11.5" cy="10.5" r="2.8" stroke="#F1C500" stroke-width="1.7" />
+            <line x1="13.6" y1="12.6" x2="15.8" y2="14.8" stroke="#F1C500" stroke-width="1.7" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__title">Second Look</span>
+          <span class="brand__sub">UofT Mississauga</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="items.html">Found Items</a>
+        <a class="active" href="upload.html">Report Found</a>
+        <a href="collect.html">Collect Item</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <div class="wrap">
+      <span class="eyebrow">Report a Belonging</span>
+      <h1>Upload Found Item</h1>
+      <p>Share where the item was found on campus so its owner can identify it and schedule pickup at MN 1130.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="wrap form-shell">
+      <div class="details-card">
+        <form id="uploadForm" class="contact-form" action="#" method="post" enctype="multipart/form-data">
+          <div class="form-row">
+            <label for="itemName">Item Name</label>
+            <input id="itemName" name="itemName" type="text" placeholder="e.g., Black USB-C Charger" required />
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="category">Category</label>
+              <select id="category" name="category" required>
+                <option value="" disabled selected>Select a category</option>
+                <option value="Technology">Technology</option>
+                <option value="Clothing">Clothing</option>
+                <option value="School Supplies">School Supplies</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="location">Location (Building)</label>
+              <select id="location" name="location" required>
+                <option value="" disabled selected>Select a building</option>
+                <option value="DV">DV · William G. Davis</option>
+                <option value="CCT">CCT · Comm, Culture &amp; Tech</option>
+                <option value="IB">IB · Instructional Centre</option>
+                <option value="DH">DH · Deerfield Hall</option>
+                <option value="MN">MN · Maanjiwe nendamowinan</option>
+                <option value="KN">KN · Kaneff Centre</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="room">Room Number or Spot</label>
+              <input id="room" name="room" type="text" placeholder="e.g., CCT354, MN1130, library desk" required />
+            </div>
+
+            <div class="form-row">
+              <label for="foundDate">Date Found</label>
+              <input id="foundDate" name="foundDate" type="date" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="description">Description</label>
+            <textarea id="description" name="description" rows="4" placeholder="Describe distinguishing features, color, brand, and exact area found..." required></textarea>
+          </div>
+
+          <div class="form-row">
+            <label for="photo">Upload Photo</label>
+            <input id="photo" name="photo" type="file" accept="image/*" required />
+            <p class="file-hint">Accepted formats: JPG, PNG, WEBP.</p>
+            <div id="uploadPreview" class="upload-preview hidden">
+              <img id="uploadPreviewImg" alt="Uploaded item preview" />
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--navy">Submit Found Item</button>
+            <button type="reset" class="btn btn--outline">Reset Form</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <span class="footer-brand">Second Look · UofT Mississauga</span>
+        <p class="footer-tagline">Helping UTM students locate reported belongings across campus and coordinate verified TCard pickup.</p>
+      </div>
+      <div>
+        <h5 class="footer-heading">Contact Us</h5>
+        <ul class="footer-list">
+          <li><a href="mailto:secondlook@utm.utoronto.ca">secondlook@utm.utoronto.ca</a></li>
+          <li><a href="tel:4166780984">(416) 678-0984</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="footer-heading">Pickup Desk</h5>
+        <address class="footer-address">
+          MN 1130 · Maanjiwe nendamowinan<br>
+          1535 Outer Circle<br>
+          Mississauga, ON L5L 1C6
+        </address>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>&copy; 2026 Second Look · University of Toronto Mississauga.</span>
+      <span>Bring a valid UofT TCard for collection.</span>
+    </div>
+  </footer>
+
+  <script src="items-data.js"></script>
+  <script src="app-common.js"></script>
+  <script src="upload.js"></script>
+  <script type="module" src="auth.js"></script>
+</body>
+</html>
