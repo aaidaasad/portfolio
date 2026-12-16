@@ -282,7 +282,7 @@ export const projects = [
     slug: 'echoesoftheforest',
     title: 'Echoes of the Forest',
     categories: ['game-design'],
-    summary: 'Exploration and survival game made in Unity with C#, ending in a first person tunnel level.',
+    summary: 'Two level survival game made in Unity with C#, moving from a haunted forest clue hunt into an underground tunnel escape.',
     cover: img('echoes-3.webp'),
     gallery: [
       { src: img('echoes-3.webp'), alt: 'Torchlit mountains behind a broken fence' },
