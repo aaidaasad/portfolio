@@ -16,7 +16,7 @@ export const categories = [
   {
     id: '3d-modelling',
     label: '3D modelling',
-    blurb: '3D models made in Autodesk Maya and Fusion 360, printed on Bambu.',
+    blurb: '3D models and functional prints designed in Autodesk Maya and Fusion 360.',
     thumb: img('dune-off-1.jpg'),
   },
   {
