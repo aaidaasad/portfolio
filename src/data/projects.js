@@ -69,7 +69,7 @@ export const projects = [
     title: 'Gatemaster Technology · IAAPA, G6 & BUILD',
     categories: ['marketing-campaigns'],
     summary: 'Marketing campaign for Gatemaster Tech’s November 2026 product launches and trade show, using LinkedIn, Instagram, and YouTube Shorts.',
-    cover: img('gatemaster-1.png'),
+    cover: img('gm-art-1.png'),
     gallery: [
       { src: img('gatemaster-1.png'), alt: 'Gatemaster BUILD announcement post on @gatemastertech Instagram' },
       { src: img('gatemaster-2.png'), alt: 'G6 x Live With Sondra collaboration Reel on Instagram' },
@@ -223,7 +223,7 @@ export const projects = [
     title: 'The Citizens Foundation UTM · Shaam e Suroor',
     categories: ['marketing-campaigns'],
     summary: 'Cross university Qawwali charity campaign for The Citizens Foundation UTM, scaling to 1,400+ tickets sold out and 35.8K top Reel views.',
-    cover: img('shaam-1.png'),
+    cover: img('shaam-art-1.png'),
     gallery: [
       { src: img('shaam-1.png'), alt: 'Official Shaam e Suroor Instagram announcement poster on @tcfuoft and @tcfutm' },
       { src: img('shaam-2.png'), alt: 'Final Tier $62 ticket urgency post on @tcfutm Instagram' },
@@ -354,7 +354,7 @@ export const projects = [
     title: 'PSA UTM · Disco Deewanay',
     categories: ['marketing-campaigns'],
     summary: 'Two campus formal campaign for Pakistani Students Association UTM and McMaster PSA, driving 38 coordinated posts and 29.5K top Reel views.',
-    cover: img('disco-1.png'),
+    cover: img('disco-art-1.png'),
     gallery: [
       { src: img('disco-1.png'), alt: 'Disco Deewanay official announcement poster on Instagram' },
       { src: img('disco-2.png'), alt: 'Early Bird ticket alert graphic on @psautm Instagram' },
@@ -483,7 +483,7 @@ export const projects = [
     title: 'PSA UTM · Mehfil e Samaa',
     categories: ['marketing-campaigns'],
     summary: 'Viral Qawwali Night campaign for Pakistani Students Association UTM and TCF UofT, reaching 1.6M views and 169K shares on a single Reel.',
-    cover: img('mehfil-1.png'),
+    cover: img('mehfil-art-1.png'),
     gallery: [
       { src: img('mehfil-1.png'), alt: 'Mehfil e Samaa official date and venue poster on @psautm Instagram' },
       { src: img('mehfil-2.png'), alt: 'Tier 1 tickets live $54 graphic on @psautm Instagram' },
@@ -612,7 +612,7 @@ export const projects = [
     title: 'UTM IBA · Royal Masquerade Ball',
     categories: ['marketing-campaigns'],
     summary: 'Black tie formal campaign for Innovative Business Association UTM and UEC UTM, pushing 9 cohesive posts and Reels to final ticket sellout.',
-    cover: img('royal-1.png'),
+    cover: img('royal-art-1.png'),
     gallery: [
       { src: img('royal-1.png'), alt: 'Royal Masquerade Ball official poster on @utmiba Instagram' },
       { src: img('royal-2.png'), alt: 'Venue reveal post at The Grand Victorian on @utmiba Instagram' },
@@ -1178,18 +1178,19 @@ export const inCategory = (id) =>
 export const labelsFor = (p) => p.categories.map((id) => categories.find((c) => c.id === id).label).join(', ');
 
 export const ringPanels = [
+  ['gatemaster', 'gm-art-1.png'],
   ['scalesofgreed', 'scales-1.webp'],
+  ['shaamesuroor', 'shaam-art-1.png'],
   ['utmjeopardy', 'jeopardy-board.png'],
+  ['discodeewanay', 'disco-art-1.png'],
   ['secondlookutm', 'secondlook.png'],
+  ['mehfilesamaa', 'mehfil-art-1.png'],
   ['sanddunelampshade', 'dune-off-1.jpg', true],
+  ['royalmasquerade', 'royal-art-1.png'],
   ['sultanique', 'sultanique-2.webp'],
   ['shadowsofjustice', 'shadows-5.webp'],
   ['lilacbowtray', 'tray-bracelet-1.jpg', true],
   ['behindthescreen', 'behind-3.webp'],
   ['echoesoftheforest', 'echoes-2.webp'],
-  ['sultanique', 'sultanique-guide-07.webp'],
   ['thelastelevator', 'elevator-1.webp'],
-  ['scalesofgreed', 'scales-3.webp'],
-  ['sultanique', 'sultanique-1.webp'],
-  ['shadowsofjustice', 'shadows-4.webp'],
 ].map(([slug, file, contain]) => ({ slug, src: img(file), contain: Boolean(contain) }));
