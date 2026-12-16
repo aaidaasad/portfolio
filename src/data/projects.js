@@ -469,29 +469,29 @@ export const projects = [
   },
 ];
 
-const dateOrder = [
+const mixedOrder = [
   'utmjeopardy',
-  'staffholidayparty',
-  'secondlookutm',
-  'spooktacular',
-  'examjam',
   'sanddunelampshade',
-  'lilacbowtray',
-  'aizine',
-  'eternalroses',
-  'thelionwithin',
-  'sultanique',
-  'behindthescreen',
+  'spooktacular',
   'scalesofgreed',
-  'thelastelevator',
+  'sultanique',
+  'secondlookutm',
+  'lilacbowtray',
+  'examjam',
+  'eternalroses',
+  'behindthescreen',
+  'aizine',
+  'staffholidayparty',
   'shadowsofjustice',
+  'thelionwithin',
+  'thelastelevator',
   'echoesoftheforest',
 ];
 
 export const bySlug = (slug) => projects.find((p) => p.slug === slug);
 export const inCategory = (id) =>
   id === 'all'
-    ? [...projects].sort((a, b) => dateOrder.indexOf(a.slug) - dateOrder.indexOf(b.slug))
+    ? [...projects].sort((a, b) => mixedOrder.indexOf(a.slug) - mixedOrder.indexOf(b.slug))
     : projects.filter((p) => p.categories.includes(id));
 export const labelsFor = (p) => p.categories.map((id) => categories.find((c) => c.id === id).label).join(', ');
 
