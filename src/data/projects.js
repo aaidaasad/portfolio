@@ -436,7 +436,7 @@ export const projects = [
     title: 'Annual Staff Holiday Party 2026',
     categories: ['photography'],
     summary: 'Event photography covering the 2026 UTM Annual Staff Holiday Party.',
-    cover: img('photo/holiday_party/holiday_party-01.webp'),
+    cover: img('photo/holiday_party/holiday_party-cover.webp'),
     gallery: photoSet('holiday_party', 60, 'UTM Annual Staff Holiday Party 2026'),
     description: [
       'Full event coverage from the 2026 Annual Staff Holiday Party at the University of Toronto Mississauga, capturing candid group moments, food tables, games, and activities.',
