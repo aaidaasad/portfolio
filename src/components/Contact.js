@@ -40,7 +40,7 @@ export function Contact() {
           <label>Email<input name="email" type="email" autoComplete="email" required /></label>
           <label className="wide">Subject (optional)<input name="subject" /></label>
           <label className="wide">Message<textarea name="message" rows="5" required /></label>
-          <button type="submit" className="btn btn--light" disabled={status === 'sending'}>
+          <button type="submit" className="btn" disabled={status === 'sending'}>
             {status === 'sending' ? 'Sending' : 'Send message'}
           </button>
           <p role="status">
