@@ -469,8 +469,30 @@ export const projects = [
   },
 ];
 
+const dateOrder = [
+  'utmjeopardy',
+  'staffholidayparty',
+  'secondlookutm',
+  'spooktacular',
+  'examjam',
+  'sanddunelampshade',
+  'lilacbowtray',
+  'aizine',
+  'eternalroses',
+  'thelionwithin',
+  'sultanique',
+  'behindthescreen',
+  'scalesofgreed',
+  'thelastelevator',
+  'shadowsofjustice',
+  'echoesoftheforest',
+];
+
 export const bySlug = (slug) => projects.find((p) => p.slug === slug);
-export const inCategory = (id) => (id === 'all' ? projects : projects.filter((p) => p.categories.includes(id)));
+export const inCategory = (id) =>
+  id === 'all'
+    ? [...projects].sort((a, b) => dateOrder.indexOf(a.slug) - dateOrder.indexOf(b.slug))
+    : projects.filter((p) => p.categories.includes(id));
 export const labelsFor = (p) => p.categories.map((id) => categories.find((c) => c.id === id).label).join(', ');
 
 export const ringPanels = [
