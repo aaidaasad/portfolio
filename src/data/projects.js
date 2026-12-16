@@ -68,7 +68,7 @@ export const projects = [
     slug: 'gatemaster',
     title: 'Gatemaster Technology · IAAPA, G6 & BUILD',
     categories: ['marketing-campaigns'],
-    summary: 'Real November 2026 campaign rollout across IAAPA Expo 2026, G6, and Gatemaster BUILD, pairing LinkedIn B2B with Live with Sondra YouTube Shorts.',
+    summary: 'November 2026 campaign rollout across IAAPA Expo 2026, G6, and Gatemaster BUILD, pairing LinkedIn B2B with Live with Sondra YouTube Shorts.',
     cover: img('gatemaster-1.png'),
     gallery: [
       { src: img('gatemaster-1.png'), alt: 'Gatemaster BUILD product launch campaign graphic' },
@@ -100,7 +100,7 @@ export const projects = [
     sections: [
       {
         eyebrow: 'Verified Content Rollout',
-        heading: 'Real Posts & Multi Channel Assets',
+        heading: 'Campaign Posts & Multi Channel Assets',
         intro: 'Built around @gatemastertech’s verified November 2026 posts, carousels, and @LivewithSondra Shorts.',
         cards: [
           {
