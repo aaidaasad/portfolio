@@ -85,6 +85,15 @@ const platforms = [
     ),
   },
   {
+    name: 'Adobe Premiere Pro',
+    render: (
+      <span className="plat-lockup">
+        <span className="plat-badge">Pr</span>
+        <span className="plat-word">Premiere Pro</span>
+      </span>
+    ),
+  },
+  {
     name: 'Figma',
     render: (
       <span className="plat-lockup">
@@ -144,6 +153,47 @@ const platforms = [
           <path d="M12 12l7.5-4.3M12 12l-7.5-4.3M12 12v8.2" stroke="currentColor" strokeWidth="1.6" />
         </svg>
         <span className="plat-word">Unity</span>
+      </span>
+    ),
+  },
+  {
+    name: 'C#',
+    render: (
+      <span className="plat-lockup">
+        <span className="plat-badge">C#</span>
+        <span className="plat-word">C# Scripting</span>
+      </span>
+    ),
+  },
+  {
+    name: 'TyranoBuilder',
+    render: (
+      <span className="plat-lockup">
+        <span className="plat-badge">TB</span>
+        <span className="plat-word">TyranoBuilder</span>
+      </span>
+    ),
+  },
+  {
+    name: 'Git',
+    render: (
+      <span className="plat-lockup">
+        <svg viewBox="0 0 24 24" className="plat-icon" aria-hidden="true">
+          <circle cx="7" cy="6" r="2.2" fill="none" stroke="currentColor" strokeWidth="1.8" />
+          <circle cx="7" cy="18" r="2.2" fill="none" stroke="currentColor" strokeWidth="1.8" />
+          <circle cx="17" cy="12" r="2.2" fill="none" stroke="currentColor" strokeWidth="1.8" />
+          <path d="M7 8.2v7.6M9 7l6 3.8" stroke="currentColor" strokeWidth="1.8" />
+        </svg>
+        <span className="plat-word">Git</span>
+      </span>
+    ),
+  },
+  {
+    name: 'LinkedIn',
+    render: (
+      <span className="plat-lockup">
+        <span className="plat-badge">in</span>
+        <span className="plat-word">LinkedIn</span>
       </span>
     ),
   },
