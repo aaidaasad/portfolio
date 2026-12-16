@@ -6,7 +6,7 @@ export function CampaignMockups({ mockups }) {
     phoneHandle,
     phoneMeta,
     phonePosts = [],
-    shortsScreenshot,
+    shortsPosts = [],
     shortsHandle,
     laptopUrl,
     laptopScreenshot,
@@ -64,12 +64,21 @@ export function CampaignMockups({ mockups }) {
           )
         )}
 
-        {shortsScreenshot && (
+        {shortsPosts.length > 0 && (
           <div className="mockup-card mockup-card--phone">
             <div className="phone-frame phone-frame--dark" aria-label={`YouTube Shorts for ${shortsHandle}`}>
               <div className="phone-frame__notch" aria-hidden="true" />
-              <div className="phone-frame__screen">
-                <img src={shortsScreenshot} alt={`YouTube Shorts for ${shortsHandle}`} loading="lazy" />
+              <div className="phone-frame__bar">
+                <span>&lsaquo;</span>
+                <strong>{shortsHandle}</strong>
+                <span>Shorts</span>
+              </div>
+              <div className="phone-frame__grid">
+                {shortsPosts.map((p, idx) => (
+                  <div className="phone-frame__cell" key={idx}>
+                    <img src={p.src} alt={p.alt} loading="lazy" />
+                  </div>
+                ))}
               </div>
               <div className="phone-frame__home" aria-hidden="true" />
             </div>
