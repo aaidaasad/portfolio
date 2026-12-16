@@ -611,6 +611,48 @@ h2 { font-size: clamp(2.3rem, 4.2vw, 3.8rem); }
 .reel-modal__foot strong { display: block; font-size: 0.95rem; color: var(--ink); }
 .reel-modal__foot span { display: block; font-size: 0.82rem; color: var(--muted); }
 
+.mockups-section .case-section__head { margin-bottom: 28px; }
+.mockups-grid { display: flex; flex-wrap: nowrap; justify-content: center; gap: 28px; align-items: flex-end; }
+.mockup-card { display: flex; flex-direction: column; align-items: center; gap: 14px; flex: 0 1 auto; }
+.mockup-card--laptop { flex: 1 1 480px; max-width: 560px; }
+.mockup-card__label { font-size: 0.76rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 600; text-align: center; }
+
+.phone-frame { width: 235px; aspect-ratio: 9 / 18.8; display: flex; flex-direction: column; background: #fff; border: 8px solid #1c191a; border-radius: 36px; padding: 10px 6px 8px; box-shadow: 0 24px 48px rgba(42, 10, 18, 0.16); position: relative; }
+.phone-frame--dark { background: #0f0f0f; }
+.phone-frame__screen { flex: 1; overflow: hidden; border-radius: 22px; background: #fff; }
+.phone-frame--dark .phone-frame__screen { background: #0f0f0f; }
+.phone-frame__screen img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+.phone-frame__bar { display: flex; align-items: center; justify-content: space-between; padding: 6px 10px 8px; font-size: 0.76rem; color: #1c191a; border-bottom: 1px solid #eee; }
+.phone-frame__profile { padding: 5px 8px 7px; font-size: 0.66rem; color: #555; text-align: center; }
+.phone-frame__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; flex: 1; align-content: stretch; overflow: hidden; border-radius: 0 0 18px 18px; }
+.phone-frame__cell { overflow: hidden; background: #141213; min-height: 0; }
+.phone-frame__cell img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.phone-frame__home { width: 84px; height: 4px; border-radius: 999px; background: rgba(28, 25, 26, 0.28); margin: 8px auto 0; flex-shrink: 0; }
+.phone-frame--dark .phone-frame__home { background: rgba(255, 255, 255, 0.3); }
+
+@media (max-width: 960px) {
+  .mockups-grid { flex-wrap: wrap; }
+}
+.phone-frame__notch { width: 72px; height: 14px; background: #1c191a; border-radius: 999px; margin: 0 auto 10px; }
+.phone-frame__bar { display: flex; align-items: center; justify-content: space-between; padding: 0 6px 10px; font-size: 0.78rem; color: #1c191a; border-bottom: 1px solid #eee; margin-bottom: 8px; }
+.phone-frame__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3px; }
+.phone-frame__cell { aspect-ratio: 4 / 5; overflow: hidden; background: #f2ece4; }
+.phone-frame__cell img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.laptop-frame { width: 100%; }
+.laptop-frame__screen { background: #1c191a; border-radius: 16px 16px 6px 6px; padding: 10px 10px 12px; box-shadow: 0 24px 48px rgba(42, 10, 18, 0.16); }
+.laptop-frame__chrome { display: flex; align-items: center; gap: 6px; background: #f5f2ed; padding: 8px 12px; border-radius: 8px 8px 0 0; }
+.laptop-frame__chrome span { width: 8px; height: 8px; border-radius: 50%; background: #d4cbc1; display: inline-block; }
+.laptop-frame__chrome small { margin-left: 8px; font-size: 0.72rem; color: #6e6259; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.laptop-frame__page { background: #fff; border-radius: 0 0 8px 8px; overflow: hidden; aspect-ratio: 16 / 10; }
+.laptop-frame__page img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+.laptop-frame__base { height: 12px; width: 104%; margin-left: -2%; background: linear-gradient(180deg, #d7d2cc 0%, #aba49d 100%); border-radius: 0 0 12px 12px; }
+
+@media (max-width: 900px) {
+  .mockups-grid { grid-template-columns: minmax(0, 1fr); }
+  .laptop-frame__hero { grid-template-columns: minmax(0, 1fr); }
+}
+
 @media (max-width: 1080px) {
   .what-card { grid-template-columns: minmax(0, 1fr); }
   .what-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

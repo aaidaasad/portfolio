@@ -6,6 +6,7 @@ import { Gallery } from './Gallery';
 import { StlViewer } from './StlViewer';
 import { EmbedViewer } from './EmbedViewer';
 import { ReelHighlights } from './ReelHighlights';
+import { CampaignMockups } from './CampaignMockups';
 
 export function ProjectPage() {
   const { slug } = useParams();
@@ -129,6 +130,12 @@ export function ProjectPage() {
             eyebrow={p.reelsEyebrow}
             heading={p.reelsHeading}
           />
+        </div>
+      )}
+
+      {p.mockups && (
+        <div className="wrap case-sections">
+          <CampaignMockups mockups={p.mockups} />
         </div>
       )}
 

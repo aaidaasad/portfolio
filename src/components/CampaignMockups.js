@@ -1,0 +1,100 @@
+export function CampaignMockups({ mockups }) {
+  if (!mockups) return null;
+
+  const {
+    phoneScreenshot,
+    phoneHandle,
+    phoneMeta,
+    phonePosts = [],
+    shortsScreenshot,
+    shortsHandle,
+    laptopUrl,
+    laptopScreenshot,
+    laptopAlt,
+  } = mockups;
+
+  return (
+    <section className="case-section mockups-section">
+      <div className="case-section__head">
+        <span className="eyebrow">Campaign Prototypes</span>
+        <h2>Feed &amp; Channel Showcase</h2>
+        <p className="lead">
+          Visual showcase of the campaign’s social presence.
+        </p>
+      </div>
+
+      <div className="mockups-grid">
+        {phoneScreenshot ? (
+          <div className="mockup-card mockup-card--phone">
+            <div className="phone-frame" aria-label={`Instagram profile for ${phoneHandle}`}>
+              <div className="phone-frame__notch" aria-hidden="true" />
+              <div className="phone-frame__screen">
+                <img src={phoneScreenshot} alt={`Instagram profile for ${phoneHandle}`} loading="lazy" />
+              </div>
+              <div className="phone-frame__home" aria-hidden="true" />
+            </div>
+            <span className="mockup-card__label">Instagram (@{phoneHandle})</span>
+          </div>
+        ) : (
+          phonePosts.length > 0 && (
+            <div className="mockup-card mockup-card--phone">
+              <div className="phone-frame" aria-label={`Instagram feed preview for ${phoneHandle}`}>
+                <div className="phone-frame__notch" aria-hidden="true" />
+                <div className="phone-frame__bar">
+                  <span>&lsaquo;</span>
+                  <strong>@{phoneHandle}</strong>
+                  <span>&bull;&bull;&bull;</span>
+                </div>
+                {phoneMeta && (
+                  <div className="phone-frame__profile">
+                    <span>{phoneMeta}</span>
+                  </div>
+                )}
+                <div className="phone-frame__grid">
+                  {phonePosts.map((p, idx) => (
+                    <div className="phone-frame__cell" key={idx}>
+                      <img src={p.src} alt={p.alt} loading="lazy" />
+                    </div>
+                  ))}
+                </div>
+                <div className="phone-frame__home" aria-hidden="true" />
+              </div>
+              <span className="mockup-card__label">Instagram (@{phoneHandle})</span>
+            </div>
+          )
+        )}
+
+        {shortsScreenshot && (
+          <div className="mockup-card mockup-card--phone">
+            <div className="phone-frame phone-frame--dark" aria-label={`YouTube Shorts for ${shortsHandle}`}>
+              <div className="phone-frame__notch" aria-hidden="true" />
+              <div className="phone-frame__screen">
+                <img src={shortsScreenshot} alt={`YouTube Shorts for ${shortsHandle}`} loading="lazy" />
+              </div>
+              <div className="phone-frame__home" aria-hidden="true" />
+            </div>
+            <span className="mockup-card__label">YouTube Shorts</span>
+          </div>
+        )}
+
+        {laptopScreenshot && (
+          <div className="mockup-card mockup-card--laptop">
+            <div className="laptop-frame" aria-label={laptopAlt || laptopUrl}>
+              <div className="laptop-frame__screen">
+                <div className="laptop-frame__chrome">
+                  <span /><span /><span />
+                  <small>{laptopUrl}</small>
+                </div>
+                <div className="laptop-frame__page">
+                  <img src={laptopScreenshot} alt={laptopAlt || laptopUrl} loading="lazy" />
+                </div>
+              </div>
+              <div className="laptop-frame__base" aria-hidden="true" />
+            </div>
+            <span className="mockup-card__label">{laptopUrl}</span>
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
