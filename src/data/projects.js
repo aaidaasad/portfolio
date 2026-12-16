@@ -83,7 +83,7 @@ export const projects = [
       ['215 / 99', 'Verified IG followers / YT subscribers'],
     ],
     description: [
-      'Centered on Gatemaster Technology’s real November 2026 product and event rollout (Booth W746 at IAAPA Expo 2026 in Orlando Nov 19–24, the G6 collab reel with @livewithsondra on Nov 21, the 6 slide Next Season Readiness carousel on Nov 23, and the Gatemaster BUILD launch on Nov 27), this campaign spans LinkedIn, Instagram, and YouTube.',
+      'Centered on Gatemaster Technology’s real November 2026 product and event rollout (Booth W746 at IAAPA Expo 2026 in Orlando Nov 19 to 24, the G6 collab reel with @livewithsondra on Nov 21, the 6 slide Next Season Readiness carousel on Nov 23, and the Gatemaster BUILD launch on Nov 27), this campaign spans LinkedIn, Instagram, and YouTube.',
       'Comparing real channel performance made the distribution strategy clear: while @gatemastertech Instagram Reels pulled 69 views on the IAAPA Expo recap and 453 views on the G6 collab reel (across 215 followers and 2,876 posts), YouTube Shorts on @LivewithSondra consistently pulled 868 to 1,200 views per Short (59,436 total channel views across 193 videos), so short form video effort focused on YouTube Shorts alongside LinkedIn B2B outreach.',
     ],
     facts: [
@@ -122,7 +122,7 @@ export const projects = [
             cta: '453 views · 2 likes',
           },
           {
-            meta: 'IG Reel & 3 Slide Carousel · Nov 19–24',
+            meta: 'IG Reel & 3 Slide Carousel · Nov 19 to 24',
             title: 'IAAPA Expo 2026 (Booth W746)',
             copy: 'Orlando booth team photos, EmpowerHER Meetup, Career Slam, Universal Epic Universe night event, and post show recap reel.',
             cta: '69 Reel views · 3 carousel likes',
