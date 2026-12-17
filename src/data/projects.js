@@ -53,7 +53,7 @@ export const categories = [
     id: 'graphic-design',
     label: 'Graphic design',
     blurb: 'Visual design across print, branding, and digital media.',
-    thumb: img('aizine.webp'),
+    thumb: img('sultanique-4.webp'),
   },
   {
     id: 'photography',
