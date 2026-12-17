@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, XLg } from 'react-bootstrap-icons';
 
-export function Gallery({ images, title }) {
+export function Gallery({ images, title, showCaptions = false }) {
   const track = useRef(null);
   const [index, setIndex] = useState(0);
   const [lightbox, setLightbox] = useState(null);
@@ -92,6 +92,9 @@ export function Gallery({ images, title }) {
           <button type="button" className="round" aria-label="Next image" disabled={index === images.length - 1} onClick={() => go(index + 1)}><ChevronRight /></button>
         </div>
       </div>
+      {showCaptions && (images[index]?.caption || images[index]?.alt) && (
+        <p className="gallery__caption">{images[index].caption || images[index].alt}</p>
+      )}
     </div>
   );
 }

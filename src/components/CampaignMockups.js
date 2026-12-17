@@ -1,4 +1,4 @@
-export function CampaignMockups({ mockups }) {
+export function CampaignMockups({ mockups, nested = false }) {
   if (!mockups) return null;
 
   const {
@@ -17,12 +17,12 @@ export function CampaignMockups({ mockups }) {
   } = mockups;
 
   return (
-    <section className="case-section mockups-section">
-      <div className="case-section__head">
+    <section className={nested ? 'showcase-block' : 'case-section mockups-section'}>
+      <div className={nested ? 'showcase-block__head' : 'case-section__head'}>
         <span className="eyebrow">Campaign Prototypes</span>
-        <h2>Feed &amp; Channel Showcase</h2>
+        {nested ? <h3>Feed &amp; Channel Showcase</h3> : <h2>Feed &amp; Channel Showcase</h2>}
         <p className="lead">
-          Visual showcase of the campaign’s social presence.
+          Preview of the campaign’s social feeds and landing page presentation.
         </p>
       </div>
 

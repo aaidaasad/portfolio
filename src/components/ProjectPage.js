@@ -8,6 +8,7 @@ import { GlbViewer } from './GlbViewer';
 import { EmbedViewer } from './EmbedViewer';
 import { ReelHighlights } from './ReelHighlights';
 import { CampaignMockups } from './CampaignMockups';
+import { AnalyticsSection, OutcomesSection, StrategySection } from './CaseStudySections';
 
 export function ProjectPage() {
   const { slug } = useParams();
@@ -23,6 +24,7 @@ export function ProjectPage() {
   const actionLinks = p.links ?? (p.link ? [p.link] : []);
   const primaryCatId = p.categories[0];
   const primaryCat = categories.find((c) => c.id === primaryCatId);
+  const isCaseStudy = Boolean(p.caseStudy);
 
   return (
     <article className="project" key={slug}>
@@ -35,9 +37,22 @@ export function ProjectPage() {
             <span className="eyebrow eyebrow--light">{labelsFor(p)}</span>
           </div>
           <div className="project__headline">
-            <h1>{p.title}</h1>
+            <div>
+              <h1>{p.title}</h1>
+              {p.subtitle && <p className="project__subtitle">{p.subtitle}</p>}
+            </div>
             <p className="lead">{p.summary}</p>
           </div>
+          {p.introMeta && p.introMeta.length > 0 && (
+            <dl className="project__intro-meta">
+              {p.introMeta.map(([k, v]) => (
+                <div key={k}>
+                  <dt>{k}</dt>
+                  <dd>{v}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
         </div>
       </header>
 
@@ -53,7 +68,7 @@ export function ProjectPage() {
         </div>
       )}
 
-      {p.gallery && p.gallery.length > 0 && !(p.glb && p.glb.hideGallery) && (
+      {!isCaseStudy && p.gallery && p.gallery.length > 0 && !(p.glb && p.glb.hideGallery) && (
         <div className={p.stl ? 'wrap project__stl' : 'project__media'}>
           <div className={p.stl ? '' : 'wrap'}>
             <Gallery images={p.gallery} title={p.title} />
@@ -62,21 +77,44 @@ export function ProjectPage() {
       )}
 
       {p.metrics && p.metrics.length > 0 && (
-        <div className="wrap project__metrics" aria-label="Campaign highlights">
-          {p.metrics.map(([val, label]) => (
-            <div className="metric" key={label}>
-              <strong>{val}</strong>
-              <span>{label}</span>
+        <section className="wrap project__results" aria-label="Campaign results">
+          {isCaseStudy && (
+            <div className="results-head">
+              <span className="eyebrow">Campaign Results</span>
+              {p.resultsIntro && <p>{p.resultsIntro}</p>}
             </div>
-          ))}
-        </div>
+          )}
+          <div className="project__metrics">
+            {p.metrics.map(([val, label]) => (
+              <div className="metric" key={label}>
+                <strong>{val}</strong>
+                <span>{label}</span>
+              </div>
+            ))}
+          </div>
+        </section>
       )}
 
       <div className="wrap project__grid">
         <div className="project__text">
-          <span className="eyebrow">Overview</span>
+          <span className="eyebrow">{isCaseStudy ? 'Campaign Overview' : 'Overview'}</span>
           {p.description.map((d) => <p key={d}>{d}</p>)}
-          {p.points && (
+
+          {p.responsibilities && p.responsibilities.length > 0 && (
+            <div className="project__highlights">
+              <span className="eyebrow">My Role &amp; Responsibilities</span>
+              <ul className="role-list">
+                {p.responsibilities.map(([area, detail]) => (
+                  <li key={area}>
+                    <strong>{area}</strong>
+                    <span>{detail}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {!p.responsibilities && p.points && (
             <div className="project__highlights">
               <span className="eyebrow">Key highlights</span>
               <dl className="points">
@@ -88,7 +126,7 @@ export function ProjectPage() {
 
         <aside className="project__aside">
           <div className="facts-card">
-            <span className="eyebrow">Project details</span>
+            <span className="eyebrow">{isCaseStudy ? 'Campaign Details' : 'Project details'}</span>
             <dl className="facts">
               {p.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
             </dl>
@@ -138,64 +176,104 @@ export function ProjectPage() {
         </div>
       )}
 
-      {p.reels && p.reels.length > 0 && (
+      {isCaseStudy ? (
         <div className="wrap case-sections">
-          <ReelHighlights
-            reels={p.reels}
-            eyebrow={p.reelsEyebrow}
-            heading={p.reelsHeading}
-          />
-        </div>
-      )}
+          <StrategySection strategy={p.strategy} timeline={p.timeline} />
 
-      {p.mockups && (
-        <div className="wrap case-sections">
-          <CampaignMockups mockups={p.mockups} />
-        </div>
-      )}
+          <section className="case-section showcase-section">
+            <div className="case-section__head">
+              <span className="eyebrow">Creative Showcase</span>
+              <h2>{p.showcaseHeading || 'Posts, Video Highlights & Feed Prototypes'}</h2>
+              {p.showcaseIntro && <p className="lead">{p.showcaseIntro}</p>}
+            </div>
 
-      {p.sections && p.sections.length > 0 && (
-        <div className="wrap case-sections">
-          {p.sections.map((sec) => (
-            <section className="case-section" key={sec.heading}>
-              <div className="case-section__head">
-                <span className="eyebrow">{sec.eyebrow}</span>
-                <h2>{sec.heading}</h2>
-                {sec.intro && <p className="lead">{sec.intro}</p>}
+            {p.gallery && p.gallery.length > 0 && (
+              <div className="showcase-block showcase-block--first">
+                <div className="showcase-block__head">
+                  <span className="eyebrow">Campaign Visuals</span>
+                  <h3>{p.galleryHeading || 'Published Posts & Creative Direction'}</h3>
+                </div>
+                <Gallery images={p.gallery} title={p.title} showCaptions />
               </div>
-              {sec.cards && (
-                <div className="case-cards">
-                  {sec.cards.map((c) => (
-                    <div className="case-card" key={c.title}>
-                      <small>{c.meta}</small>
-                      <h3>{c.title}</h3>
-                      <p>{c.copy}</p>
-                      {c.cta && <span className="case-card__cta">{c.cta}</span>}
-                    </div>
-                  ))}
-                </div>
-              )}
-              {sec.rows && (
-                <div className="case-table-wrap">
-                  <table className="case-table">
-                    <thead>
-                      <tr>
-                        {sec.columns.map((col) => <th key={col}>{col}</th>)}
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {sec.rows.map((r, ri) => (
-                        <tr key={ri}>
-                          {r.map((cell, ci) => <td key={ci}>{cell}</td>)}
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              )}
-            </section>
-          ))}
+            )}
+
+            {p.reels && p.reels.length > 0 && (
+              <ReelHighlights
+                reels={p.reels}
+                eyebrow={p.reelsEyebrow}
+                heading={p.reelsHeading}
+                nested
+              />
+            )}
+
+            {p.mockups && <CampaignMockups mockups={p.mockups} nested />}
+          </section>
+
+          <AnalyticsSection analytics={p.analytics} />
+          <OutcomesSection outcomes={p.outcomes} />
         </div>
+      ) : (
+        <>
+          {p.reels && p.reels.length > 0 && (
+            <div className="wrap case-sections">
+              <ReelHighlights
+                reels={p.reels}
+                eyebrow={p.reelsEyebrow}
+                heading={p.reelsHeading}
+              />
+            </div>
+          )}
+
+          {p.mockups && (
+            <div className="wrap case-sections">
+              <CampaignMockups mockups={p.mockups} />
+            </div>
+          )}
+
+          {p.sections && p.sections.length > 0 && (
+            <div className="wrap case-sections">
+              {p.sections.map((sec) => (
+                <section className="case-section" key={sec.heading}>
+                  <div className="case-section__head">
+                    <span className="eyebrow">{sec.eyebrow}</span>
+                    <h2>{sec.heading}</h2>
+                    {sec.intro && <p className="lead">{sec.intro}</p>}
+                  </div>
+                  {sec.cards && (
+                    <div className="case-cards">
+                      {sec.cards.map((c) => (
+                        <div className="case-card" key={c.title}>
+                          <small>{c.meta}</small>
+                          <h3>{c.title}</h3>
+                          <p>{c.copy}</p>
+                          {c.cta && <span className="case-card__cta">{c.cta}</span>}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                  {sec.rows && (
+                    <div className="case-table-wrap">
+                      <table className="case-table">
+                        <thead>
+                          <tr>
+                            {sec.columns.map((col) => <th key={col}>{col}</th>)}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {sec.rows.map((r, ri) => (
+                            <tr key={ri}>
+                              {r.map((cell, ci) => <td key={ci}>{cell}</td>)}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
+                </section>
+              ))}
+            </div>
+          )}
+        </>
       )}
 
       <div className="wrap next-wrap">

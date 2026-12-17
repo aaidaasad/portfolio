@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ArrowUpRight, PlayFill, X } from 'react-bootstrap-icons';
 
-export function ReelHighlights({ reels, heading = 'Reel Highlights', eyebrow = 'Instagram Reels' }) {
+export function ReelHighlights({ reels, heading = 'Reel Highlights', eyebrow = 'Instagram Reels', nested = false }) {
   const [active, setActive] = useState(null);
 
   useEffect(() => {
@@ -23,10 +23,10 @@ export function ReelHighlights({ reels, heading = 'Reel Highlights', eyebrow = '
   const openLabel = (r) => (r.youtubeId ? 'Open on YouTube' : 'Open on Instagram');
 
   return (
-    <section className="case-section reels-section">
-      <div className="case-section__head">
+    <section className={nested ? 'showcase-block' : 'case-section reels-section'}>
+      <div className={nested ? 'showcase-block__head' : 'case-section__head'}>
         <span className="eyebrow">{eyebrow}</span>
-        <h2>{heading}</h2>
+        {nested ? <h3>{heading}</h3> : <h2>{heading}</h2>}
       </div>
 
       <div className="reels-grid">
