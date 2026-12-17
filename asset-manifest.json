@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.3028ad49.css",
-    "main.js": "/portfolio/static/js/main.5b63b368.js",
+    "main.js": "/portfolio/static/js/main.e02d4736.js",
     "static/media/gm-short-3.png": "/portfolio/static/media/gm-short-3.793d6c0a45d5b35d0134.png",
     "static/media/shaam-reel-4.png": "/portfolio/static/media/shaam-reel-4.65509c3dd4eacde3c87c.png",
     "static/media/glow-reel-2.png": "/portfolio/static/media/glow-reel-2.6bc02492b8972e45f836.png",
@@ -378,10 +378,10 @@
     "static/media/hanken-grotesk-cyrillic-ext-wght-normal.woff2": "/portfolio/static/media/hanken-grotesk-cyrillic-ext-wght-normal.eb09f11cc54fc7acedd4.woff2",
     "index.html": "/portfolio/index.html",
     "main.3028ad49.css.map": "/portfolio/static/css/main.3028ad49.css.map",
-    "main.5b63b368.js.map": "/portfolio/static/js/main.5b63b368.js.map"
+    "main.e02d4736.js.map": "/portfolio/static/js/main.e02d4736.js.map"
   },
   "entrypoints": [
     "static/css/main.3028ad49.css",
-    "static/js/main.5b63b368.js"
+    "static/js/main.e02d4736.js"
   ]
 }
