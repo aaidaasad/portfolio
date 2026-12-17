@@ -16,14 +16,17 @@ export function CampaignMockups({ mockups, nested = false }) {
     laptopAlt,
   } = mockups;
 
+  const gridModifier = (len) => {
+    if (len <= 4) return ' phone-frame__grid--4';
+    if (len <= 6) return ' phone-frame__grid--6';
+    return '';
+  };
+
   return (
     <section className={nested ? 'showcase-block' : 'case-section mockups-section'}>
       <div className={nested ? 'showcase-block__head' : 'case-section__head'}>
-        <span className="eyebrow">Campaign Prototypes</span>
-        {nested ? <h3>Feed &amp; Channel Showcase</h3> : <h2>Feed &amp; Channel Showcase</h2>}
-        <p className="lead">
-          Preview of the campaign’s social feeds and landing page presentation.
-        </p>
+        <span className="eyebrow">Channel Previews</span>
+        {nested ? <h3>Social Feed &amp; Site Mockups</h3> : <h2>Social Feed &amp; Site Mockups</h2>}
       </div>
 
       <div className="mockups-grid">
@@ -53,7 +56,7 @@ export function CampaignMockups({ mockups, nested = false }) {
                     <span>{phoneMeta}</span>
                   </div>
                 )}
-                <div className="phone-frame__grid">
+                <div className={`phone-frame__grid${gridModifier(phonePosts.length)}`}>
                   {phonePosts.map((p, idx) => (
                     <div className="phone-frame__cell" key={idx}>
                       <img src={p.src} alt={p.alt} loading="lazy" />
@@ -81,7 +84,7 @@ export function CampaignMockups({ mockups, nested = false }) {
                   <span>{shortsMeta}</span>
                 </div>
               )}
-              <div className="phone-frame__grid">
+              <div className={`phone-frame__grid${gridModifier(shortsPosts.length)}`}>
                 {shortsPosts.map((p, idx) => (
                   <div className="phone-frame__cell" key={idx}>
                     <img src={p.src} alt={p.alt} loading="lazy" />

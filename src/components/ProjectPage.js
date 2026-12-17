@@ -8,7 +8,7 @@ import { GlbViewer } from './GlbViewer';
 import { EmbedViewer } from './EmbedViewer';
 import { ReelHighlights } from './ReelHighlights';
 import { CampaignMockups } from './CampaignMockups';
-import { AnalyticsSection, OutcomesSection, StrategySection } from './CaseStudySections';
+import { OverviewStrategySection, PerformanceTakeawaysSection } from './CaseStudySections';
 
 export function ProjectPage() {
   const { slug } = useParams();
@@ -53,6 +53,22 @@ export function ProjectPage() {
               ))}
             </dl>
           )}
+          {isCaseStudy && actionLinks.length > 0 && (
+            <div className="project__head-links">
+              {actionLinks.map((lnk) => (
+                <a
+                  key={lnk.href}
+                  className="head-link-pill"
+                  href={lnk.href}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span>{lnk.label}</span>
+                  <ArrowUpRight aria-hidden="true" />
+                </a>
+              ))}
+            </div>
+          )}
         </div>
       </header>
 
@@ -81,7 +97,6 @@ export function ProjectPage() {
           {isCaseStudy && (
             <div className="results-head">
               <span className="eyebrow">Campaign Results</span>
-              {p.resultsIntro && <p>{p.resultsIntro}</p>}
             </div>
           )}
           <div className="project__metrics">
@@ -95,60 +110,47 @@ export function ProjectPage() {
         </section>
       )}
 
-      <div className="wrap project__grid">
-        <div className="project__text">
-          <span className="eyebrow">{isCaseStudy ? 'Campaign Overview' : 'Overview'}</span>
-          {p.description.map((d) => <p key={d}>{d}</p>)}
-
-          {p.responsibilities && p.responsibilities.length > 0 && (
-            <div className="project__highlights">
-              <span className="eyebrow">My Role &amp; Responsibilities</span>
-              <ul className="role-list">
-                {p.responsibilities.map(([area, detail]) => (
-                  <li key={area}>
-                    <strong>{area}</strong>
-                    <span>{detail}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-
-          {!p.responsibilities && p.points && (
-            <div className="project__highlights">
-              <span className="eyebrow">Key highlights</span>
-              <dl className="points">
-                {p.points.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
-              </dl>
-            </div>
-          )}
-        </div>
-
-        <aside className="project__aside">
-          <div className="facts-card">
-            <span className="eyebrow">{isCaseStudy ? 'Campaign Details' : 'Project details'}</span>
-            <dl className="facts">
-              {p.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
-            </dl>
-            {actionLinks.length > 0 && (
-              <div className="project__btns">
-                {actionLinks.map((lnk, idx) => (
-                  <a
-                    key={lnk.href}
-                    className={`btn ${idx > 0 ? 'btn--outline' : ''}`}
-                    href={lnk.href}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <span>{lnk.label}</span>
-                    <ArrowUpRight aria-hidden="true" />
-                  </a>
-                ))}
+      {!isCaseStudy && (
+        <div className="wrap project__grid">
+          <div className="project__text">
+            <span className="eyebrow">Overview</span>
+            {p.description.map((d) => <p key={d}>{d}</p>)}
+            {p.points && (
+              <div className="project__highlights">
+                <span className="eyebrow">Key highlights</span>
+                <dl className="points">
+                  {p.points.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
+                </dl>
               </div>
             )}
           </div>
-        </aside>
-      </div>
+
+          <aside className="project__aside">
+            <div className="facts-card">
+              <span className="eyebrow">Project details</span>
+              <dl className="facts">
+                {p.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
+              </dl>
+              {actionLinks.length > 0 && (
+                <div className="project__btns">
+                  {actionLinks.map((lnk, idx) => (
+                    <a
+                      key={lnk.href}
+                      className={`btn ${idx > 0 ? 'btn--outline' : ''}`}
+                      href={lnk.href}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <span>{lnk.label}</span>
+                      <ArrowUpRight aria-hidden="true" />
+                    </a>
+                  ))}
+                </div>
+              )}
+            </div>
+          </aside>
+        </div>
+      )}
 
       {p.embed && (
         <div className="wrap project__stl">
@@ -178,21 +180,16 @@ export function ProjectPage() {
 
       {isCaseStudy ? (
         <div className="wrap case-sections">
-          <StrategySection strategy={p.strategy} timeline={p.timeline} />
+          <OverviewStrategySection description={p.description} strategy={p.strategy} />
 
           <section className="case-section showcase-section">
             <div className="case-section__head">
               <span className="eyebrow">Creative Showcase</span>
-              <h2>{p.showcaseHeading || 'Posts, Video Highlights & Feed Prototypes'}</h2>
-              {p.showcaseIntro && <p className="lead">{p.showcaseIntro}</p>}
+              <h2>{p.showcaseHeading || 'Campaign Creative & Channel Prototypes'}</h2>
             </div>
 
             {p.gallery && p.gallery.length > 0 && (
               <div className="showcase-block showcase-block--first">
-                <div className="showcase-block__head">
-                  <span className="eyebrow">Campaign Visuals</span>
-                  <h3>{p.galleryHeading || 'Published Posts & Creative Direction'}</h3>
-                </div>
                 <Gallery images={p.gallery} title={p.title} showCaptions />
               </div>
             )}
@@ -209,8 +206,7 @@ export function ProjectPage() {
             {p.mockups && <CampaignMockups mockups={p.mockups} nested />}
           </section>
 
-          <AnalyticsSection analytics={p.analytics} />
-          <OutcomesSection outcomes={p.outcomes} />
+          <PerformanceTakeawaysSection takeaways={p.takeaways} />
         </div>
       ) : (
         <>
@@ -278,11 +274,11 @@ export function ProjectPage() {
 
       <div className="wrap next-wrap">
         <Link to={`/projects/${next.slug}`} className="next">
-          <img src={next.cover} alt="" loading="lazy" />
-          <span className="next__meta">
+          <img src={next.cover} alt="" />
+          <div className="next__meta">
             <small>Next project</small>
             <strong>{next.title}</strong>
-          </span>
+          </div>
           <span className="round" aria-hidden="true"><ArrowRight /></span>
         </Link>
       </div>
