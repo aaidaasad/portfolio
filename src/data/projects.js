@@ -29,7 +29,7 @@ export const categories = [
     id: 'website-design',
     label: 'Website design',
     blurb: 'Responsive websites, layouts, and interactive web experiences.',
-    thumb: img('jeopardy-board.png'),
+    thumb: img('secondlook.png'),
   },
   {
     id: 'marketing-campaigns',
