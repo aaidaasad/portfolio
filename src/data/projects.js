@@ -1157,11 +1157,7 @@ export const projects = [
     categories: ['photography'],
     summary: 'Halloween residence party photography at UTM Principal Alexandra Gillespie’s house at Lislehurst.',
     cover: img('photo/spooktacular/spooktacular-01.webp'),
-    gallery: photoSet('spooktacular', 60, 'Spooktacular Halloween residence party at Lislehurst').map((item, idx) =>
-      idx >= 48 || [39, 40, 41, 42].includes(idx)
-        ? { ...item, src: img(`photo/spooktacular/spooktacular-${String(idx + 1).padStart(2, '0')}.jpg`) }
-        : item
-    ),
+    gallery: photoSet('spooktacular', 60, 'Spooktacular Halloween residence party at Lislehurst'),
     description: [
       'Event photography from Spooktacular, a Halloween residence party hosted at UTM Principal Alexandra Gillespie’s house at Lislehurst.',
       'Each photo was selected for sharp focus and framing, then color graded to balance daytime lawn setups with warm evening lighting.',
@@ -1179,11 +1175,7 @@ export const projects = [
     categories: ['photography'],
     summary: 'Event photography covering the 2026 UTM Annual Staff Holiday Party.',
     cover: img('photo/holiday_party/holiday_party-cover.webp'),
-    gallery: photoSet('holiday_party', 60, 'UTM Annual Staff Holiday Party 2026').map((item, idx) =>
-      [0, 2, 3, 13].includes(idx)
-        ? { ...item, src: img(`photo/holiday_party/holiday_party-${String(idx + 1).padStart(2, '0')}.jpg`) }
-        : item
-    ),
+    gallery: photoSet('holiday_party', 60, 'UTM Annual Staff Holiday Party 2026'),
     description: [
       'Full event coverage from the 2026 Annual Staff Holiday Party at the University of Toronto Mississauga, capturing candid group moments, food tables, games, and activities.',
       'Photos were filtered for crisp angles and edited for natural warmth and balanced indoor lighting.',
@@ -1201,7 +1193,7 @@ export const projects = [
     categories: ['photography'],
     summary: 'Candid event photography from UTM’s Exam Jam study and wellness showcase.',
     cover: img('photo/exam_jam/exam_jam-01.jpg'),
-    gallery: photoSet('exam_jam', 60, 'UTM Exam Jam campus event').map((item, idx) =>
+    gallery: photoSet('exam_jam', 67, 'UTM Exam Jam campus event').map((item, idx) =>
       [0, 7, 8].includes(idx)
         ? { ...item, src: img(`photo/exam_jam/exam_jam-${String(idx + 1).padStart(2, '0')}.jpg`) }
         : item
@@ -1214,7 +1206,7 @@ export const projects = [
       ['Event', 'Exam Jam'],
       ['Location', 'University of Toronto Mississauga'],
       ['Type', 'Event photography'],
-      ['Gallery', '60 selected photos'],
+      ['Gallery', '67 selected photos'],
     ],
   },
 ];
