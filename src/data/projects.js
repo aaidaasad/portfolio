@@ -1257,7 +1257,7 @@ export const ringPanels = [
   ['sanddunelampshade', 'dune-off-1.jpg', true],
   ['gatemaster', 'gm-art-1.png'],
   ['shadowsofjustice', 'shadows-4.webp'],
-  ['utmjeopardy', 'jeopardy-board.png'],
+  ['spooktacular', 'photo/spooktacular/spooktacular-51.webp'],
   ['soj-telephone', 'soj-telephone.png'],
   ['secondlookutm', 'secondlook.png'],
   ['mehfilesamaa', 'mehfil-art-1.png'],
