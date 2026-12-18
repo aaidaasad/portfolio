@@ -1192,12 +1192,8 @@ export const projects = [
     title: 'Exam Jam',
     categories: ['photography'],
     summary: 'Candid event photography from UTM’s Exam Jam study and wellness showcase.',
-    cover: img('photo/exam_jam/exam_jam-01.jpg'),
-    gallery: photoSet('exam_jam', 67, 'UTM Exam Jam campus event').map((item, idx) =>
-      [0, 7, 8].includes(idx)
-        ? { ...item, src: img(`photo/exam_jam/exam_jam-${String(idx + 1).padStart(2, '0')}.jpg`) }
-        : item
-    ),
+    cover: img('photo/exam_jam/exam_jam-01.webp'),
+    gallery: photoSet('exam_jam', 60, 'UTM Exam Jam campus event'),
     description: [
       'Event coverage from UTM’s Exam Jam, highlighting board game tables, interactive booths, student activities, and candid moments around campus.',
       'Each selected shot was color corrected and sharpened for clean, natural presentation.',
@@ -1206,7 +1202,7 @@ export const projects = [
       ['Event', 'Exam Jam'],
       ['Location', 'University of Toronto Mississauga'],
       ['Type', 'Event photography'],
-      ['Gallery', '67 selected photos'],
+      ['Gallery', '60 selected photos'],
     ],
   },
 ];
