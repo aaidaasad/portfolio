@@ -59,7 +59,7 @@ export const categories = [
     id: 'photography',
     label: 'Photography',
     blurb: 'Edited event photography capturing candid moments and celebrations.',
-    thumb: img('photo/spooktacular/spooktacular-01.webp'),
+    thumb: img('photo/exam_jam/exam_jam-04.webp'),
   },
 ];
 
