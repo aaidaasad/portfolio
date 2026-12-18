@@ -966,17 +966,44 @@ export const projects = [
       { src: img('echoes-5.webp'), alt: 'A two-headed monster in the tunnel' },
     ],
     video: 'rBDgvN464cA',
+    waterfall: true,
     description: [
       'Echoes of the Forest is a suspenseful exploration and survival game set in a haunted forest and a monster infested underground tunnel. Your journey begins in a foggy, eerie forest where scattered clues lie hidden in plain sight, waiting to be found. A timed challenge pushes you to locate a weapon before it’s too late.',
       'In the second level, you descend into a dark tunnel system, where terrifying creatures roam and survival depends on your health. Every choice matters. Can you make it out alive?',
     ],
     facts: [['Type', 'Survival, first person shooter'], ['Built with', 'Unity, C#, Adobe Photoshop'], ['Platform', 'Windows']],
     points: [
+      ['Level 1 waterfall', 'Built the haunted forest waterfall using 93 duplicated cliff and basin rocks, surrounding bushes and cliffside trees, the Waterbase pool, and the WF water particle cascade.'],
       ['Clue design', 'Clues were handwritten and designed in Adobe Photoshop.'],
       ['Scripting in C#', 'Gameplay and interactions are powered by C# scripting.'],
       ['Environment', '3D models and environments were sourced from Unity Asset Store packs.'],
     ],
     link: { label: 'Download the game', href: 'https://aaidaasad.itch.io/echoes-of-the-forest' },
+  },
+  {
+    slug: 'echoes-waterfall',
+    title: 'Echoes of the Forest · Waterfall',
+    categories: ['3d-modelling'],
+    summary: 'Interactive 3D waterfall scene built in Unity with 93 cliff and basin rocks, surrounding bushes and trees, and a live particle cascade.',
+    cover: img('echoes-waterfall.png'),
+    gallery: [],
+    waterfall: { top: true },
+    description: [
+      'Recreated directly from Level 1 of Echoes of the Forest in Unity, this 3D environment combines 93 duplicated cliff and basin boulders framing a cyan Waterbase pool with cliffside beech trees and shoreline bushes.',
+      'To bring the cascade to life, Unity’s WF water ParticleSystem emits 50 soft spray sprites per second from a 3-unit circular emitter along the upper cliff lip (initial speed 18 to 22 units/s, 2.4s lifetime, and gravity modifier 2.06) so the falling stream accelerates into a misty arc and collides with the pool below using 0.1 bounce dampening.',
+    ],
+    facts: [
+      ['Project', 'Echoes of the Forest (Level 1)'],
+      ['Engine', 'Unity & Three.js WebGL'],
+      ['Rock & Foliage', '93 rocks, 3 beech trees, 4 bushes'],
+      ['Particle System', '50 particles/sec · 2.4s lifetime · 2.06 gravity'],
+    ],
+    points: [
+      ['Emitter & velocity arc', 'A circular emitter (radius 3) launches textured spray sprites horizontally out over the ledge at 18 to 22 units/s before Unity gravity pulls them downward into a natural parabola.'],
+      ['Animated fade, growth & rotation', 'Each particle scales up over its 2.4-second lifespan while rotating softly and blending from 0% to 72% opacity to create continuous layered whitewater foam.'],
+      ['Pool collision & mist splash', 'When falling particles reach the Waterbase surface, collision dampening (0.1) triggers outward splash scatter across the cyan pool basin.'],
+    ],
+    link: { label: 'Play Echoes of the Forest', href: 'https://aaidaasad.itch.io/echoes-of-the-forest' },
   },
   {
     slug: 'sanddunelampshade',
@@ -1223,21 +1250,23 @@ export const projects = [
 ];
 
 const mixedOrder = [
-  'gatemaster',
-  'soj-telephone',
-  'scalesofgreed',
-  'sanddunelampshade',
-  'utmjeopardy',
   'glowarchives',
+  'sanddunelampshade',
+  'gatemaster',
+  'shadowsofjustice',
+  'echoes-waterfall',
+  'spooktacular',
+  'soj-telephone',
+  'secondlookutm',
+  'mehfilesamaa',
+  'scalesofgreed',
   'sultanique',
+  'utmjeopardy',
   'soj-office-table',
   'shaamesuroor',
-  'spooktacular',
   'soj-file-cabinet',
-  'shadowsofjustice',
   'thelionwithin',
   'soj-prison-bed',
-  'secondlookutm',
   'lilacbowtray',
   'discodeewanay',
   'soj-desk',
@@ -1246,7 +1275,6 @@ const mixedOrder = [
   'behindthescreen',
   'soj-sink',
   'aizine',
-  'mehfilesamaa',
   'soj-opened-file-cabinet',
   'staffholidayparty',
   'soj-key',
@@ -1260,11 +1288,35 @@ const mixedOrder = [
   'soj-lightbulb',
 ];
 
+const categoryOrders = {
+  'game-design': [
+    'shadowsofjustice',
+    'scalesofgreed',
+    'echoesoftheforest',
+    'thelastelevator',
+    'behindthescreen',
+    'utmjeopardy',
+  ],
+  '3d-modelling': ['echoes-waterfall'],
+};
+
 export const bySlug = (slug) => projects.find((p) => p.slug === slug);
-export const inCategory = (id) =>
-  id === 'all'
-    ? [...projects].sort((a, b) => mixedOrder.indexOf(a.slug) - mixedOrder.indexOf(b.slug))
-    : projects.filter((p) => p.categories.includes(id));
+export const inCategory = (id) => {
+  if (id === 'all') {
+    return [...projects].sort((a, b) => mixedOrder.indexOf(a.slug) - mixedOrder.indexOf(b.slug));
+  }
+  const list = projects.filter((p) => p.categories.includes(id));
+  const order = categoryOrders[id];
+  if (!order) return list;
+  return [...list].sort((a, b) => {
+    const ia = order.indexOf(a.slug);
+    const ib = order.indexOf(b.slug);
+    if (ia === -1 && ib === -1) return 0;
+    if (ia === -1) return 1;
+    if (ib === -1) return -1;
+    return ia - ib;
+  });
+};
 export const labelsFor = (p) => p.categories.map((id) => categories.find((c) => c.id === id).label).join(', ');
 
 export const ringPanels = [
@@ -1272,6 +1324,7 @@ export const ringPanels = [
   ['sanddunelampshade', 'dune-off-1.jpg', true],
   ['gatemaster', 'gm-art-1.png'],
   ['shadowsofjustice', 'shadows-4.webp'],
+  ['echoes-waterfall', 'echoes-waterfall.png'],
   ['spooktacular', 'photo/spooktacular/spooktacular-51.webp'],
   ['soj-telephone', 'soj-telephone.png'],
   ['secondlookutm', 'secondlook.png'],

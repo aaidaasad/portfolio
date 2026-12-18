@@ -561,6 +561,9 @@ h2 { font-size: clamp(2.3rem, 4.2vw, 3.8rem); }
   background: radial-gradient(circle at 50% 42%, #efe4d8 0%, #dfd0c0 100%);
   border: 1px solid var(--line);
 }
+.stl-stage--twilight {
+  background: linear-gradient(180deg, #1b2229 0%, #27323c 58%, #161c22 100%);
+}
 .stl-stage canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: none; }
 .stl-stage canvas:active { cursor: grabbing; }
 .stl-stage__status, .stl-stage__hint {

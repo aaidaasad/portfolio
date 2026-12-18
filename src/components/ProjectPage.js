@@ -5,6 +5,7 @@ import { bySlug, categories, labelsFor, projects } from '../data/projects';
 import { Gallery } from './Gallery';
 import { StlViewer } from './StlViewer';
 import { GlbViewer } from './GlbViewer';
+import { WaterfallViewer } from './WaterfallViewer';
 import { EmbedViewer } from './EmbedViewer';
 import { ReelHighlights } from './ReelHighlights';
 import { CampaignMockups } from './CampaignMockups';
@@ -117,11 +118,13 @@ export function ProjectPage() {
 
       {isPhotoTop && overviewSection}
 
-      {(p.stl || p.glb?.top) && (
+      {(p.stl || p.glb?.top || p.waterfall?.top) && (
         <div className="project__media">
           <div className="wrap">
             {p.stl ? (
               <StlViewer parts={p.stl.parts} lampMode={p.stl.lampMode} title={p.title} />
+            ) : p.waterfall?.top ? (
+              <WaterfallViewer title={p.title} />
             ) : (
               <GlbViewer modelId={p.glb.id} models={p.glb.models} title={p.title} />
             )}
@@ -166,6 +169,12 @@ export function ProjectPage() {
       {p.glb && !p.glb.top && (
         <div className="wrap project__stl">
           <GlbViewer modelId={p.glb.id} models={p.glb.models} title={p.title} />
+        </div>
+      )}
+
+      {p.waterfall && !p.waterfall?.top && (
+        <div className="wrap project__stl">
+          <WaterfallViewer title={p.title} />
         </div>
       )}
 

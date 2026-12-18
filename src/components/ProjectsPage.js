@@ -54,14 +54,14 @@ export function ProjectsPage() {
             {list.map((p, i) => (
               <Link to={`/projects/${p.slug}`} className="card" key={p.slug} style={{ '--i': i }}>
                 <span className={`card__frame${p.coverContain ? ' card__frame--contain' : ''}`}>
-                  <img src={p.cover} alt="" loading="lazy" />
+                  <img src={p.categoryCovers?.[active.id] ?? p.cover} alt="" loading="lazy" />
                 </span>
                 <span className="card__meta">
                   <small>{labelsFor(p)}</small>
                   <ArrowUpRight aria-hidden="true" />
                 </span>
                 <strong className="card__title">{p.title}</strong>
-                <span className="card__text">{p.summary}</span>
+                <span className="card__text">{p.categorySummaries?.[active.id] ?? p.summary}</span>
               </Link>
             ))}
           </div>
