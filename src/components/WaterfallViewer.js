@@ -188,7 +188,6 @@ export function WaterfallViewer({ title }) {
           swapList.push({ mesh: im, texturedMat: tMat, clayMat: cMat });
         };
 
-        // Extract rock_set_01 & rock_set_03 geometries from GLB
         const geomByType = {};
         gltf.scene.traverse((c) => {
           if (c.isMesh && (c.name === 'rock_set_01' || c.name === 'rock_set_03')) {
@@ -202,7 +201,6 @@ export function WaterfallViewer({ title }) {
         });
         Object.entries(grouped).forEach(([type, list]) => addInstanced(geomByType[type], list, texturedMat, clayMat));
 
-        // Optional vegetation (bushes & cliffside trees) from Unity scene
         const extraMats = [];
         if (vegGltf && Array.isArray(layout.vegetation) && layout.vegetation.length) {
           const vegGeom = {};
@@ -267,7 +265,6 @@ export function WaterfallViewer({ title }) {
 
         meshSwapsRef.current = swapList;
 
-        // Waterbase cylindrical pool matching Forest.unity transform & tint
         const wb = layout.waterbase;
         const poolGeo = new THREE.CylinderGeometry(0.5 * wb.scale[0], 0.5 * wb.scale[2], 2.0 * wb.scale[1], 48);
         const poolMat = new THREE.MeshPhysicalMaterial({
@@ -283,7 +280,6 @@ export function WaterfallViewer({ title }) {
         poolMesh.position.set(wb.pos[0], wb.pos[1], wb.pos[2]);
         scene.add(poolMesh);
 
-        // WF water live particle system matching Forest.unity ParticleSystem 551496405
         const em = layout.emitter;
         const count = em.maxParticles || 240;
         const positions = new Float32Array(count * 3);
@@ -332,7 +328,6 @@ export function WaterfallViewer({ title }) {
           p.z += p.vz * dt;
           p.rot += p.rotSpd * dt;
 
-          // Pool collision & splash bounce matching CollisionModule dampen 0.1
           if (p.y <= em.poolSurfaceY + 1.2) {
             p.y = em.poolSurfaceY + 1.2;
             if (!p.bounced) {
