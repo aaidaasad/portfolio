@@ -25,6 +25,49 @@ export function ProjectPage() {
   const primaryCatId = p.categories[0];
   const primaryCat = categories.find((c) => c.id === primaryCatId);
   const isCaseStudy = Boolean(p.caseStudy);
+  const isPhotoTop = !isCaseStudy && primaryCatId === 'photography';
+
+  const overviewSection = !isCaseStudy && (
+    <div className={`wrap project__grid${isPhotoTop ? ' project__grid--photo-top' : ''}`}>
+      <div className="project__text">
+        <span className="eyebrow">Overview</span>
+        {p.description.map((d) => <p key={d}>{d}</p>)}
+        {p.points && (
+          <div className="project__highlights">
+            <span className="eyebrow">Key highlights</span>
+            <dl className="points">
+              {p.points.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
+            </dl>
+          </div>
+        )}
+      </div>
+
+      <aside className="project__aside">
+        <div className={`facts-card${isPhotoTop ? ' facts-card--highlighted' : ''}`}>
+          <span className="eyebrow">Project details</span>
+          <dl className="facts">
+            {p.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
+          </dl>
+          {actionLinks.length > 0 && (
+            <div className="project__btns">
+              {actionLinks.map((lnk, idx) => (
+                <a
+                  key={lnk.href}
+                  className={`btn ${idx > 0 ? 'btn--outline' : ''}`}
+                  href={lnk.href}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span>{lnk.label}</span>
+                  <ArrowUpRight aria-hidden="true" />
+                </a>
+              ))}
+            </div>
+          )}
+        </div>
+      </aside>
+    </div>
+  );
 
   return (
     <article className="project" key={slug}>
@@ -72,6 +115,8 @@ export function ProjectPage() {
         </div>
       </header>
 
+      {isPhotoTop && overviewSection}
+
       {(p.stl || p.glb?.top) && (
         <div className="project__media">
           <div className="wrap">
@@ -110,47 +155,7 @@ export function ProjectPage() {
         </section>
       )}
 
-      {!isCaseStudy && (
-        <div className="wrap project__grid">
-          <div className="project__text">
-            <span className="eyebrow">Overview</span>
-            {p.description.map((d) => <p key={d}>{d}</p>)}
-            {p.points && (
-              <div className="project__highlights">
-                <span className="eyebrow">Key highlights</span>
-                <dl className="points">
-                  {p.points.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
-                </dl>
-              </div>
-            )}
-          </div>
-
-          <aside className="project__aside">
-            <div className="facts-card">
-              <span className="eyebrow">Project details</span>
-              <dl className="facts">
-                {p.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
-              </dl>
-              {actionLinks.length > 0 && (
-                <div className="project__btns">
-                  {actionLinks.map((lnk, idx) => (
-                    <a
-                      key={lnk.href}
-                      className={`btn ${idx > 0 ? 'btn--outline' : ''}`}
-                      href={lnk.href}
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      <span>{lnk.label}</span>
-                      <ArrowUpRight aria-hidden="true" />
-                    </a>
-                  ))}
-                </div>
-              )}
-            </div>
-          </aside>
-        </div>
-      )}
+      {!isCaseStudy && !isPhotoTop && overviewSection}
 
       {p.embed && (
         <div className="wrap project__stl">

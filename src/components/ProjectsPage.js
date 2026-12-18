@@ -53,7 +53,7 @@ export function ProjectsPage() {
           <div className="work__list" key={active.id}>
             {list.map((p, i) => (
               <Link to={`/projects/${p.slug}`} className="card" key={p.slug} style={{ '--i': i }}>
-                <span className="card__frame">
+                <span className={`card__frame${p.coverContain ? ' card__frame--contain' : ''}`}>
                   <img src={p.cover} alt="" loading="lazy" />
                 </span>
                 <span className="card__meta">

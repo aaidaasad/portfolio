@@ -210,6 +210,9 @@ h2 { font-size: clamp(2.3rem, 4.2vw, 3.8rem); }
   background: var(--oxblood); margin-bottom: 10px;
 }
 .what-tile__img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s var(--ease); }
+.what-tile__img--contain { background: #fbf8f4; padding: 6px; border: 1px solid rgba(74, 13, 30, 0.08); }
+.what-tile__img--contain img { object-fit: contain; }
+.what-tile__img--contain::after { display: none; }
 .what-tile__img::after {
   content: ''; position: absolute; inset: 0;
   background: linear-gradient(180deg, rgba(79, 9, 25, 0.06), rgba(26, 2, 8, 0.24));
@@ -376,6 +379,8 @@ h2 { font-size: clamp(2.3rem, 4.2vw, 3.8rem); }
   background: var(--cream-deep);
 }
 .card__frame img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.85s var(--ease); }
+.card__frame--contain { background: #fbf8f4; border: 1px solid rgba(74, 13, 30, 0.08); padding: 8px; }
+.card__frame--contain img { object-fit: contain; }
 .card:hover .card__frame img { transform: scale(1.045); }
 .card__meta { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; color: var(--maroon); }
 .card__meta small { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
@@ -520,6 +525,14 @@ h2 { font-size: clamp(2.3rem, 4.2vw, 3.8rem); }
   padding: clamp(22px, 3vw, 32px);
   background: var(--cream-soft); border: 1px solid var(--line); border-radius: 8px;
 }
+.project__grid--photo-top { border-bottom: 1px solid var(--line); }
+.facts-card--highlighted {
+  background: linear-gradient(180deg, rgba(74, 13, 30, 0.065), rgba(248, 241, 233, 0.98));
+  border: 1.5px solid rgba(74, 13, 30, 0.34);
+  border-top: 4px solid var(--maroon);
+  box-shadow: 0 16px 38px rgba(42, 10, 18, 0.09);
+}
+.facts-card--highlighted .eyebrow { color: var(--maroon); font-weight: 700; }
 .facts > div { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .facts > div:first-child { border-top: 1px solid var(--line); }
 .facts dt { color: var(--ink-soft); font-size: 0.86rem; text-transform: uppercase; letter-spacing: 0.08em; }

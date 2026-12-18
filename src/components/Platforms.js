@@ -75,6 +75,15 @@ const platforms = [
     ),
   },
   {
+    name: 'Adobe Lightroom Classic',
+    render: (
+      <span className="plat-lockup">
+        <span className="plat-badge">Lrc</span>
+        <span className="plat-word">Lightroom Classic</span>
+      </span>
+    ),
+  },
+  {
     name: 'Autodesk Maya',
     render: (
       <span className="plat-lockup">

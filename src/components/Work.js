@@ -28,7 +28,7 @@ export function Work() {
                   className="what-tile"
                   role="listitem"
                 >
-                  <span className={`what-tile__img ${c.thumb ? '' : 'is-empty'}`}>
+                  <span className={`what-tile__img ${c.thumb ? '' : 'is-empty'}${c.thumbContain ? ' what-tile__img--contain' : ''}`}>
                     {c.thumb && <img src={c.thumb} alt="" loading="lazy" />}
                   </span>
                   <span className="what-tile__title">{c.label}</span>
