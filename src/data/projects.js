@@ -1156,7 +1156,7 @@ export const projects = [
     title: 'Spooktacular',
     categories: ['photography'],
     summary: 'Halloween residence party photography at UTM Principal Alexandra Gillespie’s house at Lislehurst.',
-    cover: img('photo/spooktacular/spooktacular-01.webp'),
+    cover: img('photo/spooktacular/spooktacular-51.webp'),
     gallery: photoSet('spooktacular', 60, 'Spooktacular Halloween residence party at Lislehurst'),
     description: [
       'Event photography from Spooktacular, a Halloween residence party hosted at UTM Principal Alexandra Gillespie’s house at Lislehurst.',
@@ -1192,7 +1192,7 @@ export const projects = [
     title: 'Exam Jam',
     categories: ['photography'],
     summary: 'Candid event photography from UTM’s Exam Jam study and wellness showcase.',
-    cover: img('photo/exam_jam/exam_jam-01.webp'),
+    cover: img('photo/exam_jam/exam_jam-04.webp'),
     gallery: photoSet('exam_jam', 60, 'UTM Exam Jam campus event'),
     description: [
       'Event coverage from UTM’s Exam Jam, highlighting board game tables, interactive booths, student activities, and candid moments around campus.',
