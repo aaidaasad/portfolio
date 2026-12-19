@@ -71,7 +71,7 @@ export const projects = [
     title: 'Glow Archives · Skincare & Beauty Growth',
     subtitle: 'Organic short form growth scaling a skincare page to 1.0M monthly views',
     categories: ['marketing-campaigns'],
-    summary: 'Organic Reels and TikTok campaign for @glow.archives00 focused on Korean skincare flatlays, affiliate links, and gifted PR.',
+    summary: 'Content and marketing strategy for @glow.archives00 focused on Korean skincare flatlays, Reels growth, affiliate links, and gifted PR.',
     introMeta: [
       ['Platforms', 'Instagram Reels & TikTok (@glow.archives00)'],
       ['Audience Size', '536 IG followers · 105 TikTok followers'],
@@ -107,13 +107,13 @@ export const projects = [
       ['13.3K', 'Top TikTok post views (203 likes, 146 saves)'],
     ],
     description: [
-      'Built @glow.archives00 around repeatable Korean skincare flatlays, score ratings, and relatable POV beauty hooks. Without any paid ads, skincare Reels consistently reached non followers and earned YesStyle affiliate promotion (code GLOW1126) plus gifted PR from Celimax, Anua, and Vaseline.',
+      'Managed the content and marketing strategy for @glow.archives00, directing repeatable Korean skincare flatlays, score ratings, and relatable POV beauty hooks. Without any paid ads, the Reels strategy consistently reached non followers and helped the account earn YesStyle affiliate promotion (code GLOW1126) plus gifted PR from Celimax, Anua, and Vaseline.',
     ],
     strategy: {
       heading: 'Strategy & Creative Direction',
       audience: 'Students and young beauty shoppers looking for barrier repair serums, K beauty ratings, and drugstore finds.',
-      creative: 'Shot in natural daylight on white linen backdrops with clear product labels, 7/10 to 10/10 ratings, and short relatable hooks.',
-      platforms: 'Tested both Reels and TikTok, then focused on Instagram Reels after static photos averaged 24 to 27 likes and TikTok averaged 1K to 1.3K views.',
+      creative: 'Directed the creative strategy around natural daylight flatlays on white linen backdrops with clear product labels, 7/10 to 10/10 ratings, and short relatable hooks.',
+      platforms: 'Planned and tested formats across both Reels and TikTok, then focused the marketing strategy on Instagram Reels after static photos averaged 24 to 27 likes and TikTok averaged 1K to 1.3K views.',
     },
     showcaseHeading: 'Instagram Posts, Reels & TikTok Previews',
     takeaways: {
