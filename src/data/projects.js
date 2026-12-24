@@ -901,7 +901,7 @@ export const projects = [
       'The Last Elevator is a first person horror adventure game that combines exploration, puzzle solving, and survival mechanics. Players begin by visiting their grandfather, only to be transported a hundred years into the future via a mysterious elevator.',
       'Trapped in a decayed, haunted building, they must navigate shadowed hallways filled with restless souls and vengeful spirits. The gameplay challenges players to find hidden keys, solve environmental puzzles, and eliminate supernatural threats to escape.',
     ],
-    facts: [['Type', 'First person horror'], ['Built with', 'Unity, C#, Adobe Photoshop'], ['Collaborators', 'Marisa Aceto, Nathan Ureita, Leema Abbas'], ['Platform', 'Windows']],
+    facts: [['Type', 'First person horror'], ['Built with', 'Unity, C#, Adobe Photoshop'], ['Platform', 'Windows']],
     points: [
       ['Signs', 'The signs on the walls were designed in Adobe Photoshop.'],
       ['Scripting in C#', 'Gameplay and interactions are powered by C# scripting.'],
