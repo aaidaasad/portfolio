@@ -875,7 +875,7 @@ export const projects = [
       'Scales of Greed is a fantasy tower defense game centered on greed, survival, and strategic decision making. Players take on the role of a daring thief who steals a sacred Elder Dragon Egg from an ancient cave, provoking waves of enraged dragons determined to reclaim it.',
       'To survive, players must mine ores to collect gems, explore the environment for resources, and build defensive towers around the stolen egg. As dragon waves grow increasingly difficult, players must carefully manage upgrades, placement, and timing.',
     ],
-    facts: [['Type', 'Tower defense'], ['Built with', 'Unity, C#'], ['Collaborators', 'Marisa Aceto, Qiuyi Zhao'], ['Platform', 'Windows']],
+    facts: [['Type', 'Tower defense'], ['Built with', 'Unity, C#'], ['Platform', 'Windows']],
     points: [
       ['Tower defense', 'Build and upgrade multiple tower types to defend the Elder Dragon Egg.'],
       ['Resource management', 'Mine ores, collect gems, and spend carefully to survive escalating waves.'],
