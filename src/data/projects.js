@@ -1179,6 +1179,68 @@ export const projects = [
     facts: [['Created', 'January 14, 2025'], ['Medium', 'Vector illustration'], ['Software', 'Adobe Illustrator'], ['Style', 'Graphic, symbolic'], ['Theme', 'Identity, strength, cultural heritage']],
   },
   {
+    slug: 'utmadmissionsfair',
+    title: 'UTM Admissions Fair · Booklet & Mission Cards',
+    categories: ['graphic-design'],
+    summary: 'Print recruitment booklet and color coded activity cards designed in Adobe Illustrator and Photoshop for UTM Student Recruitment & Admissions.',
+    cover: img('utm-fair-booklet-1.webp'),
+    coverContain: true,
+    showCaptions: true,
+    gallery: [
+      {
+        src: img('utm-fair-booklet-1.webp'),
+        alt: 'UTM Student Recruitment and Admissions Fair tri fold booklet exterior spread',
+        fit: 'contain',
+        caption: 'Recruitment Booklet (Exterior): Tri fold welcome cover with UTM crest, campus highlights grid, and Admissions Office contact info.',
+      },
+      {
+        src: img('utm-fair-booklet-2.webp'),
+        alt: 'UTM Student Recruitment and Admissions Fair booklet interior mission guide',
+        fit: 'contain',
+        caption: 'Recruitment Booklet (Interior): "Your Mission: Apply to UTM!" checklist guiding students step by step to collect cards across booth stations.',
+      },
+      {
+        src: img('utm-fair-card-01-green.webp'),
+        alt: 'Mission 01 Green State Your Interest front and back print card',
+        fit: 'contain',
+        caption: 'Mission 01 Card (Green · State Your Interest): Two sided activity card covering admission categories, application deadlines, and UofT portal details.',
+      },
+      {
+        src: img('utm-fair-card-01-blue.webp'),
+        alt: 'Mission 01 Navy Your Move PoST pathway front and back print card',
+        fit: 'contain',
+        caption: 'Mission 01 Card (Navy · Your Move): Program pathway card featuring PoST combinations, Specialist/Major/Minor matching, and prerequisites.',
+      },
+      {
+        src: img('utm-fair-card-02-purple.webp'),
+        alt: 'Mission 02 Purple Go Undercover campus life front and back print card',
+        fit: 'contain',
+        caption: 'Mission 02 Card (Purple · Go Undercover): Student community card highlighting ROP research, work study, volunteering, and QR student blog links.',
+      },
+      {
+        src: img('utm-fair-card-03-crimson.webp'),
+        alt: 'Mission 03 Crimson Know Your Allies campus support front and back print card',
+        fit: 'contain',
+        caption: 'Mission 03 Card (Crimson · Know Your Allies): Campus support card covering academic advising, career services, writing help, accommodations, and wellness.',
+      },
+    ],
+    description: [
+      'Designed a coordinated print suite for University of Toronto Mississauga Student Recruitment & Admissions group campus visit fairs, pairing the central handout booklet every visitor receives with four collectible two sided mission cards.',
+      'Created in Adobe Illustrator and Adobe Photoshop using official UTM crest branding, custom gold accented curved headers, and retouched campus photography to guide prospective students through admissions categories, program pathways, campus life, and student support.',
+    ],
+    facts: [
+      ['Client', 'UTM Student Recruitment & Admissions'],
+      ['Deliverables', 'Tri fold fair booklet & 4 two sided cards'],
+      ['Software', 'Adobe Illustrator & Adobe Photoshop'],
+      ['Medium', 'Print collateral for campus visit fairs'],
+    ],
+    points: [
+      ['Cohesive spy mission concept', 'Structured the booklet and cards as an interactive "Agent Mission" so visitors follow the guide inside the booklet and collect matching cards at each fair table.'],
+      ['Color coded card system', 'Assigned emerald, navy, purple, and crimson gold trimmed headers across Missions 01 to 03 so students and staff can distinguish stations at a glance.'],
+      ['Print ready graphics & photo prep', 'Combined Adobe Photoshop campus photo editing and retouching with clean Adobe Illustrator vector shapes, tables, icons, and write in prompts.'],
+    ],
+  },
+  {
     slug: 'aizine',
     title: 'ChatGPT & AI Zine',
     categories: ['graphic-design'],
@@ -1274,6 +1336,7 @@ const mixedOrder = [
   'soj-office-chair',
   'behindthescreen',
   'soj-sink',
+  'utmadmissionsfair',
   'aizine',
   'soj-opened-file-cabinet',
   'staffholidayparty',
@@ -1298,6 +1361,7 @@ const categoryOrders = {
     'utmjeopardy',
   ],
   '3d-modelling': ['echoes-waterfall'],
+  'graphic-design': ['utmadmissionsfair', 'sultanique', 'aizine'],
 };
 
 export const bySlug = (slug) => projects.find((p) => p.slug === slug);

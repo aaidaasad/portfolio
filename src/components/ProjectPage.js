@@ -135,7 +135,7 @@ export function ProjectPage() {
       {!isCaseStudy && p.gallery && p.gallery.length > 0 && !(p.glb && p.glb.hideGallery) && (
         <div className={p.stl ? 'wrap project__stl' : 'project__media'}>
           <div className={p.stl ? '' : 'wrap'}>
-            <Gallery images={p.gallery} title={p.title} />
+            <Gallery images={p.gallery} title={p.title} showCaptions={Boolean(p.showCaptions)} />
           </div>
         </div>
       )}
