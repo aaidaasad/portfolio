@@ -1345,6 +1345,56 @@ export const projects = [
     ],
   },
   {
+    slug: 'lightpatterns',
+    title: 'LightPatterns · Software Launch Ad Mockups',
+    categories: ['graphic-design'],
+    summary: 'Concept social ad mockups created for LightPatterns, a fictional software product focused on spotting dark patterns and cancelling subscriptions in one click.',
+    cover: img('lightpatterns-ad-1.webp'),
+    coverContain: true,
+    showCaptions: true,
+    gallery: [
+      {
+        src: img('lightpatterns-ad-1.webp'),
+        alt: 'LightPatterns concept ad showing tricky cookie banners and checkout add-on screens with the headline Ever Felt Tricked Online',
+        caption: 'Ad 01 · Dark Patterns Hook',
+        fit: 'contain',
+      },
+      {
+        src: img('lightpatterns-ad-2.webp'),
+        alt: 'LightPatterns concept ad listing hidden fees, hard cancellations, and endless clicks',
+        caption: 'Ad 02 · Frustrations & Pain Points',
+        fit: 'contain',
+      },
+      {
+        src: img('lightpatterns-ad-3.webp'),
+        alt: 'LightPatterns concept ad about free trials turning into hidden charges with a glitching credit card graphic',
+        caption: 'Ad 03 · Hidden Charges & Auto-Renewals',
+        fit: 'contain',
+      },
+      {
+        src: img('lightpatterns-ad-4.webp'),
+        alt: 'LightPatterns teaser ad featuring a glowing Cancel button and Coming Soon headline',
+        caption: 'Ad 04 · One-Click Cancel Teaser',
+        fit: 'contain',
+      },
+    ],
+    description: [
+      'I created this four-part social ad series as a fictional concept campaign for LightPatterns, an imagined software tool built to help people spot deceptive dark patterns and cancel unwanted subscriptions easily.',
+      'Designed as a potential launch teaser sequence for a university project, the four vertical graphics follow one visual arc from calling out tricky cookie pop-ups and hidden trial charges to teasing a one-click cancel solution.',
+    ],
+    facts: [
+      ['Project type', 'Concept / fictional software launch campaign'],
+      ['Course', 'CCT383'],
+      ['Format', 'Four 4:5 vertical social ad mockups (1080 × 1350)'],
+      ['Focus', 'Spotting dark patterns & one-click cancellation teaser'],
+    ],
+    points: [
+      ['Four-step ad arc', 'Structured the sequence from awareness hooks around deceptive UI and surprise billing to a clean Coming Soon reveal around the glowing cancel button.'],
+      ['Matched dark palette', 'Kept the deep purple background, lilac-to-red warning headlines, glow dividers, and LightPatterns wordmark consistent across all four slides.'],
+      ['Built for social feeds', 'Sized all four mockups in a tall 4:5 portrait layout with big, high-contrast headlines meant to catch attention on mobile feeds.'],
+    ],
+  },
+  {
     slug: 'aizine',
     title: 'ChatGPT & AI Zine',
     categories: ['graphic-design'],
@@ -1442,6 +1492,7 @@ const mixedOrder = [
   'utmadmissionsfair',
   'utmvolunteer',
   'spooktacular-design',
+  'lightpatterns',
   'aizine',
   'soj-opened-file-cabinet',
   'staffholidayparty',
@@ -1466,7 +1517,7 @@ const categoryOrders = {
     'utmjeopardy',
   ],
   '3d-modelling': ['echoes-waterfall'],
-  'graphic-design': ['utmadmissionsfair', 'utmvolunteer', 'spooktacular-design', 'sultanique', 'aizine'],
+  'graphic-design': ['utmadmissionsfair', 'utmvolunteer', 'spooktacular-design', 'lightpatterns', 'sultanique', 'aizine'],
 };
 
 export const bySlug = (slug) => projects.find((p) => p.slug === slug);
