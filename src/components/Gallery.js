@@ -1,9 +1,13 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, XLg } from 'react-bootstrap-icons';
 
+function gridColumnsFor(count) {
+  if (count === 2) return 2;
+  if (count === 3 || count === 5 || count === 6 || count === 9) return 3;
+  return 4;
+}
+
 export function Gallery({ images, title, showCaptions = false }) {
-  const track = useRef(null);
-  const [index, setIndex] = useState(0);
   const [lightbox, setLightbox] = useState(null);
 
   useEffect(() => {
@@ -16,14 +20,6 @@ export function Gallery({ images, title, showCaptions = false }) {
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [lightbox, images.length]);
-
-  const go = (i) => {
-    const n = Math.max(0, Math.min(images.length - 1, i));
-    setIndex(n);
-    const el = track.current;
-    if (!el || !el.children[n]) return;
-    el.scrollTo({ left: el.children[n].offsetLeft - el.children[0].offsetLeft, behavior: 'smooth' });
-  };
 
   const lightboxEl = lightbox !== null && (
     <div className="lightbox" role="dialog" aria-modal="true" aria-label={title} onClick={() => setLightbox(null)}>
@@ -106,32 +102,31 @@ export function Gallery({ images, title, showCaptions = false }) {
     );
   }
 
+  const cols = gridColumnsFor(images.length);
+
   return (
     <>
-      <div className="gallery" role="group" aria-label={`${title} images`}>
-        <div className="gallery__track" ref={track} tabIndex="0">
-          {images.map((g, idx) => (
-            <button
-              type="button"
-              key={`${g.src}-${idx}`}
-              className="gallery__item"
-              onClick={() => setLightbox(idx)}
-              aria-label={`View image ${idx + 1} of ${images.length} full screen`}
-            >
-              <img src={g.src} alt={g.alt} className={g.fit === 'contain' ? 'is-contain' : ''} />
-            </button>
-          ))}
-        </div>
-        <div className="gallery__bar">
-          <span>{index + 1} of {images.length} · Click any image to expand</span>
-          <div className="gallery__btns">
-            <button type="button" className="round" aria-label="Previous image" disabled={index === 0} onClick={() => go(index - 1)}><ChevronLeft /></button>
-            <button type="button" className="round" aria-label="Next image" disabled={index === images.length - 1} onClick={() => go(index + 1)}><ChevronRight /></button>
-          </div>
-        </div>
-        {showCaptions && (images[index]?.caption || images[index]?.alt) && (
-          <p className="gallery__caption">{images[index].caption || images[index].alt}</p>
-        )}
+      <div
+        className={`gallery-grid gallery-grid--${cols}`}
+        role="group"
+        aria-label={`${title} images`}
+      >
+        {images.map((g, idx) => (
+          <button
+            type="button"
+            key={`${g.src}-${idx}`}
+            className="gallery-grid__item"
+            onClick={() => setLightbox(idx)}
+            aria-label={`View image ${idx + 1} of ${images.length} full screen`}
+          >
+            <span className={`gallery-grid__media ${g.fit === 'contain' ? 'is-contain' : ''}`}>
+              <img src={g.src} alt={g.alt} />
+            </span>
+            {showCaptions && (g.caption || g.alt) && (
+              <span className="gallery-grid__caption">{g.caption || g.alt}</span>
+            )}
+          </button>
+        ))}
       </div>
       {lightboxEl}
     </>
