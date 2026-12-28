@@ -1241,6 +1241,36 @@ export const projects = [
     ],
   },
   {
+    slug: 'utmvolunteer',
+    title: 'UTM Admissions · Volunteer Flyer',
+    categories: ['graphic-design'],
+    summary: 'Student recruitment flyer for UTM Office of Student Recruitment & Admissions volunteer opportunities.',
+    cover: img('utm-volunteer-poster.webp'),
+    coverContain: true,
+    gallery: [
+      {
+        src: img('utm-volunteer-poster.webp'),
+        alt: 'University of Toronto Mississauga Office of Student Recruitment and Admissions Volunteer With Us recruitment flyer',
+        fit: 'contain',
+      },
+    ],
+    description: [
+      'Designed a recruitment flyer for the University of Toronto Mississauga Office of Student Recruitment & Admissions to attract student volunteers for specialized on campus events, regular and private campus tours, and U of T publication photoshoots.',
+      'Structured the layout around official UTM crest branding, campus architecture photography, inset ambassador event photos, and scannable role and benefit panels leading to the recruitment contact footer.',
+    ],
+    facts: [
+      ['Client', 'UTM Student Recruitment & Admissions'],
+      ['Deliverable', 'Event & volunteer recruitment flyer'],
+      ['Roles featured', 'Campus Tour Ambassador & Welcome Ambassador'],
+      ['Key events', 'Fall Campus Day, March Open House & campus tours'],
+    ],
+    points: [
+      ['Visual hierarchy & campus imagery', 'Paired high contrast headline typography over tinted UTM campus photography with framed student tour and welcome snapshots.'],
+      ['Clear role & benefit structure', 'Organized Campus Tour Ambassador and Welcome Ambassador descriptions above a three column summary of storytelling, community, and presentation skill benefits.'],
+      ['Direct inquiry banner', 'Closed the page with a high visibility contact pill directing prospective volunteers to email The Office of Student Recruitment & Admissions.'],
+    ],
+  },
+  {
     slug: 'aizine',
     title: 'ChatGPT & AI Zine',
     categories: ['graphic-design'],
@@ -1337,6 +1367,7 @@ const mixedOrder = [
   'behindthescreen',
   'soj-sink',
   'utmadmissionsfair',
+  'utmvolunteer',
   'aizine',
   'soj-opened-file-cabinet',
   'staffholidayparty',
@@ -1361,7 +1392,7 @@ const categoryOrders = {
     'utmjeopardy',
   ],
   '3d-modelling': ['echoes-waterfall'],
-  'graphic-design': ['utmadmissionsfair', 'sultanique', 'aizine'],
+  'graphic-design': ['utmadmissionsfair', 'utmvolunteer', 'sultanique', 'aizine'],
 };
 
 export const bySlug = (slug) => projects.find((p) => p.slug === slug);
