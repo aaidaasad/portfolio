@@ -1329,11 +1329,12 @@ export const projects = [
       },
     ],
     description: [
-      'I put together the full graphic package for UTM 60th & OVPP’s Spooktacular 2026 at Lislehurst & Principal’s Road, covering everything from the main event invite to the table signs and final winner announcement.',
+      'I designed the full graphic package for UTM 60th & OVPP’s Spooktacular 2026 at Lislehurst & Principal’s Road in Canva and Adobe Photoshop, covering everything from the main event invite to the table signs and final winner announcement.',
       'All eight pieces share the same black background, glowing pumpkins, spiderweb and lantern corners, and orange and gold typography so guests saw one consistent look from promotion through the night of the event.',
     ],
     facts: [
       ['Event', 'UTM 60th & OVPP’s Spooktacular 2026'],
+      ['Software', 'Canva & Adobe Photoshop'],
       ['Pieces', 'Invite poster, nomination poster, 5 station signs, winners graphic'],
       ['Date & location', 'Thursday, October 22, 2026 · Lislehurst & Principal’s Road'],
       ['Style', 'Black, orange & gold palette with matching corner artwork'],
