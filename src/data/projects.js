@@ -1381,11 +1381,11 @@ export const projects = [
     ],
     description: [
       'I created this four-part social ad series as a fictional concept campaign for LightPatterns, an imagined software tool built to help people spot deceptive dark patterns and cancel unwanted subscriptions easily.',
-      'Designed as a potential launch teaser sequence for a university project, the four vertical graphics follow one visual arc from calling out tricky cookie pop-ups and hidden trial charges to teasing a one-click cancel solution.',
+      'Designed in Adobe Illustrator and Adobe Photoshop as a potential launch teaser sequence, the four vertical graphics follow one visual arc from calling out tricky cookie pop-ups and hidden trial charges to teasing a one-click cancel solution.',
     ],
     facts: [
       ['Project type', 'Concept / fictional software launch campaign'],
-      ['Course', 'CCT383'],
+      ['Software', 'Adobe Illustrator & Adobe Photoshop'],
       ['Format', 'Four 4:5 vertical social ad mockups (1080 × 1350)'],
       ['Focus', 'Spotting dark patterns & one-click cancellation teaser'],
     ],
