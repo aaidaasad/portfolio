@@ -68,7 +68,7 @@ export function ProjectsPage() {
         ) : (
           <div className="empty">
             <h3>{active.label} is coming soon</h3>
-            <p>This section is still being updated. Check out my other categories or send me a message.</p>
+            <p>Still adding projects here. Browse another category or reach out if you’d like to see more.</p>
             <div className="empty__actions">
               <Link to="/work" className="btn">View all work</Link>
               <Link to="/contact" className="btn btn--outline">Get in touch</Link>

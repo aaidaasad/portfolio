@@ -242,7 +242,7 @@ export function GlbViewer({ modelId, models, title }) {
       <div className="stl-box__head">
         <div>
           <span className="eyebrow">Interactive 3D Maya Model</span>
-          <h3>{list.length > 1 ? activeItem.label : 'Inspect the geometry in 3D'}</h3>
+          <h3>{list.length > 1 ? activeItem.label : 'View the 3D model'}</h3>
         </div>
         <div className="stl-box__actions">
           <button

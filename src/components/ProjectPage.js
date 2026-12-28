@@ -144,7 +144,7 @@ export function ProjectPage() {
         <section className="wrap project__results" aria-label="Campaign results">
           {isCaseStudy && (
             <div className="results-head">
-              <span className="eyebrow">Campaign Results</span>
+              <span className="eyebrow">Key numbers</span>
             </div>
           )}
           <div className="project__metrics">
@@ -198,8 +198,8 @@ export function ProjectPage() {
 
           <section className="case-section showcase-section">
             <div className="case-section__head">
-              <span className="eyebrow">Creative Showcase</span>
-              <h2>{p.showcaseHeading || 'Campaign Creative & Channel Prototypes'}</h2>
+              <span className="eyebrow">Campaign visuals</span>
+              <h2>{p.showcaseHeading || 'Posts, Reels & Previews'}</h2>
             </div>
 
             {p.gallery && p.gallery.length > 0 && (

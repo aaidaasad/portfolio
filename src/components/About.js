@@ -10,7 +10,7 @@ export function About() {
           <span className="eyebrow">About me</span>
           <h2>Hi, I’m Aaida.</h2>
           <p className="lead">
-            Currently studying Communication, Culture, Information and Technology, with a double major in Technology, Coding and Society at UofT. I’m passionate about exploring different areas of creativity, from graphic design, branding, and marketing to UX/UI, game development, and 3D modelling. I enjoy experimenting with new ideas, picking up new skills, and bringing concepts to life through my work.
+            I’m studying Communication, Culture, Information and Technology alongside Technology, Coding and Society at UofT. I work across graphic design, social media marketing, UX/UI, game development, and 3D modelling, and I love picking up new tools to turn ideas into real projects.
           </p>
           <div className="skills">
             {skills.map((s, idx) => (
@@ -28,7 +28,7 @@ export function About() {
             <img src={img('lion.webp')} alt="The Lion Within, a white lion with yellow eyes" />
           </Link>
           <figcaption>
-            <em>The Lion Within</em>, a vector self portrait. My last name, Asad, means “lion” in Arabic.
+            <em>The Lion Within</em>, a vector self-portrait I drew in Illustrator. My last name, Asad, means “lion” in Arabic.
           </figcaption>
         </figure>
       </div>

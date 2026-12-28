@@ -11,7 +11,7 @@ export function EmbedViewer({ items, title }) {
     <div className="stl-box embed-box">
       <div className="stl-box__head">
         <div>
-          <span className="eyebrow">Live Interactive Preview</span>
+          <span className="eyebrow">Live preview</span>
           <h3>{current.label}</h3>
         </div>
         <div className="stl-box__actions">

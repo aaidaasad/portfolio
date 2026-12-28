@@ -1,10 +1,10 @@
 export function OverviewStrategySection({ description, strategy }) {
   const hasOverview = description && description.length > 0;
   const strategyNotes = [
-    strategy?.audience && ['Audience & Objective', strategy.audience],
-    strategy?.creative && ['Creative Direction', strategy.creative],
-    strategy?.platforms && ['Channel Strategy', strategy.platforms],
-    strategy?.cadence && ['Execution Cadence', strategy.cadence],
+    strategy?.audience && ['Audience', strategy.audience],
+    strategy?.creative && ['Visual style', strategy.creative],
+    strategy?.platforms && ['Where it ran', strategy.platforms],
+    strategy?.cadence && ['Schedule', strategy.cadence],
   ].filter(Boolean);
 
   if (!hasOverview && strategyNotes.length === 0) return null;
@@ -12,8 +12,8 @@ export function OverviewStrategySection({ description, strategy }) {
   return (
     <section className="case-section">
       <div className="case-section__head">
-        <span className="eyebrow">Overview &amp; Strategy</span>
-        <h2>{strategy?.heading || 'Approach & Creative Direction'}</h2>
+        <span className="eyebrow">About &amp; Strategy</span>
+        <h2>{strategy?.heading || 'How I approached it'}</h2>
       </div>
 
       <div className="overview-strategy">
@@ -47,8 +47,8 @@ export function PerformanceTakeawaysSection({ takeaways }) {
     <section className="case-section">
       <div className="takeaways-head">
         <div>
-          <span className="eyebrow">Performance &amp; Key Takeaways</span>
-          <h2>{takeaways.heading || 'What Worked & Campaign Outcomes'}</h2>
+          <span className="eyebrow">Results &amp; Takeaways</span>
+          <h2>{takeaways.heading || 'What worked best'}</h2>
         </div>
         {takeaways.summary && <p className="takeaways-head__copy">{takeaways.summary}</p>}
       </div>

@@ -10,7 +10,7 @@ export function Work() {
           <div className="what-card__intro">
             <h2>WHAT<br />I DO</h2>
             <p>
-              Click any category to see my work across games, 3D printing, logos, branding, marketing campaigns, and photography.
+              Pick a category to see my work across marketing, graphic design, games, 3D modelling, websites, and photography.
             </p>
             <Link to="/work" className="what-card__all">
               <span>Browse all work</span>

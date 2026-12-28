@@ -25,8 +25,8 @@ export function CampaignMockups({ mockups, nested = false }) {
   return (
     <section className={nested ? 'showcase-block' : 'case-section mockups-section'}>
       <div className={nested ? 'showcase-block__head' : 'case-section__head'}>
-        <span className="eyebrow">Channel Previews</span>
-        {nested ? <h3>Social Feed &amp; Site Mockups</h3> : <h2>Social Feed &amp; Site Mockups</h2>}
+        <span className="eyebrow">Social &amp; Site Previews</span>
+        {nested ? <h3>Feed &amp; Website Previews</h3> : <h2>Feed &amp; Website Previews</h2>}
       </div>
 
       <div className="mockups-grid">

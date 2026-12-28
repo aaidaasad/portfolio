@@ -362,7 +362,7 @@ export function StlViewer({ parts, title, lampMode = false }) {
       <div className="stl-box__head">
         <div>
           <span className="eyebrow">Interactive 3D STL Model</span>
-          <h3>Inspect the geometry in 3D</h3>
+          <h3>View the 3D model</h3>
         </div>
         <div className="stl-box__actions">
           {lampMode && (
