@@ -1467,7 +1467,7 @@ export const projects = [
 
 const mixedOrder = [
   'glowarchives',
-  'sanddunelampshade',
+  'utmadmissionsfair',
   'gatemaster',
   'shadowsofjustice',
   'echoes-waterfall',
@@ -1490,7 +1490,7 @@ const mixedOrder = [
   'soj-office-chair',
   'behindthescreen',
   'soj-sink',
-  'utmadmissionsfair',
+  'sanddunelampshade',
   'utmvolunteer',
   'spooktacular-design',
   'lightpatterns',
@@ -1542,7 +1542,7 @@ export const labelsFor = (p) => p.categories.map((id) => categories.find((c) => 
 
 export const ringPanels = [
   ['glowarchives', 'glow-art-1.png'],
-  ['sanddunelampshade', 'dune-off-1.jpg', true],
+  ['utmadmissionsfair', 'utm-fair-booklet-1.webp', true],
   ['gatemaster', 'gm-art-1.png'],
   ['shadowsofjustice', 'shadows-4.webp'],
   ['echoes-waterfall', 'echoes-waterfall.png'],
