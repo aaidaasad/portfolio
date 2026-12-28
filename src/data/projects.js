@@ -1271,6 +1271,80 @@ export const projects = [
     ],
   },
   {
+    slug: 'spooktacular-design',
+    title: 'UTM Spooktacular 2026 · Event Graphics',
+    categories: ['graphic-design'],
+    summary: 'Posters, station rule sheets, and winner announcements designed with a matching black, gold, and orange Halloween theme for UTM 60th & OVPP’s Spooktacular 2026.',
+    cover: img('spooktacular-design-invite.webp'),
+    coverContain: true,
+    showCaptions: true,
+    gallery: [
+      {
+        src: img('spooktacular-design-invite.webp'),
+        alt: 'Main invite poster for UTM 60th & OVPP Spooktacular 2026 at Lislehurst and Principals Road',
+        caption: 'Event Invite Poster',
+        fit: 'contain',
+      },
+      {
+        src: img('spooktacular-design-nominate.webp'),
+        alt: 'Costume Contest nomination poster with three steps and a QR code for OVPP Spooktacular 2026',
+        caption: 'Costume Contest Nomination Poster',
+        fit: 'contain',
+      },
+      {
+        src: img('spooktacular-sign-ring-toss.webp'),
+        alt: 'Witch Hat Ring Toss station rule sheet showing how to play to win candy',
+        caption: 'Station Sign · Witch Hat Ring Toss',
+        fit: 'contain',
+      },
+      {
+        src: img('spooktacular-sign-candy.webp'),
+        alt: 'Candy Guessing station rule sheet with candy jar and QR entry instructions',
+        caption: 'Station Sign · Candy Guessing',
+        fit: 'contain',
+      },
+      {
+        src: img('spooktacular-sign-fortune.webp'),
+        alt: 'Fortune Telling station rule sheet featuring Love, Money, and Adventure card boxes',
+        caption: 'Station Sign · Fortune Telling',
+        fit: 'contain',
+      },
+      {
+        src: img('spooktacular-sign-costume-vote.webp'),
+        alt: 'Costume Contest voting station sign showing Funniest, Scariest, and Best Duo or Group categories',
+        caption: 'Station Sign · Costume Contest Voting',
+        fit: 'contain',
+      },
+      {
+        src: img('spooktacular-sign-photo-booth.webp'),
+        alt: 'Photo Booth station sign with prop instructions and QR code to view photos within 48 hours',
+        caption: 'Station Sign · Photo Booth',
+        fit: 'contain',
+      },
+      {
+        src: img('spooktacular-design-winners.webp'),
+        alt: 'Costume Contest Winners announcement graphic showing Funniest, Scariest, and Best Duo or Group trophies',
+        caption: 'Costume Contest Winners Graphic',
+        fit: 'contain',
+      },
+    ],
+    description: [
+      'I put together the full graphic package for UTM 60th & OVPP’s Spooktacular 2026 at Lislehurst & Principal’s Road, covering everything from the main event invite to the table signs and final winner announcement.',
+      'All eight pieces share the same black background, glowing pumpkins, spiderweb and lantern corners, and orange and gold typography so guests saw one consistent look from promotion through the night of the event.',
+    ],
+    facts: [
+      ['Event', 'UTM 60th & OVPP’s Spooktacular 2026'],
+      ['Pieces', 'Invite poster, nomination poster, 5 station signs, winners graphic'],
+      ['Date & location', 'Thursday, October 22, 2026 · Lislehurst & Principal’s Road'],
+      ['Style', 'Black, orange & gold palette with matching corner artwork'],
+    ],
+    points: [
+      ['Consistent look across all 8 pieces', 'Used the same spiderweb and lantern corners, glowing pumpkin artwork, and orange and gold fonts so every poster, table sign, and follow-up graphic belonged together.'],
+      ['Clear QR and step-by-step layouts', 'Built numbered steps around framed QR codes for event entry, costume nominations, candy jar guesses, costume voting, and 48-hour photo booth downloads.'],
+      ['Full event lifecycle', 'Covered promotion before the party, activity instructions at five separate stations during the night, and the trophy-style Costume Contest Winners graphic afterward.'],
+    ],
+  },
+  {
     slug: 'aizine',
     title: 'ChatGPT & AI Zine',
     categories: ['graphic-design'],
@@ -1367,6 +1441,7 @@ const mixedOrder = [
   'soj-sink',
   'utmadmissionsfair',
   'utmvolunteer',
+  'spooktacular-design',
   'aizine',
   'soj-opened-file-cabinet',
   'staffholidayparty',
@@ -1391,7 +1466,7 @@ const categoryOrders = {
     'utmjeopardy',
   ],
   '3d-modelling': ['echoes-waterfall'],
-  'graphic-design': ['utmadmissionsfair', 'utmvolunteer', 'sultanique', 'aizine'],
+  'graphic-design': ['utmadmissionsfair', 'utmvolunteer', 'spooktacular-design', 'sultanique', 'aizine'],
 };
 
 export const bySlug = (slug) => projects.find((p) => p.slug === slug);
