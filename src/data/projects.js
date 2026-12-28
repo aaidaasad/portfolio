@@ -14,6 +14,18 @@ export const categories = [
     thumb: img('roses.webp'),
   },
   {
+    id: 'marketing-campaigns',
+    label: 'Marketing campaigns',
+    blurb: 'Social media campaigns, content strategy, and promotional visuals.',
+    thumb: img('gatemaster-1.png'),
+  },
+  {
+    id: 'graphic-design',
+    label: 'Graphic design',
+    blurb: 'Visual design across print, branding, and digital media.',
+    thumb: img('sultanique-4.webp'),
+  },
+  {
     id: 'game-design',
     label: 'Game design',
     blurb: 'Interactive 2D, 3D, and web games built with Unity, C#, TyranoBuilder, and more.',
@@ -33,12 +45,6 @@ export const categories = [
     thumb: img('secondlook.png'),
   },
   {
-    id: 'marketing-campaigns',
-    label: 'Marketing campaigns',
-    blurb: 'Social media campaigns, content strategy, and promotional visuals.',
-    thumb: img('gatemaster-1.png'),
-  },
-  {
     id: 'logo-design',
     label: 'Logo design',
     blurb: 'Custom logos, monograms, and brand identity systems.',
@@ -49,12 +55,6 @@ export const categories = [
     label: 'Illustrator designs',
     blurb: 'Vector illustrations and portraits drawn in Adobe Illustrator.',
     thumb: img('lion.webp'),
-  },
-  {
-    id: 'graphic-design',
-    label: 'Graphic design',
-    blurb: 'Visual design across print, branding, and digital media.',
-    thumb: img('sultanique-4.webp'),
   },
   {
     id: 'photography',
